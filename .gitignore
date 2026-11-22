@@ -1,0 +1,6 @@
+# installed by build/update.sh (npm install --prefix build/tools)
+build/tools/node_modules/
+# regenerated on every build (build/build.py, build/zoology.mjs)
+build/out/
+__pycache__/
+.DS_Store

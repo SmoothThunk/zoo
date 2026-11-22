@@ -1,0 +1,9217 @@
+{
+"classes": {
+"(k>=5)-PBP": {
+"anchor": "k5pbp",
+"desc": "Polynomial-Size Width-k Branching Program for k>=5",
+"zoo": null
+},
+"(NP-cap-coNP)/poly": {
+"anchor": "npiconppoly",
+"desc": "Nonuniform NP cap coNP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#npiconppoly"
+},
+"+EXP": {
+"anchor": "parityexp",
+"desc": "Parity EXP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#parityexp"
+},
+"+L": {
+"anchor": "parityl",
+"desc": "Parity L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#parityl"
+},
+"+L/poly": {
+"anchor": "paritylpoly",
+"desc": "Nonuniform +L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#paritylpoly"
+},
+"+P": {
+"anchor": "parityp",
+"desc": "Parity P",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#parityp"
+},
+"+SAC^0": {
+"anchor": "paritysac0",
+"desc": "AC^0 With Unbounded Parity Gates",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#paritysac0"
+},
+"+SAC^1": {
+"anchor": "paritysac1",
+"desc": "AC^1 With Unbounded Parity Gates",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#paritysac1"
+},
+"1NAuxPDA^p": {
+"anchor": "1nauxpdap",
+"desc": "One-Way NAuxPDA^p [Bra77]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Symbols#1nauxpdap"
+},
+"2-PBP": {
+"anchor": "pbp2",
+"desc": "Polynomial-Size Width-2 Branching Program",
+"zoo": null
+},
+"3-PBP": {
+"anchor": "pbp3",
+"desc": "Polynomial-Size Width-3 Branching Program",
+"zoo": null
+},
+"4-PBP": {
+"anchor": "pbp4",
+"desc": "Polynomial-Size Width-4 Branching Program",
+"zoo": null
+},
+"A_0PP": {
+"anchor": "a0pp",
+"desc": "One-Sided Analog of AWPP [Vya03]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#a0pp"
+},
+"AC^0": {
+"anchor": "ac0",
+"desc": "Unbounded Fanin Constant-Depth Circuits",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#ac0"
+},
+"AC^0[2]": {
+"anchor": "ac02",
+"desc": "AC^0 With Parity Gates",
+"zoo": null
+},
+"AC^1": {
+"anchor": "ac1",
+"desc": "Unbounded Fanin Log-Depth Circuits",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#ac1"
+},
+"ACC^0": {
+"anchor": "acc0",
+"desc": "AC^0 With Arbitrary MOD Gates",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#acc0"
+},
+"AH": {
+"anchor": "ah",
+"desc": "Arithmetic Hierarchy",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#ah"
+},
+"AL": {
+"anchor": "al",
+"desc": "Alternating L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#al"
+},
+"ALL": {
+"anchor": "all",
+"desc": "The Class of All Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#all"
+},
+"Almost-PSPACE": {
+"anchor": "almostpspace",
+"desc": "Languages Almost Surely in PSPACE^A",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#almostpspace"
+},
+"AM": {
+"anchor": "am",
+"desc": "Arthur-Merlin [BM88]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#am"
+},
+"AM[polylog]": {
+"anchor": "ampolylog",
+"desc": "AM With Polylog Rounds",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#ampolylog"
+},
+"AM_{EXP}": {
+"anchor": "amexp",
+"desc": "Exponential-Time AM",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#amexp"
+},
+"AmpMP": {
+"anchor": "ampmp",
+"desc": "Amplifiable MP [GKR+95]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#ampmp"
+},
+"AmpP-BQP": {
+"anchor": "amppbqp",
+"desc": "BQP Restricted To AmpP States",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#amppbqp"
+},
+"APP": {
+"anchor": "app",
+"desc": "Amplified PP [Li93]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#app"
+},
+"AVBPP": {
+"anchor": "avbpp",
+"desc": "Average-Case BPP [OW93]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#avbpp"
+},
+"AvgE": {
+"anchor": "avge",
+"desc": "Average Exponential-Time With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#avge"
+},
+"AvgP": {
+"anchor": "avgp",
+"desc": "Average Polynomial-Time [Lev86]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#avgp"
+},
+"AWPP": {
+"anchor": "awpp",
+"desc": "Almost WPP [FFK94]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:A#awpp"
+},
+"beta_2P": {
+"anchor": "beta2p",
+"desc": "Log-Squared Nondeterminism NP [KF84]",
+"zoo": null
+},
+"betaP": {
+"anchor": "betap",
+"desc": "Limited-Nondeterminism NP [KF84]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:b#betap"
+},
+"BH": {
+"anchor": "bh",
+"desc": "Boolean Hierarchy Over NP [WW85]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bh"
+},
+"BH_2": {
+"anchor": "bh2",
+"desc": "Second Level of Boolean Hierarchy",
+"zoo": null
+},
+"BP.PP": {
+"anchor": "bppp",
+"desc": "PP with BP operator",
+"zoo": null
+},
+"BPE": {
+"anchor": "bpe",
+"desc": "Bounded-Error Probabilistic E",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpe"
+},
+"BPEE": {
+"anchor": "bpee",
+"desc": "Bounded-Error Probabilistic EE",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpee"
+},
+"BPEXP": {
+"anchor": "bpexp",
+"desc": "Bounded-Error Probabilistic EXP",
+"zoo": null
+},
+"BPL": {
+"anchor": "bpl",
+"desc": "Bounded-Error Probabilistic L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpl"
+},
+"BPP": {
+"anchor": "bpp",
+"desc": "Bounded-Error Probabilistic Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpp"
+},
+"BPP//log": {
+"anchor": "bppsslog",
+"desc": "BPP With Logarithmic Randomness-Dependent Advice [TV02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bppsslog"
+},
+"BPP/log": {
+"anchor": "bpplog",
+"desc": "BPP With Logarithmic Karp-Lipton Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpplog"
+},
+"BPP/mlog": {
+"anchor": "bppmlog",
+"desc": "BPP With Logarithmic Deterministic Merlin-Like Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bppmlog"
+},
+"BPP/rlog": {
+"anchor": "bpprlog",
+"desc": "BPP With Logarithmic Randomized Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpprlog"
+},
+"BPP^{NP}": {
+"anchor": "bppnp",
+"desc": "BPP With NP Oracle",
+"zoo": null
+},
+"BPP_{path}": {
+"anchor": "bpppath",
+"desc": "Threshold BPP [HHT97]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpppath"
+},
+"BPQP": {
+"anchor": "bpqp",
+"desc": "Bounded-Error Probabilistic QP [CNS99]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bpqp"
+},
+"BQP": {
+"anchor": "bqp",
+"desc": "Bounded-Error Quantum Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqp"
+},
+"BQP/log": {
+"anchor": "bqplog",
+"desc": "BQP With Logarithmic-Size Karp-Lipton Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqplog"
+},
+"BQP/mlog": {
+"anchor": "bqpmlog",
+"desc": "BQP With Logarithmic-Size Deterministic Merlin-Like Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqpmlog"
+},
+"BQP/mpoly": {
+"anchor": "bqpmpoly",
+"desc": "BQP With Polynomial-Size Deterministic Merlin-Like Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqpmpoly"
+},
+"BQP/poly": {
+"anchor": "bqppoly",
+"desc": "BQP With Polynomial-Size Karp-Lipton Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqppoly"
+},
+"BQP/qlog": {
+"anchor": "bqpqlog",
+"desc": "BQP With Logarithmic-Size Quantum Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqpqlog"
+},
+"BQP/qpoly": {
+"anchor": "bqpqpoly",
+"desc": "BQP With Polynomial-Size Quantum Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:B#bqpqpoly"
+},
+"C_=L": {
+"anchor": "c=l",
+"desc": "Exact-Counting L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#c=l"
+},
+"C_=P": {
+"anchor": "c=p",
+"desc": "Exact-Counting Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#c=p"
+},
+"CFL": {
+"anchor": "cfl",
+"desc": "Context-Free Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#cfl"
+},
+"CH": {
+"anchor": "ch",
+"desc": "Counting Hierarchy [Wag86]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#ch"
+},
+"Check": {
+"anchor": "check",
+"desc": "Checkable Languages [BK89]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#check"
+},
+"Coh": {
+"anchor": "coh",
+"desc": "Coherent Languages [Yao90b]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#coh"
+},
+"compIP": {
+"anchor": "compip",
+"desc": "Competitive IP Proof System",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:c#compip"
+},
+"compNP": {
+"anchor": "compnp",
+"desc": "Competitive NP Proof System",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:c#compnp"
+},
+"CSL": {
+"anchor": "csl",
+"desc": "Context Sensitive Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#csl"
+},
+"CZK": {
+"anchor": "czk",
+"desc": "Computational Zero-Knowledge",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:C#czk"
+},
+"DCFL": {
+"anchor": "dcfl",
+"desc": "Deterministic CFL [GG66]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:D#dcfl"
+},
+"Delta_2P": {
+"anchor": "delta2p",
+"desc": "P With NP Oracle",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:D#delta2p"
+},
+"Delta_3P": {
+"anchor": "delta3p",
+"desc": "P With Sigma_2P Oracle",
+"zoo": null
+},
+"DQP": {
+"anchor": "dqp",
+"desc": "Dynamical Quantum Polynomial-Time [Aar02b]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:D#dqp"
+},
+"E": {
+"anchor": "e",
+"desc": "Exponential Time With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#e"
+},
+"EE": {
+"anchor": "ee",
+"desc": "Double-Exponential Time With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#ee"
+},
+"EEE": {
+"anchor": "eee",
+"desc": "Triple-Exponential Time With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#eee"
+},
+"EESPACE": {
+"anchor": "eespace",
+"desc": "Double-Exponential Space With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#eespace"
+},
+"EEXP": {
+"anchor": "eexp",
+"desc": "Double-Exponential Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#eexp"
+},
+"EH": {
+"anchor": "eh",
+"desc": "Exponential-Time Hierarchy With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#eh"
+},
+"ELEMENTARY": {
+"anchor": "elementary",
+"desc": "Iterated Exponential Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#elementary"
+},
+"EP": {
+"anchor": "ep",
+"desc": "NP with 2^k accepting paths [BHR00]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#ep"
+},
+"EQP": {
+"anchor": "eqp",
+"desc": "Exact Quantum Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#eqp"
+},
+"ESPACE": {
+"anchor": "espace",
+"desc": "Exponential Space With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#espace"
+},
+"EXP": {
+"anchor": "exp",
+"desc": "Exponential Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#exp"
+},
+"EXP/poly": {
+"anchor": "exppoly",
+"desc": "Exponential Time With Polynomial-Size Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#exppoly"
+},
+"EXP^{NP}": {
+"anchor": "expnp",
+"desc": "EXP with NP oracle",
+"zoo": null
+},
+"EXPH": {
+"anchor": "exph",
+"desc": "Exponential-Time Hierarchy",
+"zoo": null
+},
+"EXPSPACE": {
+"anchor": "expspace",
+"desc": "Exponential Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:E#expspace"
+},
+"Few": {
+"anchor": "few",
+"desc": "FewP With Flexible Acceptance Mechanism",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:F#few"
+},
+"FewL": {
+"anchor": "fewl",
+"desc": "Logspace Analogue of FewP [BDH+92]",
+"zoo": null
+},
+"FewP": {
+"anchor": "fewp",
+"desc": "NP With Few Witnesses",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:F#fewp"
+},
+"FewUL": {
+"anchor": "fewul",
+"desc": "Alternate Name for LogFewNL [BJL+91]",
+"zoo": null
+},
+"FH": {
+"anchor": "fh",
+"desc": "Fourier Hierarchy [Shi03]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:F#fh"
+},
+"FOLL": {
+"anchor": "foll",
+"desc": "First-Order loglog n [BKL+00]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:F#foll"
+},
+"frIP": {
+"anchor": "frip",
+"desc": "Function-Restricted IP Proof Systems",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:f#frip"
+},
+"GCSL": {
+"anchor": "gcsl",
+"desc": "Growing CSL [DW86]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:G#gcsl"
+},
+"HalfP": {
+"anchor": "halfp",
+"desc": "RP With Exactly Half Acceptance [BB92]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:H#halfp"
+},
+"HeurBPP": {
+"anchor": "heurbpp",
+"desc": "Heuristic BPP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:H#heurbpp"
+},
+"IC[log,poly]": {
+"anchor": "iclogpoly",
+"desc": "Logarithmic Instance Complexity, Polynomial Time [OKS+94]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:I#iclogpoly"
+},
+"IP": {
+"anchor": "ip",
+"desc": "Interactive Proof",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:I#ip"
+},
+"IP_{EXP}": {
+"anchor": "ipexp",
+"desc": "Exponential Time Interactive Proof",
+"zoo": null
+},
+"L": {
+"anchor": "l",
+"desc": "Logarithmic Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:L#l"
+},
+"L/poly": {
+"anchor": "l/poly",
+"desc": "Nonuniform Logarithmic Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:L#l/poly"
+},
+"L^{DET}": {
+"anchor": "ldet",
+"desc": "L-reduction to DET [Coo85]",
+"zoo": null
+},
+"LFew": {
+"anchor": "lfew",
+"desc": "Logspace Analogue of Few [ARZ99]",
+"zoo": null
+},
+"LIN": {
+"anchor": "lin",
+"desc": "Linear Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:L#lin"
+},
+"LogFew": {
+"anchor": "logfew",
+"desc": "Logspace-Bounded Few [BDH+92]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:L#logfew"
+},
+"LWPP": {
+"anchor": "lwpp",
+"desc": "Length-Dependent Wide PP [FFK94]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:L#lwpp"
+},
+"MA": {
+"anchor": "ma",
+"desc": "Merlin-Arthur",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#ma"
+},
+"MA_E": {
+"anchor": "mae",
+"desc": "Exponential-Time MA With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#mae"
+},
+"MA_{EXP}": {
+"anchor": "maexp",
+"desc": "Exponential-Time MA",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#maexp"
+},
+"MAC^0": {
+"anchor": "mac0",
+"desc": "Majority of AC^0",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#mac0"
+},
+"MAJORITY": {
+"anchor": "majority",
+"desc": "Majority or Minority of Input Bits",
+"zoo": null
+},
+"MIP": {
+"anchor": "mip",
+"desc": "Multi-Prover Interactive Proof",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#mip"
+},
+"MIP*": {
+"anchor": "mipstar",
+"desc": "MIP With Quantum-Entangled Provers [CHT+04]",
+"zoo": null
+},
+"MIP_{EXP}": {
+"anchor": "mipexp",
+"desc": "Exponential-Time Multi-Prover Interactive Proof",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#mipexp"
+},
+"Mod_3P": {
+"anchor": "mod3p",
+"desc": "Mod-3 Polynomial-Time",
+"zoo": null
+},
+"Mod_5P": {
+"anchor": "mod5p",
+"desc": "Mod-5 Polynomial-Time",
+"zoo": null
+},
+"ModP": {
+"anchor": "modp",
+"desc": "Mod_kP With Arbitrary k [KT96]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#modp"
+},
+"MP": {
+"anchor": "mp2",
+"desc": "Middle-Bit P [GKR+95]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:M#mp2"
+},
+"MP^{#P}": {
+"anchor": "mpsharpp",
+"desc": "MP With #P Oracle",
+"zoo": null
+},
+"N.BPP": {
+"anchor": "existsbpp",
+"desc": "BPP With Existential Operator",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#existsbpp"
+},
+"N.NISZK": {
+"anchor": "existsniszk",
+"desc": "NISZK With Existential Operator",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#existsniszk"
+},
+"NC": {
+"anchor": "nc",
+"desc": "Nick's Class",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nc"
+},
+"NC^0": {
+"anchor": "nc0",
+"desc": "Level 0 of NC",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nc0"
+},
+"NC^1": {
+"anchor": "nc1",
+"desc": "Level 1 of NC",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nc1"
+},
+"NC^2": {
+"anchor": "nc2",
+"desc": "Level 2 of NC",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nc2"
+},
+"NE": {
+"anchor": "ne",
+"desc": "Nondeterministic E",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#ne"
+},
+"NE/poly": {
+"anchor": "nepoly",
+"desc": "Nonuniform NE",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nepoly"
+},
+"Nearly-P": {
+"anchor": "nearlyp",
+"desc": "Languages Superpolynomially Close to P [Yam99]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nearlyp"
+},
+"NEE": {
+"anchor": "nee",
+"desc": "Nondeterministic EE",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nee"
+},
+"NEEE": {
+"anchor": "neee",
+"desc": "Nondeterministic EEE",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#neee"
+},
+"NEEXP": {
+"anchor": "neexp",
+"desc": "Nondeterministic EEXP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#neexp"
+},
+"NEXP": {
+"anchor": "nexp",
+"desc": "Nondeterministic EXP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nexp"
+},
+"NEXP/poly": {
+"anchor": "nexppoly",
+"desc": "Nonuniform NEXP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nexppoly"
+},
+"NEXP^{NP}": {
+"anchor": "nexpnp",
+"desc": "NEXP with NP oracle",
+"zoo": null
+},
+"NIQSZK": {
+"anchor": "niqszk",
+"desc": "Non-Interactive QSZK",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#niqszk"
+},
+"NISZK": {
+"anchor": "niszk",
+"desc": "Non-Interactive SZK [DDP+98]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#niszk"
+},
+"NISZK_h": {
+"anchor": "niszkh",
+"desc": "NISZK With Limited Help [BG03]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#niszkh"
+},
+"NL": {
+"anchor": "nl",
+"desc": "Nondeterministic Logarithmic-Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nl"
+},
+"NL/poly": {
+"anchor": "nlpoly",
+"desc": "Nonuniform NL",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nlpoly"
+},
+"NLIN": {
+"anchor": "nlin",
+"desc": "Nondeterministic LIN",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nlin"
+},
+"NLINSPACE": {
+"anchor": "nlinspace",
+"desc": "Nondeterministic Linear Space",
+"zoo": null
+},
+"NONE": {
+"anchor": "none",
+"desc": "The Empty Class",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#none"
+},
+"NP": {
+"anchor": "np",
+"desc": "Nondeterministic Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#np"
+},
+"NP/log": {
+"anchor": "nplog",
+"desc": "NP With Logarithmic Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nplog"
+},
+"NP/one": {
+"anchor": "npone",
+"desc": "NP With One Bit of Advice",
+"zoo": null
+},
+"NP/poly": {
+"anchor": "nppoly",
+"desc": "Nonuniform NP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nppoly"
+},
+"NT": {
+"anchor": "nt",
+"desc": "Near-Testable [GHJ+91]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#nt"
+},
+"NT*": {
+"anchor": "ntstar",
+"desc": "Near-Testable with Forest Ordering [GHJ+91]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:N#ntstar"
+},
+"P": {
+"anchor": "p",
+"desc": "Polynomial-Time [Edm65] [Cob64] [Rab60]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#p"
+},
+"P-Close": {
+"anchor": "pclose",
+"desc": "Problems Close to P",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pclose"
+},
+"P-Sel": {
+"anchor": "psel",
+"desc": "P-Selective Sets",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#psel"
+},
+"P/log": {
+"anchor": "plog",
+"desc": "P With Logarithmic Advice",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#plog"
+},
+"P/poly": {
+"anchor": "ppoly",
+"desc": "Nonuniform Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#ppoly"
+},
+"P^{#P[1]}": {
+"anchor": "psharpp1",
+"desc": "P With Single Query To #P Oracle",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#psharpp1"
+},
+"P^{FewP}": {
+"anchor": "pfewp",
+"desc": "P With FewP Oracle",
+"zoo": null
+},
+"P^{NP[log]}": {
+"anchor": "pnplog",
+"desc": "P With Log NP Queries",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pnplog"
+},
+"P^{NP[log^2]}": {
+"anchor": "pnplog2",
+"desc": "P With Log^2 NP Queries",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pnplog2"
+},
+"P^{PP}": {
+"anchor": "p-pp",
+"desc": "P With PP Oracle",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#p-pp"
+},
+"P^{QMA}": {
+"anchor": "pqma",
+"desc": "P with QMA Oracle",
+"zoo": null
+},
+"PARITY": {
+"anchor": "parity",
+"desc": "Parity or co-Parity of Input Bits",
+"zoo": null
+},
+"PBP": {
+"anchor": "pbp",
+"desc": "Polynomial-Size Branching Program",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pbp"
+},
+"PEXP": {
+"anchor": "pexp",
+"desc": "Probabilistic Exponential-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pexp"
+},
+"PH": {
+"anchor": "ph",
+"desc": "Polynomial-Time Hierarchy [Sto76]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#ph"
+},
+"PL": {
+"anchor": "pl",
+"desc": "Probabilistic L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pl"
+},
+"PL_1": {
+"anchor": "pl1",
+"desc": "Polynomially-Bounded L_1 Spectral Norm [BS90]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pl1"
+},
+"PL_{infty}": {
+"anchor": "plinfinity",
+"desc": "Polynomially-Bounded L_{infty}^{-1} Spectral Norm [BS90]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#plinfinity"
+},
+"polyL": {
+"anchor": "polyl",
+"desc": "Polylogarithmic Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:p#polyl"
+},
+"PP": {
+"anchor": "pp",
+"desc": "Probabilistic Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pp"
+},
+"PP/poly": {
+"anchor": "pppoly",
+"desc": "Nonuniform PP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pppoly"
+},
+"PR": {
+"anchor": "pr",
+"desc": "Primitive Recursive Functions",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pr"
+},
+"PSPACE": {
+"anchor": "pspace",
+"desc": "Polynomial-Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pspace"
+},
+"PT_1": {
+"anchor": "pt1",
+"desc": "Polynomial Threshold Functions [BS90]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pt1"
+},
+"PZK": {
+"anchor": "pzk",
+"desc": "Perfect Zero Knowledge",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:P#pzk"
+},
+"Q": {
+"anchor": "q",
+"desc": "Quasi-Realtime Languages [BG69]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#q"
+},
+"QAC^0": {
+"anchor": "qac0",
+"desc": "Quantum AC^0 [Moo99]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qac0"
+},
+"QACC^0": {
+"anchor": "qacc0",
+"desc": "Quantum ACC^0 [Moo99]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qacc0"
+},
+"QAM": {
+"anchor": "qam",
+"desc": "Quantum AM [MW05]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qam"
+},
+"QCFL": {
+"anchor": "qcfl",
+"desc": "Quantum CFL [MC00]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qcfl"
+},
+"QCMA": {
+"anchor": "qcma",
+"desc": "Quantum Classical MA [AN02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qcma"
+},
+"QIP": {
+"anchor": "qip",
+"desc": "Quantum IP [Wat99]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qip"
+},
+"QIP[2]": {
+"anchor": "qip2",
+"desc": "2-Message Quantum IP [Wat99]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qip2"
+},
+"QMA": {
+"anchor": "qma",
+"desc": "Quantum MA [Wat00]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qma"
+},
+"QMA(2)": {
+"anchor": "qma2",
+"desc": "Quantum MA With Multiple Certificates [KMY01]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qma2"
+},
+"QMIP": {
+"anchor": "qmip",
+"desc": "Quantum Multi-Prover Interactive Proofs [KM02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qmip"
+},
+"QMIP_{le}": {
+"anchor": "qmiple",
+"desc": "Quantum Multi-Prover Interactive Proofs With Limited Prior Entanglement [KM02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qmiple"
+},
+"QMIP_{ne}": {
+"anchor": "qmipne",
+"desc": "Quantum Multi-Prover Interactive Proofs With No Prior Entanglement [KM02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qmipne"
+},
+"QNC": {
+"anchor": "qnc",
+"desc": "Quantum NC",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qnc"
+},
+"QNC^0": {
+"anchor": "qnc0",
+"desc": "Quantum NC^0 [Spa02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qnc0"
+},
+"QNC^1": {
+"anchor": "qnc1",
+"desc": "Quantum NC^1",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qnc1"
+},
+"QNC_f^0": {
+"anchor": "qncf0",
+"desc": "Quantum NC^0 With Unbounded Fanout [Spa02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qncf0"
+},
+"QP": {
+"anchor": "qp",
+"desc": "Quasipolynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qp"
+},
+"QPLIN": {
+"anchor": "qplin",
+"desc": "Linear Quasipolynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qplin"
+},
+"QPSPACE": {
+"anchor": "qpspace",
+"desc": "Quasipolynomial-Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qpspace"
+},
+"QRG": {
+"anchor": "qrg",
+"desc": "Quantum Refereed Games [Gut05]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qrg"
+},
+"QS_2P": {
+"anchor": "qs2p",
+"desc": "Quantum S_2P",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qs2p"
+},
+"QSZK": {
+"anchor": "qszk",
+"desc": "Quantum Statistical Zero-Knowledge [Wat02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Q#qszk"
+},
+"R": {
+"anchor": "r",
+"desc": "Recursive Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#r"
+},
+"R_HL": {
+"anchor": "rhl",
+"desc": "Randomized Halting Logarithmic-Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rhl"
+},
+"RBQP": {
+"anchor": "rbqp",
+"desc": "Strict Quantum RP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rbqp"
+},
+"RE": {
+"anchor": "re",
+"desc": "Recursively Enumerable Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#re"
+},
+"REG": {
+"anchor": "reg",
+"desc": "Regular Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#reg"
+},
+"RG": {
+"anchor": "rg",
+"desc": "Refereed Games",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rg"
+},
+"RG[1]": {
+"anchor": "rg1",
+"desc": "One-Round Refereed Games",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rg1"
+},
+"RL": {
+"anchor": "rl",
+"desc": "Randomized Logarithmic-Space",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rl"
+},
+"RNC": {
+"anchor": "rnc",
+"desc": "Randomized NC",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rnc"
+},
+"RP": {
+"anchor": "rp",
+"desc": "Randomized Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rp"
+},
+"RP^{NP}": {
+"anchor": "rpnp",
+"desc": "RP With NP Oracle",
+"zoo": null
+},
+"RP^{PromiseUP}": {
+"anchor": "rppromiseup",
+"desc": "RP With Promise UP Oracle",
+"zoo": null
+},
+"RPE": {
+"anchor": "rpe",
+"desc": "Randomized E",
+"zoo": null
+},
+"RQP": {
+"anchor": "rqp",
+"desc": "One-sided Error Extension of EQP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:R#rqp"
+},
+"S_2P": {
+"anchor": "s2p",
+"desc": "Second Level of the Symmetric Hierarchy [RS98]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#s2p"
+},
+"SAC^0": {
+"anchor": "sac0",
+"desc": "Semi-Unbounded-Fanin AC^0 [BCD+89]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sac0"
+},
+"SAC^1": {
+"anchor": "sac1",
+"desc": "Semi-Unbounded-Fanin AC^1 [BCD+89]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sac1"
+},
+"SBP": {
+"anchor": "sbp",
+"desc": "Small Bounded-Error Probability [BGM02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sbp"
+},
+"SC": {
+"anchor": "sc",
+"desc": "Steve's Class",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sc"
+},
+"SEH": {
+"anchor": "seh",
+"desc": "Strong Exponential Hierarchy",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#seh"
+},
+"SF_2": {
+"anchor": "sf2",
+"desc": "Width-2 Bottleneck Turing Machines [CF91]",
+"zoo": null
+},
+"SF_3": {
+"anchor": "sf3",
+"desc": "Width-3 Bottleneck Turing Machines [CF91]",
+"zoo": null
+},
+"SF_4": {
+"anchor": "sf4",
+"desc": "Width-4 Bottleneck Turing Machines [CF91]",
+"zoo": null
+},
+"Sigma_2P": {
+"anchor": "sigma2p",
+"desc": "NP With NP Oracle",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sigma2p"
+},
+"Sigma_3P": {
+"anchor": "sigma3p",
+"desc": "NP With Sigma_2P Oracle",
+"zoo": null
+},
+"SPARSE": {
+"anchor": "sparse",
+"desc": "Sparse Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sparse"
+},
+"SPL": {
+"anchor": "spl",
+"desc": "Stoic PL",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#spl"
+},
+"SPP": {
+"anchor": "spp",
+"desc": "Stoic PP [FFK94]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#spp"
+},
+"SQG": {
+"anchor": "sqg",
+"desc": "Short Quantum Games [GW05]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#sqg"
+},
+"SUBEXP": {
+"anchor": "subexp",
+"desc": "Deterministic Subexponential-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#subexp"
+},
+"SZK": {
+"anchor": "szk",
+"desc": "Statistical Zero Knowledge",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:S#szk"
+},
+"TALLY": {
+"anchor": "tally",
+"desc": "Tally Languages",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:T#tally"
+},
+"TC^0": {
+"anchor": "tc0",
+"desc": "Constant-Depth Threshold Circuits",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:T#tc0"
+},
+"TC^0/poly": {
+"anchor": "tc0poly",
+"desc": "Non-uniform TC^0",
+"zoo": null
+},
+"TreeBQP": {
+"anchor": "treebqp",
+"desc": "BQP Restricted To Tree States [Aar03b]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:T#treebqp"
+},
+"UAP": {
+"anchor": "uap",
+"desc": "Unambiguous Alternating Polynomial-Time [NR98]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:U#uap"
+},
+"UE": {
+"anchor": "ue",
+"desc": "Unambiguous Exponential-Time With Linear Exponent",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:U#ue"
+},
+"UL": {
+"anchor": "ul",
+"desc": "Unambiguous L",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:U#ul"
+},
+"UP": {
+"anchor": "up",
+"desc": "Unambiguous Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:U#up"
+},
+"US": {
+"anchor": "us",
+"desc": "Unique Polynomial-Time [BG82]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:U#us"
+},
+"WAPP": {
+"anchor": "wapp",
+"desc": "Weak Almost-Wide PP [BGM02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:W#wapp"
+},
+"WPP": {
+"anchor": "wpp",
+"desc": "Wide PP [FFK94]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:W#wpp"
+},
+"XOR-MIP*[2,1]": {
+"anchor": "xormipstar21",
+"desc": "MIP*[2,1] With 1-Bit Proofs [CHT+04]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:X#xormipstar21"
+},
+"YP": {
+"anchor": "yp",
+"desc": "Your Polynomial-Time or Yaroslav-Percival",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Y#yp"
+},
+"YPP": {
+"anchor": "ypp",
+"desc": "Yaroslav BPP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Y#ypp"
+},
+"YQP": {
+"anchor": "yqp",
+"desc": "Yaroslav BQP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Y#yqp"
+},
+"ZBQP": {
+"anchor": "zbqp",
+"desc": "Strict Quantum ZPP",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Z#zbqp"
+},
+"ZPE": {
+"anchor": "zpe",
+"desc": "Zero-Error Probabilistic E",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Z#zpe"
+},
+"ZPP": {
+"anchor": "zpp",
+"desc": "Zero-Error Probabilistic Polynomial-Time",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Z#zpp"
+},
+"ZPP^{NP}": {
+"anchor": "zppnp",
+"desc": "ZPP With NP Oracle",
+"zoo": null
+},
+"ZQP": {
+"anchor": "zqp",
+"desc": "Zero-Error Extension of EQP [BW03] [Nis02]",
+"zoo": "https://complexityzoo.uwaterloo.ca/Complexity_Zoo:Z#zqp"
+}
+},
+"incl": [
+[
+"4-PBP",
+"(k>=5)-PBP",
+[
+"bar89"
+]
+],
+[
+"MAJORITY",
+"(k>=5)-PBP",
+[
+"bar89"
+]
+],
+[
+"(k>=5)-PBP",
+"NC^1",
+[
+"bar89"
+]
+],
+[
+"(k>=5)-PBP",
+"PBP",
+[
+"bar89"
+]
+],
+[
+"P/poly",
+"(NP-cap-coNP)/poly",
+[]
+],
+[
+"cocap.NP",
+"(NP-cap-coNP)/poly",
+[]
+],
+[
+"(NP-cap-coNP)/poly",
+"cocap.NP/poly",
+[]
+],
+[
+"EXP",
+"+EXP",
+[]
+],
+[
+"UE",
+"+EXP",
+[]
+],
+[
+"+EXP",
+"EXPSPACE",
+[]
+],
+[
+"SPL",
+"+L",
+[
+"gw96",
+"cks81"
+]
+],
+[
+"+L",
+"+L/poly",
+[
+"gw96",
+"cks81"
+]
+],
+[
+"+L",
+"+SAC^1",
+[
+"gw96",
+"cks81"
+]
+],
+[
+"+L",
+"AL",
+[
+"gw96",
+"cks81"
+]
+],
+[
+"+L",
+"+L/poly",
+[
+"gw96"
+]
+],
+[
+"NL/poly",
+"+L/poly",
+[
+"gw96"
+]
+],
+[
+"+L/poly",
+"P/poly",
+[
+"gw96"
+]
+],
+[
+"NT*",
+"+P",
+[
+"ghj91"
+]
+],
+[
+"SPP",
+"+P",
+[
+"ghj91"
+]
+],
+[
+"+P",
+"ModP",
+[
+"ghj91"
+]
+],
+[
+"+P",
+"SF_2",
+[
+"ghj91"
+]
+],
+[
+"NC^0",
+"+SAC^0",
+[
+"moo99"
+]
+],
+[
+"PARITY",
+"+SAC^0",
+[
+"moo99"
+]
+],
+[
+"+SAC^0",
+"AC^0[2]",
+[
+"moo99"
+]
+],
+[
+"+SAC^0",
+"QNC_f^0",
+[
+"moo99"
+]
+],
+[
+"+L",
+"+SAC^1",
+[
+"gw96",
+"gw96"
+]
+],
+[
+"SAC^1",
+"+SAC^1",
+[
+"gw96",
+"gw96"
+]
+],
+[
+"+SAC^1",
+"NC^2",
+[
+"gw96",
+"gw96"
+]
+],
+[
+"CFL",
+"1NAuxPDA^p",
+[
+"bra77",
+"bra77"
+]
+],
+[
+"1NAuxPDA^p",
+"SAC^1",
+[
+"bra77",
+"bra77"
+]
+],
+[
+"PARITY",
+"2-PBP",
+[]
+],
+[
+"2-PBP",
+"3-PBP",
+[]
+],
+[
+"2-PBP",
+"AC^0[2]",
+[]
+],
+[
+"2-PBP",
+"3-PBP",
+[]
+],
+[
+"3-PBP",
+"4-PBP",
+[]
+],
+[
+"3-PBP",
+"4-PBP",
+[
+"bt88"
+]
+],
+[
+"4-PBP",
+"(k>=5)-PBP",
+[
+"bt88"
+]
+],
+[
+"4-PBP",
+"ACC^0",
+[
+"bt88"
+]
+],
+[
+"QMA",
+"A_0PP",
+[
+"vya03",
+"vya03"
+]
+],
+[
+"co.C_=P",
+"A_0PP",
+[
+"vya03",
+"vya03"
+]
+],
+[
+"A_0PP",
+"PP",
+[
+"vya03",
+"vya03"
+]
+],
+[
+"AWPP",
+"cocap.A_0PP",
+[
+"vya03",
+"vya03"
+]
+],
+[
+"EP",
+"cocap.A_0PP",
+[
+"vya03",
+"vya03"
+]
+],
+[
+"SAC^0",
+"AC^0",
+[]
+],
+[
+"AC^0",
+"AC^0[2]",
+[]
+],
+[
+"AC^0",
+"FOLL",
+[]
+],
+[
+"AC^0",
+"MAC^0",
+[]
+],
+[
+"AC^0",
+"QAC^0",
+[]
+],
+[
+"+SAC^0",
+"AC^0[2]",
+[]
+],
+[
+"2-PBP",
+"AC^0[2]",
+[]
+],
+[
+"AC^0",
+"AC^0[2]",
+[]
+],
+[
+"AC^0[2]",
+"ACC^0",
+[]
+],
+[
+"FOLL",
+"AC^1",
+[]
+],
+[
+"SAC^1",
+"AC^1",
+[]
+],
+[
+"AC^1",
+"NC^2",
+[]
+],
+[
+"4-PBP",
+"ACC^0",
+[
+"bt88"
+]
+],
+[
+"AC^0[2]",
+"ACC^0",
+[
+"bt88"
+]
+],
+[
+"ACC^0",
+"QACC^0",
+[
+"bt88"
+]
+],
+[
+"ACC^0",
+"TC^0",
+[
+"bt88"
+]
+],
+[
+"RE",
+"AH",
+[]
+],
+[
+"AH",
+"ALL",
+[]
+],
+[
+"+L",
+"AL",
+[
+"cks81",
+"cks81",
+"cks81"
+]
+],
+[
+"L^{DET}",
+"AL",
+[
+"cks81",
+"cks81",
+"cks81"
+]
+],
+[
+"AL",
+"P",
+[
+"cks81",
+"cks81",
+"cks81"
+]
+],
+[
+"AH",
+"ALL",
+[]
+],
+[
+"Coh",
+"ALL",
+[]
+],
+[
+"NEXP/poly",
+"ALL",
+[]
+],
+[
+"Nearly-P",
+"ALL",
+[]
+],
+[
+"P-Sel",
+"ALL",
+[]
+],
+[
+"PL_{infty}",
+"ALL",
+[]
+],
+[
+"QMIP",
+"ALL",
+[]
+],
+[
+"PSPACE",
+"Almost-PSPACE",
+[]
+],
+[
+"Almost-PSPACE",
+"BPEXP",
+[]
+],
+[
+"SBP",
+"AM",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"AM",
+"AM[polylog]",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"AM",
+"BPP^{NP}",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"AM",
+"NP/poly",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"AM",
+"QAM",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"AM",
+"co.Sigma_2P",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"SZK",
+"cocap.AM",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"cocap.AM",
+"ZPP^{NP}",
+[
+"bm88",
+"bm88",
+"bgm02"
+]
+],
+[
+"AM",
+"AM[polylog]",
+[]
+],
+[
+"AM[polylog]",
+"IP",
+[]
+],
+[
+"MA_{EXP}",
+"AM_{EXP}",
+[]
+],
+[
+"AM_{EXP}",
+"IP_{EXP}",
+[]
+],
+[
+"AM_{EXP}",
+"co.NEXP^{NP}",
+[]
+],
+[
+"ModP",
+"AmpMP",
+[
+"kt96"
+]
+],
+[
+"AmpMP",
+"MP",
+[
+"kt96"
+]
+],
+[
+"TreeBQP",
+"AmpP-BQP",
+[]
+],
+[
+"AmpP-BQP",
+"BQP",
+[]
+],
+[
+"AmpP-BQP",
+"cocap.Sigma_3P",
+[]
+],
+[
+"AWPP",
+"APP",
+[
+"fen02"
+]
+],
+[
+"APP",
+"PP",
+[
+"fen02"
+]
+],
+[
+"BPP",
+"AVBPP",
+[]
+],
+[
+"AVBPP",
+"HeurBPP",
+[]
+],
+[
+"E",
+"AvgE",
+[]
+],
+[
+"AvgE",
+"EE",
+[]
+],
+[
+"P",
+"AvgP",
+[]
+],
+[
+"AvgP",
+"E",
+[]
+],
+[
+"AvgP",
+"HeurBPP",
+[]
+],
+[
+"AvgP",
+"Nearly-P",
+[]
+],
+[
+"BQP",
+"AWPP",
+[
+"fen02",
+"fr98",
+"bgm02"
+]
+],
+[
+"WAPP",
+"AWPP",
+[
+"fen02",
+"fr98",
+"bgm02"
+]
+],
+[
+"WPP",
+"AWPP",
+[
+"fen02",
+"fr98",
+"bgm02"
+]
+],
+[
+"AWPP",
+"APP",
+[
+"fen02",
+"fr98",
+"bgm02"
+]
+],
+[
+"AWPP",
+"cocap.A_0PP",
+[
+"fen02",
+"fr98",
+"bgm02"
+]
+],
+[
+"beta_2P",
+"QPLIN",
+[]
+],
+[
+"beta_2P",
+"betaP",
+[]
+],
+[
+"P",
+"cocap.beta_2P",
+[]
+],
+[
+"beta_2P",
+"betaP",
+[]
+],
+[
+"betaP",
+"NP",
+[]
+],
+[
+"betaP",
+"QP",
+[]
+],
+[
+"BH_2",
+"BH",
+[]
+],
+[
+"BH",
+"P^{NP[log]}",
+[]
+],
+[
+"US",
+"BH_2",
+[]
+],
+[
+"BH_2",
+"BH",
+[]
+],
+[
+"PH",
+"BP.PP",
+[
+"mw05"
+]
+],
+[
+"PP",
+"BP.PP",
+[
+"mw05"
+]
+],
+[
+"QAM",
+"BP.PP",
+[
+"mw05"
+]
+],
+[
+"BP.PP",
+"CH",
+[
+"mw05"
+]
+],
+[
+"BP.PP",
+"PP/poly",
+[
+"mw05"
+]
+],
+[
+"BPQP",
+"BPE",
+[]
+],
+[
+"RPE",
+"BPE",
+[]
+],
+[
+"BPE",
+"BPEXP",
+[]
+],
+[
+"BPE",
+"cocap.MA_E",
+[]
+],
+[
+"BPEXP",
+"BPEE",
+[]
+],
+[
+"EE",
+"BPEE",
+[]
+],
+[
+"BPEE",
+"EESPACE",
+[]
+],
+[
+"Almost-PSPACE",
+"BPEXP",
+[]
+],
+[
+"BPE",
+"BPEXP",
+[]
+],
+[
+"EXP",
+"BPEXP",
+[]
+],
+[
+"BPEXP",
+"BPEE",
+[]
+],
+[
+"BPEXP",
+"cocap.MA_{EXP}",
+[]
+],
+[
+"RL",
+"BPL",
+[
+"nis92"
+]
+],
+[
+"BPL",
+"L/poly",
+[
+"nis92"
+]
+],
+[
+"BPL",
+"PL",
+[
+"nis92"
+]
+],
+[
+"BPL",
+"SC",
+[
+"nis92"
+]
+],
+[
+"RP",
+"BPP",
+[]
+],
+[
+"BPP",
+"AVBPP",
+[]
+],
+[
+"BPP",
+"BPP/log",
+[]
+],
+[
+"BPP",
+"BPQP",
+[]
+],
+[
+"BPP",
+"Check",
+[]
+],
+[
+"BPP",
+"FH",
+[]
+],
+[
+"BPP",
+"TreeBQP",
+[]
+],
+[
+"BPP",
+"cocap.N.BPP",
+[]
+],
+[
+"BPP",
+"cocap.NISZK",
+[]
+],
+[
+"BPP",
+"cocap.PZK",
+[]
+],
+[
+"BPP",
+"cocap.WAPP",
+[]
+],
+[
+"BPP",
+"cocap.XOR-MIP*[2,1]",
+[]
+],
+[
+"BPP/rlog",
+"BPP//log",
+[]
+],
+[
+"BPP//log",
+"P/poly",
+[]
+],
+[
+"BPP",
+"BPP/log",
+[]
+],
+[
+"P/log",
+"BPP/log",
+[]
+],
+[
+"BPP/log",
+"BPP/mlog",
+[]
+],
+[
+"BPP/log",
+"BQP/log",
+[]
+],
+[
+"BPP/log",
+"BPP/mlog",
+[]
+],
+[
+"BPP/mlog",
+"BPP/rlog",
+[]
+],
+[
+"BPP/mlog",
+"BQP/mlog",
+[]
+],
+[
+"BPP/mlog",
+"BPP/rlog",
+[]
+],
+[
+"BPP/rlog",
+"BPP//log",
+[]
+],
+[
+"BPP/rlog",
+"BQP/qlog",
+[]
+],
+[
+"AM",
+"BPP^{NP}",
+[
+"hht97"
+]
+],
+[
+"BPP_{path}",
+"BPP^{NP}",
+[
+"hht97"
+]
+],
+[
+"RP^{NP}",
+"BPP^{NP}",
+[
+"hht97"
+]
+],
+[
+"BPP^{NP}",
+"Delta_3P",
+[
+"hht97"
+]
+],
+[
+"BPP^{NP}",
+"SQG",
+[
+"hht97"
+]
+],
+[
+"P^{NP[log]}",
+"BPP_{path}",
+[
+"hht97",
+"hht97",
+"hht97",
+"bgm02"
+]
+],
+[
+"SBP",
+"BPP_{path}",
+[
+"hht97",
+"hht97",
+"hht97",
+"bgm02"
+]
+],
+[
+"BPP_{path}",
+"BPP^{NP}",
+[
+"hht97",
+"hht97",
+"hht97",
+"bgm02"
+]
+],
+[
+"BPP_{path}",
+"PP",
+[
+"hht97",
+"hht97",
+"hht97",
+"bgm02"
+]
+],
+[
+"BPP",
+"BPQP",
+[]
+],
+[
+"QP",
+"BPQP",
+[]
+],
+[
+"BPQP",
+"BPE",
+[]
+],
+[
+"BPQP",
+"QPSPACE",
+[]
+],
+[
+"AmpP-BQP",
+"BQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"FH",
+"BQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"QCFL",
+"BQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"QNC",
+"BQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"RQP",
+"BQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BQP",
+"AWPP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BQP",
+"BQP/log",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BQP",
+"DQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BQP",
+"YQP",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BQP",
+"cocap.NIQSZK",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BQP",
+"cocap.QCMA",
+[
+"fr98",
+"aar02b"
+]
+],
+[
+"BPP/log",
+"BQP/log",
+[]
+],
+[
+"BQP",
+"BQP/log",
+[]
+],
+[
+"BQP/log",
+"BQP/mlog",
+[]
+],
+[
+"BPP/mlog",
+"BQP/mlog",
+[]
+],
+[
+"BQP/log",
+"BQP/mlog",
+[]
+],
+[
+"BQP/mlog",
+"BQP/qlog",
+[]
+],
+[
+"BQP/poly",
+"BQP/mpoly",
+[]
+],
+[
+"BQP/mpoly",
+"BQP/qpoly",
+[]
+],
+[
+"BQP/qlog",
+"BQP/poly",
+[
+"ny03"
+]
+],
+[
+"P/poly",
+"BQP/poly",
+[
+"ny03"
+]
+],
+[
+"BQP/poly",
+"BQP/mpoly",
+[
+"ny03"
+]
+],
+[
+"BPP/rlog",
+"BQP/qlog",
+[
+"ny03"
+]
+],
+[
+"BQP/mlog",
+"BQP/qlog",
+[
+"ny03"
+]
+],
+[
+"BQP/qlog",
+"BQP/poly",
+[
+"ny03"
+]
+],
+[
+"BQP/mpoly",
+"BQP/qpoly",
+[
+"aar04b"
+]
+],
+[
+"YQP",
+"BQP/qpoly",
+[
+"aar04b"
+]
+],
+[
+"BQP/qpoly",
+"PP/poly",
+[
+"aar04b"
+]
+],
+[
+"C_=L",
+"PL",
+[]
+],
+[
+"NL",
+"cocap.C_=L",
+[]
+],
+[
+"SPL",
+"cocap.C_=L",
+[]
+],
+[
+"EP",
+"C_=P",
+[
+"vya03",
+"bhr00"
+]
+],
+[
+"C_=P",
+"co.A_0PP",
+[
+"vya03",
+"bhr00"
+]
+],
+[
+"WPP",
+"cocap.C_=P",
+[
+"vya03",
+"bhr00"
+]
+],
+[
+"CFL",
+"1NAuxPDA^p",
+[
+"bra77"
+]
+],
+[
+"CFL",
+"GCSL",
+[
+"bra77"
+]
+],
+[
+"CFL",
+"NLIN",
+[
+"bra77"
+]
+],
+[
+"CFL",
+"QCFL",
+[
+"bra77"
+]
+],
+[
+"DCFL",
+"cocap.CFL",
+[
+"bra77"
+]
+],
+[
+"MAJORITY",
+"cocap.CFL",
+[
+"bra77"
+]
+],
+[
+"BP.PP",
+"CH",
+[
+"ogi94",
+"her97"
+]
+],
+[
+"MP^{#P}",
+"CH",
+[
+"ogi94",
+"her97"
+]
+],
+[
+"SF_4",
+"CH",
+[
+"ogi94",
+"her97"
+]
+],
+[
+"CH",
+"PSPACE",
+[
+"ogi94",
+"her97"
+]
+],
+[
+"BPP",
+"Check",
+[]
+],
+[
+"Check",
+"cocap.frIP",
+[]
+],
+[
+"frIP",
+"Coh",
+[
+"yao90b"
+]
+],
+[
+"Coh",
+"ALL",
+[
+"yao90b"
+]
+],
+[
+"compNP",
+"compIP",
+[
+"bg94"
+]
+],
+[
+"compIP",
+"IP",
+[
+"bg94"
+]
+],
+[
+"compIP",
+"frIP",
+[
+"bg94"
+]
+],
+[
+"compNP",
+"NP",
+[]
+],
+[
+"compNP",
+"compIP",
+[]
+],
+[
+"P",
+"cocap.compNP",
+[]
+],
+[
+"GCSL",
+"CSL",
+[
+"kur64"
+]
+],
+[
+"CSL",
+"NLINSPACE",
+[
+"kur64"
+]
+],
+[
+"PBP",
+"cocap.CSL",
+[
+"kur64"
+]
+],
+[
+"CZK",
+"IP",
+[]
+],
+[
+"SZK",
+"cocap.CZK",
+[]
+],
+[
+"REG",
+"DCFL",
+[
+"coo79"
+]
+],
+[
+"DCFL",
+"LIN",
+[
+"coo79"
+]
+],
+[
+"DCFL",
+"SC",
+[
+"coo79"
+]
+],
+[
+"DCFL",
+"cocap.CFL",
+[
+"coo79"
+]
+],
+[
+"P^{FewP}",
+"Delta_2P",
+[
+"ogi94",
+"rs98"
+]
+],
+[
+"P^{NP[log^2]}",
+"Delta_2P",
+[
+"ogi94",
+"rs98"
+]
+],
+[
+"Delta_2P",
+"P^{QMA}",
+[
+"ogi94",
+"rs98"
+]
+],
+[
+"Delta_2P",
+"SF_2",
+[
+"ogi94",
+"rs98"
+]
+],
+[
+"Delta_2P",
+"S_2P",
+[
+"ogi94",
+"rs98"
+]
+],
+[
+"BPP^{NP}",
+"Delta_3P",
+[]
+],
+[
+"Sigma_2P",
+"Delta_3P",
+[]
+],
+[
+"Delta_3P",
+"cocap.Sigma_3P",
+[]
+],
+[
+"BQP",
+"DQP",
+[
+"aar02b",
+"aar02b",
+"aar02b"
+]
+],
+[
+"SZK",
+"DQP",
+[
+"aar02b",
+"aar02b",
+"aar02b"
+]
+],
+[
+"DQP",
+"EXP",
+[
+"aar02b",
+"aar02b",
+"aar02b"
+]
+],
+[
+"AvgP",
+"E",
+[
+"ghj91"
+]
+],
+[
+"NLINSPACE",
+"E",
+[
+"ghj91"
+]
+],
+[
+"NT",
+"E",
+[
+"ghj91"
+]
+],
+[
+"Q",
+"E",
+[
+"ghj91"
+]
+],
+[
+"SUBEXP",
+"E",
+[
+"ghj91"
+]
+],
+[
+"E",
+"AvgE",
+[
+"ghj91"
+]
+],
+[
+"E",
+"EXP",
+[
+"ghj91"
+]
+],
+[
+"E",
+"ZPE",
+[
+"ghj91"
+]
+],
+[
+"E",
+"cocap.UE",
+[
+"ghj91"
+]
+],
+[
+"AvgE",
+"EE",
+[]
+],
+[
+"ESPACE",
+"EE",
+[]
+],
+[
+"EXP",
+"EE",
+[]
+],
+[
+"EE",
+"BPEE",
+[]
+],
+[
+"EE",
+"EEXP",
+[]
+],
+[
+"EE",
+"cocap.NEE",
+[]
+],
+[
+"EESPACE",
+"EEE",
+[]
+],
+[
+"EEXP",
+"EEE",
+[]
+],
+[
+"EEE",
+"cocap.NEEE",
+[]
+],
+[
+"BPEE",
+"EESPACE",
+[]
+],
+[
+"EXPSPACE",
+"EESPACE",
+[]
+],
+[
+"NEE",
+"EESPACE",
+[]
+],
+[
+"EESPACE",
+"EEE",
+[]
+],
+[
+"EE",
+"EEXP",
+[]
+],
+[
+"EXPSPACE",
+"EEXP",
+[]
+],
+[
+"EEXP",
+"EEE",
+[]
+],
+[
+"EEXP",
+"cocap.NEEXP",
+[]
+],
+[
+"MA_E",
+"EH",
+[]
+],
+[
+"PH",
+"EH",
+[]
+],
+[
+"EH",
+"ESPACE",
+[]
+],
+[
+"EH",
+"EXPH",
+[]
+],
+[
+"NEEE",
+"ELEMENTARY",
+[]
+],
+[
+"ELEMENTARY",
+"PR",
+[]
+],
+[
+"FewP",
+"EP",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"HalfP",
+"EP",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"EP",
+"C_=P",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"EP",
+"Mod_3P",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"EP",
+"Mod_5P",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"EP",
+"NP",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"EP",
+"cocap.A_0PP",
+[
+"bhr00",
+"bhr00"
+]
+],
+[
+"HalfP",
+"EQP",
+[
+"fr98",
+"bb92"
+]
+],
+[
+"EQP",
+"LWPP",
+[
+"fr98",
+"bb92"
+]
+],
+[
+"EQP",
+"ZQP",
+[
+"fr98",
+"bb92"
+]
+],
+[
+"EH",
+"ESPACE",
+[]
+],
+[
+"QPSPACE",
+"ESPACE",
+[]
+],
+[
+"ESPACE",
+"EE",
+[]
+],
+[
+"ESPACE",
+"EXPSPACE",
+[]
+],
+[
+"DQP",
+"EXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"E",
+"EXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"HeurBPP",
+"EXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"RG",
+"EXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"SQG",
+"EXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"EXP",
+"+EXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"EXP",
+"BPEXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"EXP",
+"EE",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"EXP",
+"EXP/poly",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"EXP",
+"cocap.NEXP",
+[
+"aar02b",
+"km92",
+"gut05"
+]
+],
+[
+"EXP",
+"EXP/poly",
+[]
+],
+[
+"PP/poly",
+"EXP/poly",
+[]
+],
+[
+"EXP/poly",
+"NEXP/poly",
+[]
+],
+[
+"NEXP",
+"EXP^{NP}",
+[]
+],
+[
+"EXP^{NP}",
+"cocap.NEXP^{NP}",
+[]
+],
+[
+"EH",
+"EXPH",
+[]
+],
+[
+"NEXP^{NP}",
+"EXPH",
+[]
+],
+[
+"EXPH",
+"EXPSPACE",
+[]
+],
+[
+"+EXP",
+"EXPSPACE",
+[]
+],
+[
+"ESPACE",
+"EXPSPACE",
+[]
+],
+[
+"EXPH",
+"EXPSPACE",
+[]
+],
+[
+"IP_{EXP}",
+"EXPSPACE",
+[]
+],
+[
+"PEXP",
+"EXPSPACE",
+[]
+],
+[
+"SEH",
+"EXPSPACE",
+[]
+],
+[
+"EXPSPACE",
+"EESPACE",
+[]
+],
+[
+"EXPSPACE",
+"EEXP",
+[]
+],
+[
+"FewP",
+"Few",
+[
+"kob89"
+]
+],
+[
+"Few",
+"P^{FewP}",
+[
+"kob89"
+]
+],
+[
+"FewUL",
+"FewL",
+[]
+],
+[
+"FewL",
+"LFew",
+[]
+],
+[
+"UP",
+"FewP",
+[
+"bhr00"
+]
+],
+[
+"FewP",
+"EP",
+[
+"bhr00"
+]
+],
+[
+"FewP",
+"Few",
+[
+"bhr00"
+]
+],
+[
+"UL",
+"FewUL",
+[]
+],
+[
+"FewUL",
+"FewL",
+[]
+],
+[
+"FewUL",
+"LogFew",
+[]
+],
+[
+"BPP",
+"FH",
+[]
+],
+[
+"FH",
+"BQP",
+[]
+],
+[
+"AC^0",
+"FOLL",
+[]
+],
+[
+"FOLL",
+"AC^1",
+[]
+],
+[
+"compIP",
+"frIP",
+[
+"yao90b",
+"frs88",
+"bg94"
+]
+],
+[
+"frIP",
+"Coh",
+[
+"yao90b",
+"frs88",
+"bg94"
+]
+],
+[
+"frIP",
+"MIP",
+[
+"yao90b",
+"frs88",
+"bg94"
+]
+],
+[
+"Check",
+"cocap.frIP",
+[
+"yao90b",
+"frs88",
+"bg94"
+]
+],
+[
+"CFL",
+"GCSL",
+[
+"dw86",
+"dw86"
+]
+],
+[
+"GCSL",
+"CSL",
+[
+"dw86",
+"dw86"
+]
+],
+[
+"GCSL",
+"Q",
+[
+"dw86",
+"dw86"
+]
+],
+[
+"GCSL",
+"SAC^1",
+[
+"dw86",
+"dw86"
+]
+],
+[
+"HalfP",
+"EP",
+[
+"bb92"
+]
+],
+[
+"HalfP",
+"EQP",
+[
+"bb92"
+]
+],
+[
+"HalfP",
+"RP",
+[
+"bb92"
+]
+],
+[
+"P",
+"cocap.HalfP",
+[
+"bb92"
+]
+],
+[
+"AVBPP",
+"HeurBPP",
+[]
+],
+[
+"AvgP",
+"HeurBPP",
+[]
+],
+[
+"HeurBPP",
+"EXP",
+[]
+],
+[
+"P/log",
+"IC[log,poly]",
+[]
+],
+[
+"IC[log,poly]",
+"P/poly",
+[]
+],
+[
+"AM[polylog]",
+"IP",
+[]
+],
+[
+"CZK",
+"IP",
+[]
+],
+[
+"compIP",
+"IP",
+[]
+],
+[
+"IP",
+"MIP",
+[]
+],
+[
+"IP",
+"MIP*",
+[]
+],
+[
+"IP",
+"PSPACE",
+[]
+],
+[
+"IP",
+"QIP",
+[]
+],
+[
+"AM_{EXP}",
+"IP_{EXP}",
+[]
+],
+[
+"IP_{EXP}",
+"EXPSPACE",
+[]
+],
+[
+"IP_{EXP}",
+"MIP_{EXP}",
+[]
+],
+[
+"NC^1",
+"L",
+[
+"bor77"
+]
+],
+[
+"PBP",
+"L",
+[
+"bor77"
+]
+],
+[
+"L",
+"cocap.R_HL",
+[
+"bor77"
+]
+],
+[
+"L",
+"cocap.UL",
+[
+"bor77"
+]
+],
+[
+"BPL",
+"L/poly",
+[]
+],
+[
+"TC^0/poly",
+"L/poly",
+[]
+],
+[
+"L/poly",
+"NL/poly",
+[]
+],
+[
+"PL",
+"L^{DET}",
+[
+"cks81",
+"bcp83",
+"bcp83"
+]
+],
+[
+"L^{DET}",
+"AL",
+[
+"cks81",
+"bcp83",
+"bcp83"
+]
+],
+[
+"L^{DET}",
+"NC^2",
+[
+"cks81",
+"bcp83",
+"bcp83"
+]
+],
+[
+"FewL",
+"LFew",
+[
+"arz99",
+"arz99"
+]
+],
+[
+"LogFew",
+"LFew",
+[
+"arz99",
+"arz99"
+]
+],
+[
+"LFew",
+"NL",
+[
+"arz99",
+"arz99"
+]
+],
+[
+"LFew",
+"SPL",
+[
+"arz99",
+"arz99"
+]
+],
+[
+"DCFL",
+"LIN",
+[]
+],
+[
+"LIN",
+"P",
+[]
+],
+[
+"LIN",
+"cocap.NLIN",
+[]
+],
+[
+"FewUL",
+"LogFew",
+[]
+],
+[
+"LogFew",
+"LFew",
+[]
+],
+[
+"EQP",
+"LWPP",
+[
+"fr98"
+]
+],
+[
+"SPP",
+"LWPP",
+[
+"fr98"
+]
+],
+[
+"LWPP",
+"WPP",
+[
+"fr98"
+]
+],
+[
+"N.BPP",
+"MA",
+[
+"bgm02",
+"rs98"
+]
+],
+[
+"MA",
+"MA_E",
+[
+"bgm02",
+"rs98"
+]
+],
+[
+"MA",
+"QCMA",
+[
+"bgm02",
+"rs98"
+]
+],
+[
+"MA",
+"SBP",
+[
+"bgm02",
+"rs98"
+]
+],
+[
+"MA",
+"S_2P",
+[
+"bgm02",
+"rs98"
+]
+],
+[
+"YPP",
+"cocap.MA",
+[
+"bgm02",
+"rs98"
+]
+],
+[
+"MA",
+"MA_E",
+[]
+],
+[
+"NE",
+"MA_E",
+[]
+],
+[
+"MA_E",
+"EH",
+[]
+],
+[
+"MA_E",
+"MA_{EXP}",
+[]
+],
+[
+"BPE",
+"cocap.MA_E",
+[]
+],
+[
+"MA_E",
+"MA_{EXP}",
+[
+"ver92"
+]
+],
+[
+"NEXP",
+"MA_{EXP}",
+[
+"ver92"
+]
+],
+[
+"MA_{EXP}",
+"AM_{EXP}",
+[
+"ver92"
+]
+],
+[
+"MA_{EXP}",
+"PEXP",
+[
+"ver92"
+]
+],
+[
+"MA_{EXP}",
+"cocap.NEXP^{NP}",
+[
+"ver92"
+]
+],
+[
+"BPEXP",
+"cocap.MA_{EXP}",
+[
+"ver92"
+]
+],
+[
+"AC^0",
+"MAC^0",
+[]
+],
+[
+"MAJORITY",
+"MAC^0",
+[]
+],
+[
+"MAC^0",
+"TC^0",
+[]
+],
+[
+"NONE",
+"MAJORITY",
+[]
+],
+[
+"MAJORITY",
+"(k>=5)-PBP",
+[]
+],
+[
+"MAJORITY",
+"MAC^0",
+[]
+],
+[
+"MAJORITY",
+"PT_1",
+[]
+],
+[
+"MAJORITY",
+"cocap.CFL",
+[]
+],
+[
+"IP",
+"MIP",
+[
+"frs88"
+]
+],
+[
+"frIP",
+"MIP",
+[
+"frs88"
+]
+],
+[
+"MIP",
+"QMIP_{ne}",
+[
+"frs88"
+]
+],
+[
+"IP",
+"MIP*",
+[]
+],
+[
+"XOR-MIP*[2,1]",
+"MIP*",
+[]
+],
+[
+"MIP*",
+"QMIP",
+[]
+],
+[
+"IP_{EXP}",
+"MIP_{EXP}",
+[]
+],
+[
+"MIP_{EXP}",
+"NEEXP",
+[]
+],
+[
+"EP",
+"Mod_3P",
+[]
+],
+[
+"SPP",
+"Mod_3P",
+[]
+],
+[
+"Mod_3P",
+"ModP",
+[]
+],
+[
+"Mod_3P",
+"SF_3",
+[]
+],
+[
+"EP",
+"Mod_5P",
+[]
+],
+[
+"SPP",
+"Mod_5P",
+[]
+],
+[
+"Mod_5P",
+"ModP",
+[]
+],
+[
+"+P",
+"ModP",
+[
+"kt96"
+]
+],
+[
+"Mod_3P",
+"ModP",
+[
+"kt96"
+]
+],
+[
+"Mod_5P",
+"ModP",
+[
+"kt96"
+]
+],
+[
+"ModP",
+"AmpMP",
+[
+"kt96"
+]
+],
+[
+"AmpMP",
+"MP",
+[
+"tod89"
+]
+],
+[
+"PH",
+"MP",
+[
+"tod89"
+]
+],
+[
+"MP",
+"P^{#P[1]}",
+[
+"tod89"
+]
+],
+[
+"P^{PP}",
+"MP^{#P}",
+[]
+],
+[
+"MP^{#P}",
+"CH",
+[]
+],
+[
+"NP",
+"N.BPP",
+[]
+],
+[
+"N.BPP",
+"MA",
+[]
+],
+[
+"N.BPP",
+"N.NISZK",
+[]
+],
+[
+"BPP",
+"cocap.N.BPP",
+[]
+],
+[
+"N.BPP",
+"N.NISZK",
+[]
+],
+[
+"NISZK",
+"N.NISZK",
+[]
+],
+[
+"N.NISZK",
+"NP/poly",
+[]
+],
+[
+"N.NISZK",
+"Sigma_2P",
+[]
+],
+[
+"NC^2",
+"NC",
+[
+"bor77"
+]
+],
+[
+"NC",
+"P",
+[
+"bor77"
+]
+],
+[
+"NC",
+"cocap.RNC",
+[
+"bor77"
+]
+],
+[
+"NC",
+"polyL",
+[
+"bor77"
+]
+],
+[
+"NONE",
+"NC^0",
+[]
+],
+[
+"NC^0",
+"+SAC^0",
+[]
+],
+[
+"NC^0",
+"PL_1",
+[]
+],
+[
+"NC^0",
+"QNC^0",
+[]
+],
+[
+"NC^0",
+"cocap.SAC^0",
+[]
+],
+[
+"(k>=5)-PBP",
+"NC^1",
+[
+"bor77",
+"bar89"
+]
+],
+[
+"REG",
+"NC^1",
+[
+"bor77",
+"bar89"
+]
+],
+[
+"TC^0",
+"NC^1",
+[
+"bor77",
+"bar89"
+]
+],
+[
+"NC^1",
+"L",
+[
+"bor77",
+"bar89"
+]
+],
+[
+"NC^1",
+"QNC^1",
+[
+"bor77",
+"bar89"
+]
+],
+[
+"+SAC^1",
+"NC^2",
+[
+"bcp83"
+]
+],
+[
+"AC^1",
+"NC^2",
+[
+"bcp83"
+]
+],
+[
+"L^{DET}",
+"NC^2",
+[
+"bcp83"
+]
+],
+[
+"NC^2",
+"NC",
+[
+"bcp83"
+]
+],
+[
+"NP",
+"NE",
+[]
+],
+[
+"RPE",
+"NE",
+[]
+],
+[
+"UE",
+"NE",
+[]
+],
+[
+"NE",
+"MA_E",
+[]
+],
+[
+"NE",
+"NE/poly",
+[]
+],
+[
+"NE",
+"NEXP",
+[]
+],
+[
+"NE",
+"NE/poly",
+[]
+],
+[
+"NP/poly",
+"NE/poly",
+[]
+],
+[
+"NE/poly",
+"NEXP/poly",
+[]
+],
+[
+"AvgP",
+"Nearly-P",
+[]
+],
+[
+"P-Close",
+"Nearly-P",
+[]
+],
+[
+"Nearly-P",
+"ALL",
+[]
+],
+[
+"NEXP",
+"NEE",
+[]
+],
+[
+"NEE",
+"EESPACE",
+[]
+],
+[
+"NEE",
+"NEEXP",
+[]
+],
+[
+"EE",
+"cocap.NEE",
+[]
+],
+[
+"NEEXP",
+"NEEE",
+[]
+],
+[
+"NEEE",
+"ELEMENTARY",
+[]
+],
+[
+"EEE",
+"cocap.NEEE",
+[]
+],
+[
+"MIP_{EXP}",
+"NEEXP",
+[]
+],
+[
+"NEE",
+"NEEXP",
+[]
+],
+[
+"NEEXP",
+"NEEE",
+[]
+],
+[
+"EEXP",
+"cocap.NEEXP",
+[]
+],
+[
+"NE",
+"NEXP",
+[
+"km02",
+"km02"
+]
+],
+[
+"QMIP_{le}",
+"NEXP",
+[
+"km02",
+"km02"
+]
+],
+[
+"QMIP_{ne}",
+"NEXP",
+[
+"km02",
+"km02"
+]
+],
+[
+"NEXP",
+"EXP^{NP}",
+[
+"km02",
+"km02"
+]
+],
+[
+"NEXP",
+"MA_{EXP}",
+[
+"km02",
+"km02"
+]
+],
+[
+"NEXP",
+"NEE",
+[
+"km02",
+"km02"
+]
+],
+[
+"NEXP",
+"NEXP/poly",
+[
+"km02",
+"km02"
+]
+],
+[
+"NEXP",
+"SEH",
+[
+"km02",
+"km02"
+]
+],
+[
+"EXP",
+"cocap.NEXP",
+[
+"km02",
+"km02"
+]
+],
+[
+"QRG",
+"cocap.NEXP",
+[
+"km02",
+"km02"
+]
+],
+[
+"EXP/poly",
+"NEXP/poly",
+[]
+],
+[
+"NE/poly",
+"NEXP/poly",
+[]
+],
+[
+"NEXP",
+"NEXP/poly",
+[]
+],
+[
+"NEXP/poly",
+"ALL",
+[]
+],
+[
+"co.AM_{EXP}",
+"NEXP^{NP}",
+[]
+],
+[
+"NEXP^{NP}",
+"EXPH",
+[]
+],
+[
+"EXP^{NP}",
+"cocap.NEXP^{NP}",
+[]
+],
+[
+"MA_{EXP}",
+"cocap.NEXP^{NP}",
+[]
+],
+[
+"NISZK",
+"NIQSZK",
+[]
+],
+[
+"NIQSZK",
+"QSZK",
+[]
+],
+[
+"BQP",
+"cocap.NIQSZK",
+[]
+],
+[
+"NISZK",
+"N.NISZK",
+[
+"bg03"
+]
+],
+[
+"NISZK",
+"NIQSZK",
+[
+"bg03"
+]
+],
+[
+"NISZK",
+"NISZK_h",
+[
+"bg03"
+]
+],
+[
+"BPP",
+"cocap.NISZK",
+[
+"bg03"
+]
+],
+[
+"NISZK",
+"NISZK_h",
+[
+"bg03",
+"bg03"
+]
+],
+[
+"NISZK_h",
+"SZK",
+[
+"bg03",
+"bg03"
+]
+],
+[
+"LFew",
+"NL",
+[
+"sud78",
+"arz99"
+]
+],
+[
+"RL",
+"NL",
+[
+"sud78",
+"arz99"
+]
+],
+[
+"NL",
+"NL/poly",
+[
+"sud78",
+"arz99"
+]
+],
+[
+"NL",
+"SAC^1",
+[
+"sud78",
+"arz99"
+]
+],
+[
+"NL",
+"cocap.C_=L",
+[
+"sud78",
+"arz99"
+]
+],
+[
+"L/poly",
+"NL/poly",
+[
+"gw96"
+]
+],
+[
+"NL",
+"NL/poly",
+[
+"gw96"
+]
+],
+[
+"NL/poly",
+"+L/poly",
+[
+"gw96"
+]
+],
+[
+"CFL",
+"NLIN",
+[]
+],
+[
+"NLIN",
+"NLINSPACE",
+[]
+],
+[
+"NLIN",
+"Q",
+[]
+],
+[
+"LIN",
+"cocap.NLIN",
+[]
+],
+[
+"CSL",
+"NLINSPACE",
+[
+"kur64"
+]
+],
+[
+"NLIN",
+"NLINSPACE",
+[
+"kur64"
+]
+],
+[
+"polyL",
+"NLINSPACE",
+[
+"kur64"
+]
+],
+[
+"NLINSPACE",
+"E",
+[
+"kur64"
+]
+],
+[
+"NLINSPACE",
+"PSPACE",
+[
+"kur64"
+]
+],
+[
+"NONE",
+"MAJORITY",
+[]
+],
+[
+"NONE",
+"NC^0",
+[]
+],
+[
+"NONE",
+"PARITY",
+[]
+],
+[
+"NONE",
+"TALLY",
+[]
+],
+[
+"EP",
+"NP",
+[
+"vv86"
+]
+],
+[
+"Q",
+"NP",
+[
+"vv86"
+]
+],
+[
+"RBQP",
+"NP",
+[
+"vv86"
+]
+],
+[
+"betaP",
+"NP",
+[
+"vv86"
+]
+],
+[
+"compNP",
+"NP",
+[
+"vv86"
+]
+],
+[
+"NP",
+"N.BPP",
+[
+"vv86"
+]
+],
+[
+"NP",
+"NE",
+[
+"vv86"
+]
+],
+[
+"NP",
+"NP/one",
+[
+"vv86"
+]
+],
+[
+"NP",
+"RP^{PromiseUP}",
+[
+"vv86"
+]
+],
+[
+"NP",
+"co.US",
+[
+"vv86"
+]
+],
+[
+"YP",
+"cocap.NP",
+[
+"vv86"
+]
+],
+[
+"cocap.NP",
+"(NP-cap-coNP)/poly",
+[
+"vv86"
+]
+],
+[
+"NP/one",
+"NP/log",
+[]
+],
+[
+"NP/log",
+"NP/poly",
+[]
+],
+[
+"P/log",
+"cocap.NP/log",
+[]
+],
+[
+"NP",
+"NP/one",
+[]
+],
+[
+"NP/one",
+"NP/log",
+[]
+],
+[
+"TALLY",
+"cocap.NP/one",
+[]
+],
+[
+"AM",
+"NP/poly",
+[
+"bm88"
+]
+],
+[
+"N.NISZK",
+"NP/poly",
+[
+"bm88"
+]
+],
+[
+"NP/log",
+"NP/poly",
+[
+"bm88"
+]
+],
+[
+"NP/poly",
+"NE/poly",
+[
+"bm88"
+]
+],
+[
+"NP/poly",
+"PP/poly",
+[
+"bm88"
+]
+],
+[
+"(NP-cap-coNP)/poly",
+"cocap.NP/poly",
+[
+"bm88"
+]
+],
+[
+"P",
+"NT",
+[
+"ghj91",
+"ghj91"
+]
+],
+[
+"NT",
+"E",
+[
+"ghj91",
+"ghj91"
+]
+],
+[
+"NT",
+"NT*",
+[
+"ghj91",
+"ghj91"
+]
+],
+[
+"NT",
+"NT*",
+[
+"ghj91",
+"ghj91"
+]
+],
+[
+"NT*",
+"+P",
+[
+"ghj91",
+"ghj91"
+]
+],
+[
+"AL",
+"P",
+[
+"cks81"
+]
+],
+[
+"LIN",
+"P",
+[
+"cks81"
+]
+],
+[
+"NC",
+"P",
+[
+"cks81"
+]
+],
+[
+"SC",
+"P",
+[
+"cks81"
+]
+],
+[
+"P",
+"AvgP",
+[
+"cks81"
+]
+],
+[
+"P",
+"NT",
+[
+"cks81"
+]
+],
+[
+"P",
+"P-Close",
+[
+"cks81"
+]
+],
+[
+"P",
+"P-Sel",
+[
+"cks81"
+]
+],
+[
+"P",
+"P/log",
+[
+"cks81"
+]
+],
+[
+"P",
+"cocap.HalfP",
+[
+"cks81"
+]
+],
+[
+"P",
+"cocap.UP",
+[
+"cks81"
+]
+],
+[
+"P",
+"cocap.beta_2P",
+[
+"cks81"
+]
+],
+[
+"P",
+"cocap.compNP",
+[
+"cks81"
+]
+],
+[
+"P",
+"P-Close",
+[]
+],
+[
+"SPARSE",
+"P-Close",
+[]
+],
+[
+"P-Close",
+"Nearly-P",
+[]
+],
+[
+"P-Close",
+"P/poly",
+[]
+],
+[
+"P",
+"P-Sel",
+[]
+],
+[
+"P-Sel",
+"ALL",
+[]
+],
+[
+"P",
+"P/log",
+[]
+],
+[
+"P/log",
+"BPP/log",
+[]
+],
+[
+"P/log",
+"IC[log,poly]",
+[]
+],
+[
+"P/log",
+"cocap.NP/log",
+[]
+],
+[
+"+L/poly",
+"P/poly",
+[]
+],
+[
+"BPP//log",
+"P/poly",
+[]
+],
+[
+"IC[log,poly]",
+"P/poly",
+[]
+],
+[
+"P-Close",
+"P/poly",
+[]
+],
+[
+"YPP",
+"P/poly",
+[]
+],
+[
+"P/poly",
+"(NP-cap-coNP)/poly",
+[]
+],
+[
+"P/poly",
+"BQP/poly",
+[]
+],
+[
+"MP",
+"P^{#P[1]}",
+[]
+],
+[
+"PP",
+"P^{#P[1]}",
+[]
+],
+[
+"P^{#P[1]}",
+"P^{PP}",
+[]
+],
+[
+"Few",
+"P^{FewP}",
+[
+"ffk94",
+"kob89"
+]
+],
+[
+"P^{FewP}",
+"Delta_2P",
+[
+"ffk94",
+"kob89"
+]
+],
+[
+"P^{FewP}",
+"SPP",
+[
+"ffk94",
+"kob89"
+]
+],
+[
+"BH",
+"P^{NP[log]}",
+[
+"hht97"
+]
+],
+[
+"P^{NP[log]}",
+"BPP_{path}",
+[
+"hht97"
+]
+],
+[
+"P^{NP[log]}",
+"P^{NP[log^2]}",
+[
+"hht97"
+]
+],
+[
+"P^{NP[log]}",
+"P^{NP[log^2]}",
+[]
+],
+[
+"P^{NP[log^2]}",
+"Delta_2P",
+[]
+],
+[
+"P^{#P[1]}",
+"P^{PP}",
+[]
+],
+[
+"P^{QMA}",
+"P^{PP}",
+[]
+],
+[
+"P^{PP}",
+"MP^{#P}",
+[]
+],
+[
+"Delta_2P",
+"P^{QMA}",
+[]
+],
+[
+"QMA",
+"P^{QMA}",
+[]
+],
+[
+"P^{QMA}",
+"P^{PP}",
+[]
+],
+[
+"P^{QMA}",
+"QS_2P",
+[]
+],
+[
+"NONE",
+"PARITY",
+[]
+],
+[
+"PARITY",
+"+SAC^0",
+[]
+],
+[
+"PARITY",
+"2-PBP",
+[]
+],
+[
+"PARITY",
+"PL_1",
+[]
+],
+[
+"PARITY",
+"REG",
+[]
+],
+[
+"(k>=5)-PBP",
+"PBP",
+[]
+],
+[
+"PBP",
+"L",
+[]
+],
+[
+"PBP",
+"cocap.CSL",
+[]
+],
+[
+"MA_{EXP}",
+"PEXP",
+[
+"ver92"
+]
+],
+[
+"PEXP",
+"EXPSPACE",
+[
+"ver92"
+]
+],
+[
+"RP^{PromiseUP}",
+"PH",
+[
+"tod89"
+]
+],
+[
+"Sigma_3P",
+"PH",
+[
+"tod89"
+]
+],
+[
+"PH",
+"BP.PP",
+[
+"tod89"
+]
+],
+[
+"PH",
+"EH",
+[
+"tod89"
+]
+],
+[
+"PH",
+"MP",
+[
+"tod89"
+]
+],
+[
+"BPL",
+"PL",
+[
+"bcp83"
+]
+],
+[
+"C_=L",
+"PL",
+[
+"bcp83"
+]
+],
+[
+"PL",
+"L^{DET}",
+[
+"bcp83"
+]
+],
+[
+"NC^0",
+"PL_1",
+[]
+],
+[
+"PARITY",
+"PL_1",
+[]
+],
+[
+"SPARSE",
+"PL_1",
+[]
+],
+[
+"PL_1",
+"PT_1",
+[]
+],
+[
+"PT_1",
+"PL_{infty}",
+[
+"bs90"
+]
+],
+[
+"PL_{infty}",
+"ALL",
+[
+"bs90"
+]
+],
+[
+"NC",
+"polyL",
+[
+"bor77"
+]
+],
+[
+"SC",
+"polyL",
+[
+"bor77"
+]
+],
+[
+"polyL",
+"NLINSPACE",
+[
+"bor77"
+]
+],
+[
+"polyL",
+"QP",
+[
+"bor77"
+]
+],
+[
+"APP",
+"PP",
+[
+"vya03",
+"hht97"
+]
+],
+[
+"A_0PP",
+"PP",
+[
+"vya03",
+"hht97"
+]
+],
+[
+"BPP_{path}",
+"PP",
+[
+"vya03",
+"hht97"
+]
+],
+[
+"PP",
+"BP.PP",
+[
+"vya03",
+"hht97"
+]
+],
+[
+"PP",
+"P^{#P[1]}",
+[
+"vya03",
+"hht97"
+]
+],
+[
+"BP.PP",
+"PP/poly",
+[
+"aar04b"
+]
+],
+[
+"BQP/qpoly",
+"PP/poly",
+[
+"aar04b"
+]
+],
+[
+"NP/poly",
+"PP/poly",
+[
+"aar04b"
+]
+],
+[
+"PP/poly",
+"EXP/poly",
+[
+"aar04b"
+]
+],
+[
+"ELEMENTARY",
+"PR",
+[]
+],
+[
+"PR",
+"R",
+[]
+],
+[
+"CH",
+"PSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"IP",
+"PSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"NLINSPACE",
+"PSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"QSZK",
+"PSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"RG[1]",
+"PSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"PSPACE",
+"Almost-PSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"PSPACE",
+"QPSPACE",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"PSPACE",
+"RG",
+[
+"wat02",
+"fk97b"
+]
+],
+[
+"MAJORITY",
+"PT_1",
+[
+"bs90",
+"bru90"
+]
+],
+[
+"PL_1",
+"PT_1",
+[
+"bs90",
+"bru90"
+]
+],
+[
+"PT_1",
+"PL_{infty}",
+[
+"bs90",
+"bru90"
+]
+],
+[
+"PT_1",
+"TC^0/poly",
+[
+"bs90",
+"bru90"
+]
+],
+[
+"PZK",
+"SZK",
+[]
+],
+[
+"BPP",
+"cocap.PZK",
+[]
+],
+[
+"GCSL",
+"Q",
+[
+"dw86"
+]
+],
+[
+"NLIN",
+"Q",
+[
+"dw86"
+]
+],
+[
+"Q",
+"E",
+[
+"dw86"
+]
+],
+[
+"Q",
+"NP",
+[
+"dw86"
+]
+],
+[
+"AC^0",
+"QAC^0",
+[]
+],
+[
+"QAC^0",
+"QACC^0",
+[]
+],
+[
+"ACC^0",
+"QACC^0",
+[]
+],
+[
+"QAC^0",
+"QACC^0",
+[]
+],
+[
+"QNC_f^0",
+"QACC^0",
+[]
+],
+[
+"QACC^0",
+"QNC^1",
+[]
+],
+[
+"AM",
+"QAM",
+[
+"mw05"
+]
+],
+[
+"QMA",
+"QAM",
+[
+"mw05"
+]
+],
+[
+"QAM",
+"BP.PP",
+[
+"mw05"
+]
+],
+[
+"QAM",
+"QIP[2]",
+[
+"mw05"
+]
+],
+[
+"CFL",
+"QCFL",
+[]
+],
+[
+"QCFL",
+"BQP",
+[]
+],
+[
+"MA",
+"QCMA",
+[]
+],
+[
+"QCMA",
+"QMA",
+[]
+],
+[
+"BQP",
+"cocap.QCMA",
+[]
+],
+[
+"IP",
+"QIP",
+[
+"gw05"
+]
+],
+[
+"QIP[2]",
+"QIP",
+[
+"gw05"
+]
+],
+[
+"QIP",
+"QMIP",
+[
+"gw05"
+]
+],
+[
+"QIP",
+"QMIP_{le}",
+[
+"gw05"
+]
+],
+[
+"QIP",
+"QMIP_{ne}",
+[
+"gw05"
+]
+],
+[
+"QIP",
+"SQG",
+[
+"gw05"
+]
+],
+[
+"QAM",
+"QIP[2]",
+[]
+],
+[
+"QIP[2]",
+"QIP",
+[]
+],
+[
+"QSZK",
+"cocap.QIP[2]",
+[]
+],
+[
+"QCMA",
+"QMA",
+[
+"vya03"
+]
+],
+[
+"QMA",
+"A_0PP",
+[
+"vya03"
+]
+],
+[
+"QMA",
+"P^{QMA}",
+[
+"vya03"
+]
+],
+[
+"QMA",
+"QAM",
+[
+"vya03"
+]
+],
+[
+"QMA",
+"QMA(2)",
+[
+"vya03"
+]
+],
+[
+"YQP",
+"cocap.QMA",
+[
+"vya03"
+]
+],
+[
+"QMA",
+"QMA(2)",
+[]
+],
+[
+"QMA(2)",
+"QMIP_{ne}",
+[]
+],
+[
+"MIP*",
+"QMIP",
+[]
+],
+[
+"QIP",
+"QMIP",
+[]
+],
+[
+"QMIP",
+"ALL",
+[]
+],
+[
+"QIP",
+"QMIP_{le}",
+[
+"km02",
+"cht04"
+]
+],
+[
+"XOR-MIP*[2,1]",
+"QMIP_{le}",
+[
+"km02",
+"cht04"
+]
+],
+[
+"QMIP_{le}",
+"NEXP",
+[
+"km02",
+"cht04"
+]
+],
+[
+"MIP",
+"QMIP_{ne}",
+[
+"km02"
+]
+],
+[
+"QIP",
+"QMIP_{ne}",
+[
+"km02"
+]
+],
+[
+"QMA(2)",
+"QMIP_{ne}",
+[
+"km02"
+]
+],
+[
+"QMIP_{ne}",
+"NEXP",
+[
+"km02"
+]
+],
+[
+"QNC^1",
+"QNC",
+[]
+],
+[
+"RNC",
+"QNC",
+[]
+],
+[
+"QNC",
+"BQP",
+[]
+],
+[
+"NC^0",
+"QNC^0",
+[]
+],
+[
+"QNC^0",
+"QNC_f^0",
+[]
+],
+[
+"NC^1",
+"QNC^1",
+[]
+],
+[
+"QACC^0",
+"QNC^1",
+[]
+],
+[
+"QNC^1",
+"QNC",
+[]
+],
+[
+"+SAC^0",
+"QNC_f^0",
+[
+"moo99"
+]
+],
+[
+"QNC^0",
+"QNC_f^0",
+[
+"moo99"
+]
+],
+[
+"QNC_f^0",
+"QACC^0",
+[
+"moo99"
+]
+],
+[
+"QPLIN",
+"QP",
+[]
+],
+[
+"betaP",
+"QP",
+[]
+],
+[
+"polyL",
+"QP",
+[]
+],
+[
+"QP",
+"BPQP",
+[]
+],
+[
+"QP",
+"SUBEXP",
+[]
+],
+[
+"beta_2P",
+"QPLIN",
+[]
+],
+[
+"QPLIN",
+"QP",
+[]
+],
+[
+"BPQP",
+"QPSPACE",
+[]
+],
+[
+"PSPACE",
+"QPSPACE",
+[]
+],
+[
+"QPSPACE",
+"ESPACE",
+[]
+],
+[
+"RG",
+"QRG",
+[]
+],
+[
+"SQG",
+"QRG",
+[]
+],
+[
+"QRG",
+"cocap.NEXP",
+[]
+],
+[
+"P^{QMA}",
+"QS_2P",
+[]
+],
+[
+"S_2P",
+"QS_2P",
+[]
+],
+[
+"QS_2P",
+"SQG",
+[]
+],
+[
+"NIQSZK",
+"QSZK",
+[
+"wat02"
+]
+],
+[
+"SZK",
+"QSZK",
+[
+"wat02"
+]
+],
+[
+"QSZK",
+"PSPACE",
+[
+"wat02"
+]
+],
+[
+"QSZK",
+"cocap.QIP[2]",
+[
+"wat02"
+]
+],
+[
+"PR",
+"R",
+[]
+],
+[
+"R",
+"RE",
+[]
+],
+[
+"R_HL",
+"RL",
+[]
+],
+[
+"L",
+"cocap.R_HL",
+[]
+],
+[
+"RP",
+"RBQP",
+[]
+],
+[
+"RBQP",
+"NP",
+[]
+],
+[
+"RBQP",
+"RQP",
+[]
+],
+[
+"ZBQP",
+"RBQP",
+[]
+],
+[
+"RE",
+"AH",
+[]
+],
+[
+"PR",
+"R",
+[]
+],
+[
+"R",
+"RE",
+[]
+],
+[
+"PARITY",
+"REG",
+[]
+],
+[
+"REG",
+"DCFL",
+[]
+],
+[
+"REG",
+"NC^1",
+[]
+],
+[
+"PSPACE",
+"RG",
+[
+"km92"
+]
+],
+[
+"RG",
+"EXP",
+[
+"km92"
+]
+],
+[
+"RG",
+"QRG",
+[
+"km92"
+]
+],
+[
+"S_2P",
+"RG[1]",
+[
+"fk97b"
+]
+],
+[
+"RG[1]",
+"PSPACE",
+[
+"fk97b"
+]
+],
+[
+"RG[1]",
+"SQG",
+[
+"fk97b"
+]
+],
+[
+"R_HL",
+"RL",
+[]
+],
+[
+"RL",
+"BPL",
+[]
+],
+[
+"RL",
+"NL",
+[]
+],
+[
+"RNC",
+"QNC",
+[]
+],
+[
+"RNC",
+"RP",
+[]
+],
+[
+"NC",
+"cocap.RNC",
+[]
+],
+[
+"HalfP",
+"RP",
+[]
+],
+[
+"RNC",
+"RP",
+[]
+],
+[
+"RP",
+"BPP",
+[]
+],
+[
+"RP",
+"RBQP",
+[]
+],
+[
+"RP",
+"RPE",
+[]
+],
+[
+"ZPP",
+"RP",
+[]
+],
+[
+"ZPP",
+"YP",
+[]
+],
+[
+"RP^{NP}",
+"BPP^{NP}",
+[
+"cai01"
+]
+],
+[
+"RP^{NP}",
+"Sigma_2P",
+[
+"cai01"
+]
+],
+[
+"S_2P",
+"ZPP^{NP}",
+[
+"cai01"
+]
+],
+[
+"cocap.AM",
+"ZPP^{NP}",
+[
+"cai01"
+]
+],
+[
+"ZPP^{NP}",
+"RP^{NP}",
+[
+"cai01"
+]
+],
+[
+"NP",
+"RP^{PromiseUP}",
+[
+"vv86"
+]
+],
+[
+"RP^{PromiseUP}",
+"PH",
+[
+"vv86"
+]
+],
+[
+"UP",
+"cocap.RP^{PromiseUP}",
+[
+"vv86"
+]
+],
+[
+"RP",
+"RPE",
+[]
+],
+[
+"RPE",
+"BPE",
+[]
+],
+[
+"RPE",
+"NE",
+[]
+],
+[
+"E",
+"ZPE",
+[]
+],
+[
+"ZPE",
+"RPE",
+[]
+],
+[
+"RBQP",
+"RQP",
+[]
+],
+[
+"RQP",
+"BQP",
+[]
+],
+[
+"EQP",
+"ZQP",
+[]
+],
+[
+"ZQP",
+"RQP",
+[]
+],
+[
+"Delta_2P",
+"S_2P",
+[
+"cai01",
+"rs98",
+"rs98"
+]
+],
+[
+"MA",
+"S_2P",
+[
+"cai01",
+"rs98",
+"rs98"
+]
+],
+[
+"S_2P",
+"QS_2P",
+[
+"cai01",
+"rs98",
+"rs98"
+]
+],
+[
+"S_2P",
+"RG[1]",
+[
+"cai01",
+"rs98",
+"rs98"
+]
+],
+[
+"S_2P",
+"ZPP^{NP}",
+[
+"cai01",
+"rs98",
+"rs98"
+]
+],
+[
+"SAC^0",
+"AC^0",
+[]
+],
+[
+"NC^0",
+"cocap.SAC^0",
+[]
+],
+[
+"1NAuxPDA^p",
+"SAC^1",
+[
+"gw96",
+"bra77",
+"dw86",
+"sud78"
+]
+],
+[
+"GCSL",
+"SAC^1",
+[
+"gw96",
+"bra77",
+"dw86",
+"sud78"
+]
+],
+[
+"NL",
+"SAC^1",
+[
+"gw96",
+"bra77",
+"dw86",
+"sud78"
+]
+],
+[
+"SAC^1",
+"+SAC^1",
+[
+"gw96",
+"bra77",
+"dw86",
+"sud78"
+]
+],
+[
+"SAC^1",
+"AC^1",
+[
+"gw96",
+"bra77",
+"dw86",
+"sud78"
+]
+],
+[
+"MA",
+"SBP",
+[
+"bgm02",
+"bgm02",
+"bgm02",
+"bgm02"
+]
+],
+[
+"WAPP",
+"SBP",
+[
+"bgm02",
+"bgm02",
+"bgm02",
+"bgm02"
+]
+],
+[
+"SBP",
+"AM",
+[
+"bgm02",
+"bgm02",
+"bgm02",
+"bgm02"
+]
+],
+[
+"SBP",
+"BPP_{path}",
+[
+"bgm02",
+"bgm02",
+"bgm02",
+"bgm02"
+]
+],
+[
+"BPL",
+"SC",
+[
+"nis92",
+"coo79"
+]
+],
+[
+"DCFL",
+"SC",
+[
+"nis92",
+"coo79"
+]
+],
+[
+"SC",
+"P",
+[
+"nis92",
+"coo79"
+]
+],
+[
+"SC",
+"polyL",
+[
+"nis92",
+"coo79"
+]
+],
+[
+"NEXP",
+"SEH",
+[]
+],
+[
+"SEH",
+"EXPSPACE",
+[]
+],
+[
+"+P",
+"SF_2",
+[
+"ogi94"
+]
+],
+[
+"Delta_2P",
+"SF_2",
+[
+"ogi94"
+]
+],
+[
+"SF_2",
+"SF_3",
+[
+"ogi94"
+]
+],
+[
+"Mod_3P",
+"SF_3",
+[]
+],
+[
+"SF_2",
+"SF_3",
+[]
+],
+[
+"SF_3",
+"SF_4",
+[]
+],
+[
+"SF_3",
+"SF_4",
+[
+"ogi94",
+"her97"
+]
+],
+[
+"SF_4",
+"CH",
+[
+"ogi94",
+"her97"
+]
+],
+[
+"N.NISZK",
+"Sigma_2P",
+[]
+],
+[
+"RP^{NP}",
+"Sigma_2P",
+[]
+],
+[
+"co.AM",
+"Sigma_2P",
+[]
+],
+[
+"Sigma_2P",
+"Delta_3P",
+[]
+],
+[
+"Sigma_2P",
+"SQG",
+[]
+],
+[
+"Sigma_3P",
+"PH",
+[]
+],
+[
+"AmpP-BQP",
+"cocap.Sigma_3P",
+[]
+],
+[
+"Delta_3P",
+"cocap.Sigma_3P",
+[]
+],
+[
+"TALLY",
+"SPARSE",
+[]
+],
+[
+"SPARSE",
+"P-Close",
+[]
+],
+[
+"SPARSE",
+"PL_1",
+[]
+],
+[
+"NONE",
+"MAJORITY",
+[]
+],
+[
+"NONE",
+"NC^0",
+[]
+],
+[
+"NONE",
+"PARITY",
+[]
+],
+[
+"NONE",
+"TALLY",
+[]
+],
+[
+"LFew",
+"SPL",
+[
+"arz99"
+]
+],
+[
+"SPL",
+"+L",
+[
+"arz99"
+]
+],
+[
+"SPL",
+"cocap.C_=L",
+[
+"arz99"
+]
+],
+[
+"P^{FewP}",
+"SPP",
+[
+"ffk94",
+"nr98"
+]
+],
+[
+"UAP",
+"SPP",
+[
+"ffk94",
+"nr98"
+]
+],
+[
+"SPP",
+"+P",
+[
+"ffk94",
+"nr98"
+]
+],
+[
+"SPP",
+"LWPP",
+[
+"ffk94",
+"nr98"
+]
+],
+[
+"SPP",
+"Mod_3P",
+[
+"ffk94",
+"nr98"
+]
+],
+[
+"SPP",
+"Mod_5P",
+[
+"ffk94",
+"nr98"
+]
+],
+[
+"BPP^{NP}",
+"SQG",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"QIP",
+"SQG",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"QS_2P",
+"SQG",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"RG[1]",
+"SQG",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"Sigma_2P",
+"SQG",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"SQG",
+"EXP",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"SQG",
+"QRG",
+[
+"gut05",
+"gw05"
+]
+],
+[
+"QP",
+"SUBEXP",
+[]
+],
+[
+"SUBEXP",
+"E",
+[]
+],
+[
+"NISZK_h",
+"SZK",
+[
+"aar02b",
+"bg03"
+]
+],
+[
+"PZK",
+"SZK",
+[
+"aar02b",
+"bg03"
+]
+],
+[
+"SZK",
+"DQP",
+[
+"aar02b",
+"bg03"
+]
+],
+[
+"SZK",
+"QSZK",
+[
+"aar02b",
+"bg03"
+]
+],
+[
+"SZK",
+"cocap.AM",
+[
+"aar02b",
+"bg03"
+]
+],
+[
+"SZK",
+"cocap.CZK",
+[
+"aar02b",
+"bg03"
+]
+],
+[
+"TALLY",
+"SPARSE",
+[]
+],
+[
+"TALLY",
+"cocap.NP/one",
+[]
+],
+[
+"NONE",
+"MAJORITY",
+[]
+],
+[
+"NONE",
+"NC^0",
+[]
+],
+[
+"NONE",
+"PARITY",
+[]
+],
+[
+"NONE",
+"TALLY",
+[]
+],
+[
+"ACC^0",
+"TC^0",
+[]
+],
+[
+"MAC^0",
+"TC^0",
+[]
+],
+[
+"TC^0",
+"NC^1",
+[]
+],
+[
+"TC^0",
+"TC^0/poly",
+[]
+],
+[
+"PT_1",
+"TC^0/poly",
+[
+"bru90"
+]
+],
+[
+"TC^0",
+"TC^0/poly",
+[
+"bru90"
+]
+],
+[
+"TC^0/poly",
+"L/poly",
+[
+"bru90"
+]
+],
+[
+"BPP",
+"TreeBQP",
+[]
+],
+[
+"TreeBQP",
+"AmpP-BQP",
+[]
+],
+[
+"UP",
+"UAP",
+[
+"nr98"
+]
+],
+[
+"UAP",
+"SPP",
+[
+"nr98"
+]
+],
+[
+"UP",
+"UE",
+[]
+],
+[
+"UE",
+"+EXP",
+[]
+],
+[
+"UE",
+"NE",
+[]
+],
+[
+"E",
+"cocap.UE",
+[]
+],
+[
+"UL",
+"FewUL",
+[]
+],
+[
+"L",
+"cocap.UL",
+[]
+],
+[
+"UP",
+"FewP",
+[]
+],
+[
+"UP",
+"UAP",
+[]
+],
+[
+"UP",
+"UE",
+[]
+],
+[
+"UP",
+"cocap.RP^{PromiseUP}",
+[]
+],
+[
+"UP",
+"cocap.US",
+[]
+],
+[
+"P",
+"cocap.UP",
+[]
+],
+[
+"co.NP",
+"US",
+[]
+],
+[
+"US",
+"BH_2",
+[]
+],
+[
+"UP",
+"cocap.US",
+[]
+],
+[
+"WAPP",
+"AWPP",
+[
+"bgm02",
+"bgm02"
+]
+],
+[
+"WAPP",
+"SBP",
+[
+"bgm02",
+"bgm02"
+]
+],
+[
+"BPP",
+"cocap.WAPP",
+[
+"bgm02",
+"bgm02"
+]
+],
+[
+"LWPP",
+"WPP",
+[]
+],
+[
+"WPP",
+"AWPP",
+[]
+],
+[
+"WPP",
+"cocap.C_=P",
+[]
+],
+[
+"XOR-MIP*[2,1]",
+"MIP*",
+[
+"cht04"
+]
+],
+[
+"XOR-MIP*[2,1]",
+"QMIP_{le}",
+[
+"cht04"
+]
+],
+[
+"BPP",
+"cocap.XOR-MIP*[2,1]",
+[
+"cht04"
+]
+],
+[
+"ZPP",
+"YP",
+[]
+],
+[
+"YP",
+"YPP",
+[]
+],
+[
+"YP",
+"cocap.NP",
+[]
+],
+[
+"YP",
+"YPP",
+[]
+],
+[
+"YPP",
+"P/poly",
+[]
+],
+[
+"YPP",
+"YQP",
+[]
+],
+[
+"YPP",
+"cocap.MA",
+[]
+],
+[
+"BQP",
+"YQP",
+[]
+],
+[
+"YPP",
+"YQP",
+[]
+],
+[
+"YQP",
+"BQP/qpoly",
+[]
+],
+[
+"YQP",
+"cocap.QMA",
+[]
+],
+[
+"ZBQP",
+"RBQP",
+[]
+],
+[
+"E",
+"ZPE",
+[]
+],
+[
+"ZPE",
+"RPE",
+[]
+],
+[
+"ZPP",
+"RP",
+[]
+],
+[
+"ZPP",
+"YP",
+[]
+],
+[
+"S_2P",
+"ZPP^{NP}",
+[
+"cai01"
+]
+],
+[
+"cocap.AM",
+"ZPP^{NP}",
+[
+"cai01"
+]
+],
+[
+"ZPP^{NP}",
+"RP^{NP}",
+[
+"cai01"
+]
+],
+[
+"EQP",
+"ZQP",
+[]
+],
+[
+"ZQP",
+"RQP",
+[]
+]
+],
+"sep": [
+[
+"(k>=5)-PBP",
+"PL_{infty}",
+[]
+],
+[
+"cocap.NP/one",
+"(NP-cap-coNP)/poly",
+[
+"ffk93"
+]
+],
+[
+"BPQP",
+"+EXP",
+[
+"bbf98"
+]
+],
+[
+"ZPE",
+"+EXP",
+[
+"bbf98"
+]
+],
+[
+"+EXP",
+"BPEE",
+[
+"bbf98"
+]
+],
+[
+"+EXP",
+"NEE",
+[
+"bbf98"
+]
+],
+[
+"+EXP",
+"NEXP/poly",
+[
+"bbf98"
+]
+],
+[
+"+EXP",
+"SEH",
+[
+"bbf98"
+]
+],
+[
+"Mod_3P",
+"+P",
+[]
+],
+[
+"Mod_5P",
+"+P",
+[]
+],
+[
+"ZPP",
+"+P",
+[]
+],
+[
+"compNP",
+"+P",
+[]
+],
+[
+"+SAC^0",
+"CSL",
+[]
+],
+[
+"+SAC^0",
+"PL_{infty}",
+[]
+],
+[
+"+SAC^0",
+"QCFL",
+[]
+],
+[
+"NC^0",
+"2-PBP",
+[]
+],
+[
+"REG",
+"2-PBP",
+[]
+],
+[
+"3-PBP",
+"AC^0[2]",
+[]
+],
+[
+"FOLL",
+"AC^0",
+[
+"bs90",
+"bkl00"
+]
+],
+[
+"AC^0",
+"PL_{infty}",
+[
+"bs90",
+"bkl00"
+]
+],
+[
+"3-PBP",
+"AC^0[2]",
+[
+"raz87"
+]
+],
+[
+"MAJORITY",
+"AC^0[2]",
+[
+"raz87"
+]
+],
+[
+"NC^2",
+"AC^1",
+[
+"mil92"
+]
+],
+[
+"AC^1",
+"NC^1",
+[
+"mil92"
+]
+],
+[
+"Coh",
+"AH",
+[]
+],
+[
+"P-Sel",
+"AH",
+[]
+],
+[
+"P/log",
+"AH",
+[]
+],
+[
+"TALLY",
+"AH",
+[]
+],
+[
+"AvgP",
+"Almost-PSPACE",
+[]
+],
+[
+"QPLIN",
+"Almost-PSPACE",
+[]
+],
+[
+"AM[polylog]",
+"AM",
+[
+"agh90",
+"ver92"
+]
+],
+[
+"cocap.AM",
+"PP",
+[
+"agh90",
+"ver92"
+]
+],
+[
+"IP",
+"AM[polylog]",
+[
+"agh90",
+"agh90"
+]
+],
+[
+"AM[polylog]",
+"AM",
+[
+"agh90",
+"agh90"
+]
+],
+[
+"cocap.AM_{EXP}",
+"PEXP",
+[
+"ver92"
+]
+],
+[
+"AvgP",
+"AVBPP",
+[]
+],
+[
+"cocap.UP",
+"AvgE",
+[]
+],
+[
+"AvgE",
+"EXPSPACE",
+[]
+],
+[
+"AvgE",
+"MIP_{EXP}",
+[]
+],
+[
+"AvgE",
+"NEXP/poly",
+[]
+],
+[
+"AvgP",
+"AVBPP",
+[]
+],
+[
+"AvgP",
+"Almost-PSPACE",
+[]
+],
+[
+"AvgP",
+"DQP",
+[]
+],
+[
+"AvgP",
+"P-Sel",
+[]
+],
+[
+"AvgP",
+"PP/poly",
+[]
+],
+[
+"AvgP",
+"QMIP",
+[]
+],
+[
+"AvgP",
+"QMIP_{le}",
+[]
+],
+[
+"AvgP",
+"QMIP_{ne}",
+[]
+],
+[
+"AvgP",
+"QPSPACE",
+[]
+],
+[
+"AvgP",
+"QRG",
+[]
+],
+[
+"AvgP",
+"SUBEXP",
+[]
+],
+[
+"beta_2P",
+"co.NP/poly",
+[]
+],
+[
+"beta_2P",
+"co.QMIP",
+[]
+],
+[
+"beta_2P",
+"co.QMIP_{le}",
+[]
+],
+[
+"beta_2P",
+"co.QMIP_{ne}",
+[]
+],
+[
+"cocap.beta_2P",
+"CZK",
+[]
+],
+[
+"cocap.beta_2P",
+"Coh",
+[]
+],
+[
+"cocap.beta_2P",
+"DQP",
+[]
+],
+[
+"cocap.beta_2P",
+"Nearly-P",
+[]
+],
+[
+"cocap.betaP",
+"QPLIN",
+[]
+],
+[
+"P^{NP[log]}",
+"BH",
+[]
+],
+[
+"BH",
+"BH_2",
+[]
+],
+[
+"BH",
+"BH_2",
+[]
+],
+[
+"cocap.UP",
+"BPE",
+[]
+],
+[
+"BPE",
+"SEH",
+[]
+],
+[
+"+EXP",
+"BPEE",
+[]
+],
+[
+"cocap.NEXP",
+"BPEE",
+[]
+],
+[
+"BPEE",
+"NEEXP",
+[]
+],
+[
+"cocap.UE",
+"BPEXP",
+[]
+],
+[
+"BPEXP",
+"NEE",
+[]
+],
+[
+"BPP",
+"Delta_2P",
+[]
+],
+[
+"BPP",
+"NE",
+[]
+],
+[
+"SPARSE",
+"BPP//log",
+[]
+],
+[
+"BPQP",
+"+EXP",
+[
+"bbf98",
+"hel86"
+]
+],
+[
+"BPQP",
+"EXP^{NP}",
+[
+"bbf98",
+"hel86"
+]
+],
+[
+"NISZK_h",
+"BQP",
+[
+"aar02"
+]
+],
+[
+"BQP",
+"MA",
+[
+"aar02"
+]
+],
+[
+"IC[log,poly]",
+"BQP/log",
+[]
+],
+[
+"P-Sel",
+"BQP/log",
+[]
+],
+[
+"QPLIN",
+"BQP/log",
+[]
+],
+[
+"BQP/qlog",
+"BQP/mlog",
+[
+"ny03"
+]
+],
+[
+"NT",
+"BQP/poly",
+[]
+],
+[
+"compNP",
+"BQP/poly",
+[]
+],
+[
+"polyL",
+"BQP/poly",
+[]
+],
+[
+"SPARSE",
+"BQP/qlog",
+[
+"ny03"
+]
+],
+[
+"BQP/qlog",
+"BQP/mlog",
+[
+"ny03"
+]
+],
+[
+"BQP/qlog",
+"NP/log",
+[
+"ny03"
+]
+],
+[
+"cocap.UP",
+"BQP/qpoly",
+[
+"bbb97"
+]
+],
+[
+"NP",
+"C_=P",
+[]
+],
+[
+"QCFL",
+"CFL",
+[
+"gg66",
+"mc00"
+]
+],
+[
+"CFL",
+"DCFL",
+[
+"gg66",
+"mc00"
+]
+],
+[
+"EQP",
+"Coh",
+[]
+],
+[
+"cocap.UP",
+"Coh",
+[]
+],
+[
+"cocap.beta_2P",
+"Coh",
+[]
+],
+[
+"polyL",
+"Coh",
+[]
+],
+[
+"Coh",
+"AH",
+[]
+],
+[
+"Coh",
+"NEXP/poly",
+[]
+],
+[
+"Coh",
+"Nearly-P",
+[]
+],
+[
+"compNP",
+"+P",
+[]
+],
+[
+"compNP",
+"BQP/poly",
+[]
+],
+[
+"compNP",
+"Mod_3P",
+[]
+],
+[
+"compNP",
+"Mod_5P",
+[]
+],
+[
+"compNP",
+"SUBEXP",
+[]
+],
+[
+"compNP",
+"co.NP/poly",
+[]
+],
+[
+"cocap.compNP",
+"DQP",
+[]
+],
+[
+"+SAC^0",
+"CSL",
+[]
+],
+[
+"LIN",
+"CSL",
+[]
+],
+[
+"SAC^0",
+"CSL",
+[]
+],
+[
+"cocap.CSL",
+"DCFL",
+[]
+],
+[
+"cocap.CSL",
+"L",
+[]
+],
+[
+"UP",
+"CZK",
+[]
+],
+[
+"cocap.beta_2P",
+"CZK",
+[]
+],
+[
+"CFL",
+"DCFL",
+[
+"gg66",
+"gg66"
+]
+],
+[
+"cocap.CSL",
+"DCFL",
+[
+"gg66",
+"gg66"
+]
+],
+[
+"DCFL",
+"REG",
+[
+"gg66",
+"gg66"
+]
+],
+[
+"BPP",
+"Delta_2P",
+[
+"bei94",
+"cs92"
+]
+],
+[
+"EQP",
+"Delta_2P",
+[
+"bei94",
+"cs92"
+]
+],
+[
+"Delta_2P",
+"PP",
+[
+"bei94",
+"cs92"
+]
+],
+[
+"Delta_2P",
+"P^{NP[log^2]}",
+[
+"bei94",
+"cs92"
+]
+],
+[
+"cocap.Sigma_3P",
+"Delta_3P",
+[
+"yao85"
+]
+],
+[
+"AvgP",
+"DQP",
+[]
+],
+[
+"NT",
+"DQP",
+[]
+],
+[
+"YP",
+"DQP",
+[]
+],
+[
+"cocap.NLIN",
+"DQP",
+[]
+],
+[
+"cocap.UP",
+"DQP",
+[]
+],
+[
+"cocap.beta_2P",
+"DQP",
+[]
+],
+[
+"cocap.compNP",
+"DQP",
+[]
+],
+[
+"ZPP",
+"E",
+[]
+],
+[
+"cocap.NEEXP",
+"EEE",
+[]
+],
+[
+"EEXP",
+"EESPACE",
+[]
+],
+[
+"cocap.NEE",
+"EEXP",
+[]
+],
+[
+"EEXP",
+"EESPACE",
+[]
+],
+[
+"EH",
+"NEXP/poly",
+[]
+],
+[
+"PR",
+"ELEMENTARY",
+[
+"hs65"
+]
+],
+[
+"EQP",
+"Coh",
+[
+"bv97"
+]
+],
+[
+"EQP",
+"Delta_2P",
+[
+"bv97"
+]
+],
+[
+"EQP",
+"P/poly",
+[
+"bv97"
+]
+],
+[
+"EXP",
+"ESPACE",
+[]
+],
+[
+"ESPACE",
+"EXPH",
+[]
+],
+[
+"EXP",
+"ESPACE",
+[]
+],
+[
+"ZPE",
+"EXP/poly",
+[]
+],
+[
+"cocap.UE",
+"EXP/poly",
+[]
+],
+[
+"BPQP",
+"EXP^{NP}",
+[
+"hel86"
+]
+],
+[
+"EXP^{NP}",
+"NEXP/poly",
+[
+"hel86"
+]
+],
+[
+"ESPACE",
+"EXPH",
+[
+"hem89"
+]
+],
+[
+"SEH",
+"EXPH",
+[
+"hem89"
+]
+],
+[
+"AvgE",
+"EXPSPACE",
+[]
+],
+[
+"FewP",
+"UP",
+[
+"rub88"
+]
+],
+[
+"PARITY",
+"FOLL",
+[
+"bkl00",
+"bkl00",
+"smo87"
+]
+],
+[
+"FOLL",
+"AC^0",
+[
+"bkl00",
+"bkl00",
+"smo87"
+]
+],
+[
+"cocap.UP",
+"HeurBPP",
+[]
+],
+[
+"L/poly",
+"IC[log,poly]",
+[]
+],
+[
+"IC[log,poly]",
+"BQP/log",
+[]
+],
+[
+"IC[log,poly]",
+"NP/log",
+[]
+],
+[
+"IP",
+"AM[polylog]",
+[
+"agh90"
+]
+],
+[
+"cocap.CSL",
+"L",
+[]
+],
+[
+"L",
+"LIN",
+[]
+],
+[
+"L/poly",
+"IC[log,poly]",
+[]
+],
+[
+"L",
+"LIN",
+[]
+],
+[
+"LIN",
+"CSL",
+[]
+],
+[
+"LIN",
+"QCFL",
+[]
+],
+[
+"WPP",
+"LWPP",
+[
+"stt05"
+]
+],
+[
+"BQP",
+"MA",
+[
+"ffk93"
+]
+],
+[
+"MA",
+"N.BPP",
+[
+"ffk93"
+]
+],
+[
+"co.UP",
+"MA_E",
+[]
+],
+[
+"PARITY",
+"MAC^0",
+[]
+],
+[
+"MAJORITY",
+"AC^0[2]",
+[
+"raz87"
+]
+],
+[
+"MAJORITY",
+"PL_1",
+[
+"raz87"
+]
+],
+[
+"MAJORITY",
+"QNC^0",
+[
+"raz87"
+]
+],
+[
+"MAJORITY",
+"REG",
+[
+"raz87"
+]
+],
+[
+"AvgE",
+"MIP_{EXP}",
+[]
+],
+[
+"QPSPACE",
+"MIP_{EXP}",
+[]
+],
+[
+"co.UE",
+"MIP_{EXP}",
+[]
+],
+[
+"Mod_5P",
+"Mod_3P",
+[
+"bbf98"
+]
+],
+[
+"NT",
+"Mod_3P",
+[
+"bbf98"
+]
+],
+[
+"ZPP",
+"Mod_3P",
+[
+"bbf98"
+]
+],
+[
+"compNP",
+"Mod_3P",
+[
+"bbf98"
+]
+],
+[
+"Mod_3P",
+"+P",
+[
+"bbf98"
+]
+],
+[
+"Mod_3P",
+"Mod_5P",
+[
+"bbf98"
+]
+],
+[
+"Mod_3P",
+"PH",
+[
+"bbf98"
+]
+],
+[
+"Mod_3P",
+"Mod_5P",
+[
+"bbf98"
+]
+],
+[
+"NT",
+"Mod_5P",
+[
+"bbf98"
+]
+],
+[
+"ZPP",
+"Mod_5P",
+[
+"bbf98"
+]
+],
+[
+"compNP",
+"Mod_5P",
+[
+"bbf98"
+]
+],
+[
+"Mod_5P",
+"+P",
+[
+"bbf98"
+]
+],
+[
+"Mod_5P",
+"Mod_3P",
+[
+"bbf98"
+]
+],
+[
+"Mod_5P",
+"PH",
+[
+"bbf98"
+]
+],
+[
+"MA",
+"N.BPP",
+[
+"ffk93"
+]
+],
+[
+"NC",
+"NC^2",
+[]
+],
+[
+"NC^0",
+"2-PBP",
+[]
+],
+[
+"NC^0",
+"SPARSE",
+[]
+],
+[
+"AC^1",
+"NC^1",
+[
+"mil92"
+]
+],
+[
+"NC",
+"NC^2",
+[]
+],
+[
+"NC^2",
+"AC^1",
+[]
+],
+[
+"BPP",
+"NE",
+[]
+],
+[
+"Coh",
+"Nearly-P",
+[]
+],
+[
+"UP",
+"Nearly-P",
+[]
+],
+[
+"cocap.NLIN",
+"Nearly-P",
+[]
+],
+[
+"cocap.beta_2P",
+"Nearly-P",
+[]
+],
+[
+"Nearly-P",
+"NEXP/poly",
+[]
+],
+[
+"+EXP",
+"NEE",
+[]
+],
+[
+"BPEXP",
+"NEE",
+[]
+],
+[
+"co.NEXP",
+"NEE",
+[]
+],
+[
+"NEE",
+"co.NEEXP",
+[]
+],
+[
+"cocap.NEE",
+"EEXP",
+[]
+],
+[
+"co.NEEXP",
+"NEEE",
+[]
+],
+[
+"BPEE",
+"NEEXP",
+[]
+],
+[
+"co.NEE",
+"NEEXP",
+[]
+],
+[
+"NEEXP",
+"co.NEEE",
+[]
+],
+[
+"cocap.NEEXP",
+"EEE",
+[]
+],
+[
+"co.RPE",
+"NEXP",
+[]
+],
+[
+"NEXP",
+"co.NEE",
+[]
+],
+[
+"cocap.NEXP",
+"BPEE",
+[]
+],
+[
+"+EXP",
+"NEXP/poly",
+[]
+],
+[
+"AvgE",
+"NEXP/poly",
+[]
+],
+[
+"Coh",
+"NEXP/poly",
+[]
+],
+[
+"EH",
+"NEXP/poly",
+[]
+],
+[
+"EXP^{NP}",
+"NEXP/poly",
+[]
+],
+[
+"Nearly-P",
+"NEXP/poly",
+[]
+],
+[
+"PL_{infty}",
+"NEXP/poly",
+[]
+],
+[
+"NISZK_h",
+"BQP",
+[
+"aar02"
+]
+],
+[
+"cocap.NLIN",
+"DQP",
+[]
+],
+[
+"cocap.NLIN",
+"Nearly-P",
+[]
+],
+[
+"co.RP",
+"NP",
+[]
+],
+[
+"NP",
+"C_=P",
+[]
+],
+[
+"BQP/qlog",
+"NP/log",
+[]
+],
+[
+"IC[log,poly]",
+"NP/log",
+[]
+],
+[
+"P-Sel",
+"NP/log",
+[]
+],
+[
+"SPARSE",
+"NP/log",
+[]
+],
+[
+"co.SPARSE",
+"NP/log",
+[]
+],
+[
+"cocap.NP/one",
+"(NP-cap-coNP)/poly",
+[
+"ffk93"
+]
+],
+[
+"NT",
+"NP/poly",
+[]
+],
+[
+"co.UP",
+"NP/poly",
+[]
+],
+[
+"co.beta_2P",
+"NP/poly",
+[]
+],
+[
+"co.compNP",
+"NP/poly",
+[]
+],
+[
+"NT",
+"BQP/poly",
+[]
+],
+[
+"NT",
+"DQP",
+[]
+],
+[
+"NT",
+"Mod_3P",
+[]
+],
+[
+"NT",
+"Mod_5P",
+[]
+],
+[
+"NT",
+"NP/poly",
+[]
+],
+[
+"NT",
+"PH",
+[]
+],
+[
+"NT",
+"PP",
+[]
+],
+[
+"NT",
+"SUBEXP",
+[]
+],
+[
+"AvgP",
+"P-Sel",
+[]
+],
+[
+"P/log",
+"P-Sel",
+[]
+],
+[
+"TALLY",
+"P-Sel",
+[]
+],
+[
+"P-Sel",
+"AH",
+[]
+],
+[
+"P-Sel",
+"BQP/log",
+[]
+],
+[
+"P-Sel",
+"NP/log",
+[]
+],
+[
+"ZPP",
+"P/log",
+[]
+],
+[
+"P/log",
+"AH",
+[]
+],
+[
+"P/log",
+"P-Sel",
+[]
+],
+[
+"EQP",
+"P/poly",
+[
+"bv97"
+]
+],
+[
+"P^{NP[log^2]}",
+"P^{NP[log]}",
+[
+"cs92"
+]
+],
+[
+"P^{NP[log]}",
+"BH",
+[
+"cs92"
+]
+],
+[
+"Delta_2P",
+"P^{NP[log^2]}",
+[
+"cs92",
+"cs92"
+]
+],
+[
+"P^{NP[log^2]}",
+"P^{NP[log]}",
+[
+"cs92",
+"cs92"
+]
+],
+[
+"PARITY",
+"FOLL",
+[
+"bkl00",
+"smo87"
+]
+],
+[
+"PARITY",
+"MAC^0",
+[
+"bkl00",
+"smo87"
+]
+],
+[
+"PARITY",
+"QNC^0",
+[
+"bkl00",
+"smo87"
+]
+],
+[
+"PARITY",
+"SPARSE",
+[
+"bkl00",
+"smo87"
+]
+],
+[
+"cocap.AM_{EXP}",
+"PEXP",
+[
+"ver92"
+]
+],
+[
+"Mod_3P",
+"PH",
+[]
+],
+[
+"Mod_5P",
+"PH",
+[]
+],
+[
+"NT",
+"PH",
+[]
+],
+[
+"PP",
+"PH",
+[]
+],
+[
+"MAJORITY",
+"PL_1",
+[]
+],
+[
+"(k>=5)-PBP",
+"PL_{infty}",
+[
+"bs90"
+]
+],
+[
+"+SAC^0",
+"PL_{infty}",
+[
+"bs90"
+]
+],
+[
+"AC^0",
+"PL_{infty}",
+[
+"bs90"
+]
+],
+[
+"REG",
+"PL_{infty}",
+[
+"bs90"
+]
+],
+[
+"PL_{infty}",
+"NEXP/poly",
+[
+"bs90"
+]
+],
+[
+"polyL",
+"BQP/poly",
+[]
+],
+[
+"polyL",
+"Coh",
+[]
+],
+[
+"Delta_2P",
+"PP",
+[
+"bei94",
+"ver92"
+]
+],
+[
+"NT",
+"PP",
+[
+"bei94",
+"ver92"
+]
+],
+[
+"cocap.AM",
+"PP",
+[
+"bei94",
+"ver92"
+]
+],
+[
+"PP",
+"PH",
+[
+"bei94",
+"ver92"
+]
+],
+[
+"AvgP",
+"PP/poly",
+[]
+],
+[
+"R",
+"PR",
+[
+"hs65",
+"hs65"
+]
+],
+[
+"PR",
+"ELEMENTARY",
+[
+"hs65",
+"hs65"
+]
+],
+[
+"+SAC^0",
+"QCFL",
+[
+"mc00"
+]
+],
+[
+"LIN",
+"QCFL",
+[
+"mc00"
+]
+],
+[
+"SAC^0",
+"QCFL",
+[
+"mc00"
+]
+],
+[
+"QCFL",
+"CFL",
+[
+"mc00"
+]
+],
+[
+"AvgP",
+"QMIP",
+[]
+],
+[
+"co.UP",
+"QMIP",
+[]
+],
+[
+"co.beta_2P",
+"QMIP",
+[]
+],
+[
+"AvgP",
+"QMIP_{le}",
+[]
+],
+[
+"co.UP",
+"QMIP_{le}",
+[]
+],
+[
+"co.beta_2P",
+"QMIP_{le}",
+[]
+],
+[
+"AvgP",
+"QMIP_{ne}",
+[]
+],
+[
+"co.UP",
+"QMIP_{ne}",
+[]
+],
+[
+"co.beta_2P",
+"QMIP_{ne}",
+[]
+],
+[
+"MAJORITY",
+"QNC^0",
+[]
+],
+[
+"PARITY",
+"QNC^0",
+[]
+],
+[
+"SAC^0",
+"QNC^0",
+[]
+],
+[
+"cocap.betaP",
+"QPLIN",
+[]
+],
+[
+"QPLIN",
+"Almost-PSPACE",
+[]
+],
+[
+"QPLIN",
+"BQP/log",
+[]
+],
+[
+"AvgP",
+"QPSPACE",
+[]
+],
+[
+"SUBEXP",
+"QPSPACE",
+[]
+],
+[
+"QPSPACE",
+"MIP_{EXP}",
+[]
+],
+[
+"QPSPACE",
+"SEH",
+[]
+],
+[
+"AvgP",
+"QRG",
+[]
+],
+[
+"R",
+"PR",
+[
+"hs65"
+]
+],
+[
+"RE",
+"co.RE",
+[
+"tur36",
+"hs65"
+]
+],
+[
+"R",
+"PR",
+[
+"tur36",
+"hs65"
+]
+],
+[
+"DCFL",
+"REG",
+[
+"gg66"
+]
+],
+[
+"MAJORITY",
+"REG",
+[
+"gg66"
+]
+],
+[
+"REG",
+"2-PBP",
+[
+"gg66"
+]
+],
+[
+"REG",
+"PL_{infty}",
+[
+"gg66"
+]
+],
+[
+"RP",
+"co.NP",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"+P",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"E",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"Mod_3P",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"Mod_5P",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"P/log",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"WPP",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"RPE",
+"co.NEXP",
+[]
+],
+[
+"ZPE",
+"+EXP",
+[]
+],
+[
+"ZPE",
+"EXP/poly",
+[]
+],
+[
+"cocap.Sigma_2P",
+"S_2P",
+[]
+],
+[
+"SAC^0",
+"CSL",
+[
+"bcd89"
+]
+],
+[
+"SAC^0",
+"QCFL",
+[
+"bcd89"
+]
+],
+[
+"SAC^0",
+"QNC^0",
+[
+"bcd89"
+]
+],
+[
+"SAC^0",
+"co.SAC^0",
+[
+"bcd89"
+]
+],
+[
+"+EXP",
+"SEH",
+[
+"hem89"
+]
+],
+[
+"BPE",
+"SEH",
+[
+"hem89"
+]
+],
+[
+"QPSPACE",
+"SEH",
+[
+"hem89"
+]
+],
+[
+"SEH",
+"EXPH",
+[
+"hem89"
+]
+],
+[
+"WAPP",
+"Sigma_2P",
+[
+"bgm02"
+]
+],
+[
+"cocap.Sigma_2P",
+"S_2P",
+[
+"bgm02"
+]
+],
+[
+"Sigma_3P",
+"co.Sigma_3P",
+[
+"yao85",
+"yao85"
+]
+],
+[
+"cocap.Sigma_3P",
+"Delta_3P",
+[
+"yao85",
+"yao85"
+]
+],
+[
+"NC^0",
+"SPARSE",
+[]
+],
+[
+"PARITY",
+"SPARSE",
+[]
+],
+[
+"co.TALLY",
+"SPARSE",
+[]
+],
+[
+"SPARSE",
+"BPP//log",
+[]
+],
+[
+"SPARSE",
+"BQP/qlog",
+[]
+],
+[
+"SPARSE",
+"NP/log",
+[]
+],
+[
+"SPARSE",
+"co.NP/log",
+[]
+],
+[
+"AvgP",
+"SUBEXP",
+[]
+],
+[
+"NT",
+"SUBEXP",
+[]
+],
+[
+"compNP",
+"SUBEXP",
+[]
+],
+[
+"SUBEXP",
+"QPSPACE",
+[]
+],
+[
+"TALLY",
+"AH",
+[]
+],
+[
+"TALLY",
+"P-Sel",
+[]
+],
+[
+"TALLY",
+"co.SPARSE",
+[]
+],
+[
+"UE",
+"co.MIP_{EXP}",
+[]
+],
+[
+"cocap.UE",
+"BPEXP",
+[]
+],
+[
+"cocap.UE",
+"EXP/poly",
+[]
+],
+[
+"FewP",
+"UP",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"CZK",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"Nearly-P",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"co.MA_E",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"co.NP/poly",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"co.QMIP",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"co.QMIP_{le}",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"UP",
+"co.QMIP_{ne}",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"cocap.UP",
+"AvgE",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"cocap.UP",
+"BPE",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"cocap.UP",
+"BQP/qpoly",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"cocap.UP",
+"Coh",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"cocap.UP",
+"DQP",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"cocap.UP",
+"HeurBPP",
+[
+"rub88",
+"bbb97"
+]
+],
+[
+"WAPP",
+"Sigma_2P",
+[
+"bgm02"
+]
+],
+[
+"ZPP",
+"WPP",
+[
+"stt05",
+"stt05"
+]
+],
+[
+"WPP",
+"LWPP",
+[
+"stt05",
+"stt05"
+]
+],
+[
+"YP",
+"DQP",
+[]
+],
+[
+"ZPE",
+"+EXP",
+[]
+],
+[
+"ZPE",
+"EXP/poly",
+[]
+],
+[
+"ZPP",
+"+P",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"E",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"Mod_3P",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"Mod_5P",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"P/log",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+],
+[
+"ZPP",
+"WPP",
+[
+"bbf98",
+"bbf98",
+"stt05"
+]
+]
+]
+}

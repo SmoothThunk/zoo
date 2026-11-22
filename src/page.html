@@ -1,0 +1,95 @@
+<title>Complexity Class Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Interactive inclusion diagrams of complexity classes, updated from the Complexity Zoo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/*CSS*/
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Complexity Class Atlas <span class="chain">AC⁰ ⊆ … ⊆ P ⊆ … ⊆ RE</span></h1>
+      <p>What is proven about how complexity classes contain one another, rebuilt from the current Complexity Zoo. It follows the idea of Greg Kuperberg's 2006 Complexity Zoology diagrams and adds the results proved since.</p>
+    </div>
+    <div class="toplinks">
+      <a href="https://complexityzoo.net/Complexity_Zoo" target="_blank" rel="noopener">Complexity Zoo ↗</a>
+      <a href="https://www.math.ucdavis.edu/~greg/zoology/" target="_blank" rel="noopener">2006 Complexity Zoology ↗</a>
+    </div>
+  </div>
+  <div class="wrap"><nav class="tabs" id="tabs" role="tablist" aria-label="Diagrams"></nav></div>
+</header>
+
+<main class="wrap bench">
+  <section class="card diagram-card" id="diagram" aria-label="Diagram">
+    <div class="toolbar">
+      <div class="blurb" id="blurb"></div>
+      <div class="search">
+        <input id="find" type="search" list="classlist" placeholder="Find a class, e.g. QMA" aria-label="Find a class" autocomplete="off">
+        <datalist id="classlist"></datalist>
+      </div>
+      <div class="seg" role="group" aria-label="Coloring">
+        <button data-mode="overview" aria-pressed="true">Overview</button>
+        <button data-mode="aInB" aria-pressed="false">Is A ⊆ B?</button>
+        <button data-mode="bInA" aria-pressed="false">Is B ⊆ A?</button>
+      </div>
+      <div class="seg" id="drawas" role="group" aria-label="Drawing" hidden>
+        <button data-draw="venn" aria-pressed="true">Venn</button>
+        <button data-draw="hasse" aria-pressed="false">Hasse</button>
+      </div>
+      <label class="toggle"><input id="shownew" type="checkbox" checked> Mark results since 2006</label>
+      <div class="zoom" aria-label="Zoom">
+        <button id="zout" aria-label="Zoom out">−</button>
+        <button id="zfit" aria-label="Fit to width">⤢</button>
+        <button id="zin" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="canvas" id="canvas"></div>
+  </section>
+  <aside class="card panel" id="panel" aria-live="polite"></aside>
+</main>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Since the 2006 Zoology</h2>
+    <p class="lede">Results recorded in the Complexity Zoo that the 2006 Zoology did not have. Each one changes an edge, merges two classes or adds a separation in the diagrams above.</p>
+    <div class="news" id="news"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>How this was built</h2>
+    <div class="stats" id="stats"></div>
+    <div class="method">
+      <div>
+        <h3>Sources</h3>
+        <p>Every inclusion, equality and separation names where it was checked: the Complexity Zoo entry that states it (fetched from complexityzoo.net on 21 November 2026), the relations page of the 2006 Zoology, or a definition. Citation keys link to the Zoo's bibliography. Class descriptions are short paraphrases of the Zoo entries. The strictness facts for the arithmetic hierarchy come from Wikipedia's article on it.</p>
+        <h3>Reading the diagrams</h3>
+        <p>A line joins a lower class to an upper one when the lower is proven to be contained in the upper and no other class in the same diagram is proven to sit between them. Equal classes share one box. Select a class to color the rest by their relation to it, then pick a second class to see the chain of results behind the comparison.</p>
+      </div>
+      <div>
+        <h3>Conventions</h3>
+        <p>Circuit classes are uniform, as in the 2006 Zoology. An oracle separation is extended to other classes only through inclusions that hold relative to every oracle, so an inclusion such as PSPACE ⊆ IP, which fails relative to a random oracle, is shown as non-relativizing.</p>
+        <h3>What “since 2006” means</h3>
+        <p>A fact is marked when its references date from 2006 or later and the 2006 Zoology data does not already imply it. A lined edge or alias in that color depends on at least one such fact.</p>
+        <h3>Limits</h3>
+        <p>This is a curated subset of the Zoo's 553 classes. “No known relation” means nothing in this dataset settles the question; it is not a claim that the problem is open in the literature.</p>
+      </div>
+    </div>
+    <details class="refs"><summary>References cited (<span id="refcount"></span>)</summary><ol id="reflist"></ol></details>
+  </div>
+</section>
+
+<footer><div class="wrap">Data from the Complexity Zoo (complexityzoo.net), created by Scott Aaronson and maintained by its contributors, and from Greg Kuperberg's 2006 Complexity Zoology. Built November 2026.</div></footer>
+
+<script type="application/json" id="zoo-data">/*DATA*/</script>
+<script>
+/*CORE*/
+</script>
+<script>
+/*APP*/
+</script>

@@ -1,0 +1,567 @@
+__NOTOC__
+[[Category:Computational Complexity]]
+
+{{Menubox|{{CZ-Navbar}}}}
+
+
+Welcome to the '''Complexity Garden''', the botanical companion to the [[Complexity Zoo]].  This field guide lists rigorously defined computational problems, together with their relations to complexity classes, their best algorithmic results, and their relations to other problems. There are now 39 problems and (one can only hope) counting. The initial members either have or might have some exotic property related to [[speedup]] (such as [[Zoo_Glossary#ospeedup|O-speedup]],  [[Zoo_Glossary#gap|monotone-nonmonotone gap]], or [[Zoo_Glossary#puniform|P-nonuniformity]]), or provide a canonical example of a complexity class (i.e. {{zcls|n|npc|NP-complete}}). ''However, all additions are welcome, and it is hoped that this will grow into a comprehensive collection.''
+
+'''Gardener''': Hunter Monroe (volunteers welcome)
+
+To create a new problem, click on the edit link of the problem before or after the one that you want to add and copy the format, and save. The preferred format of each problem is as follows: description of the problem, relations to complexity classes, their best algorithmic results (upper-bounds and lower-bounds e.g. see the [[#setcover|Set Cover]] problem), memberships and properties, and relations to other problems. Then, add the problem to the table of contents and increment the total number of problems. After this, you can use the side edit links to edit the individual sections. For more on using the wiki language, see our [[Simple_wiki_help | simple wiki help page]].
+
+If your problem is not on the list and you suspect that it might be an open problem you can check the [http://garden.irmacs.sfu.ca/ Open Problem Garden].
+
+==Table of Contents==
+''Graph theoretic problems:''
+[[#sharpperfect_matching|#Perfect Matching]] -
+[[#clique-like|Clique-Like]] -
+[[#graph_automorphism|Graph Automorphism]] -
+[[#graph_isomorphism|Graph Isomorphism]] -
+[[#perfect_matching|Perfect Matching]]
+
+''Satisfiability problems:''
+[[#sharpsat|#SAT]] -
+[[#sharpwsat|#WSAT]] -
+[[#constraint-sat|Constraint Satisfaction]] -
+[[#qbf|QBF]] -
+[[#qksat|Quantum k-SAT]] -
+[[#sat|SAT]] -
+[[#ksat|k-SAT]] -
+[[#unique-ksat|Unique <math>k</math>-SAT]]
+
+''Isomorphism problems:''
+[[#graph_automorphism|Graph Automorphism]] -
+[[#graph_isomorphism|Graph Isomorphism]] -
+[[#ra|Ring Automorphism]] -
+[[#ri|Ring Isomorphism]]
+
+''Algebraic problems:''
+[[#ra|Ring Automorphism]] -
+[[#ri|Ring Isomorphism]] -
+[[#approximate_shortest_lattice_vector|Approximate Shortest Lattice Vector]] -
+[[#group_nonmembership|Group Nonmembership]] -
+[[#integer_factorization|Integer Factorization]] -
+[[#integer_factor|Integer Factor &#8804; k]] -
+[[#integer_multiplication|Integer Multiplication]] -
+[[#matrix_multiplication|Matrix Multiplication]] -
+[[#permanent|Permanent]] -
+[[#square_root|Square Root mod n]]
+
+''Sets and partitions:''
+[[#setcover|Set Cover]]
+
+''Uncategorized problems:''
+[[#boolean_matrix_multiplication|Boolean Matrix Multiplication]] -
+[[#3sum|3SUM]] -
+[[#boolean_convolution|Boolean Convolution]] -
+[[#boolean_sorting|Boolean Sorting]] -
+[[#discrete_logarithm|Discrete Logarithm]] -
+[[#equality|Equality]] - 
+[[#k-local-ham|k-Local Hamiltonians]] -
+[[#k-round_sorting|k-Round Sorting]] -
+[[#linear_programming|Linear Programming]] -
+[[#majority|Majority]] -
+[[#parity|Parity]] -
+[[#shortest_implicant|Short Implicant]] -
+[[#stochastic_games|Stochastic Games]] -
+[[#tautology|Tautology]] -
+[[#threshold(k)|Threshold(k)]]
+
+==The Problems==
+===== <span id="sharpperfect_matching" style="color:red">#Perfect Matching</span>: Count perfect matchings =====
+
+The #Perfect Matching problem is to count the number of perfect matchings in a bipartite graph. It is the counting version of [[#perfect_matching|Perfect Matching]]. 
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo:Symbols#sharpp|#P]]-complete 
+
+Related Problems: #Perfect Matching is equivalent to [[#permanent|Permanent]].
+----
+
+===== <span id="sharpsat" style="color:red">#SAT</span>: Count satisfying truth assignments  =====
+
+This is the counting version of [[#sat|SAT]]: given a Boolean formula, compute how many satisfying truth assignments it has. 
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo:Symbols#sharpp|#P]]-complete
+
+Related Problems: The version '''#CNF-SAT''' (counting version of [[CNF-SAT]]) and '''#3-CNF-SAT''' also called '''#3SAT''' (counting version of [[#ksat|3-CNF-SAT]]) also are two '''#P-complete''' problems.
+----
+
+===== <span id="sharpwsat" style="color:red">#WSAT</span>: Weighted SAT  =====
+
+Given a Boolean formula, count the number of satisfying assignments of [[Zoo Glossary#hamming-weight|Hamming weight]] <math>k</math>. This is the canonical problem for {{zcls|symbols|sharpwt|#WT}}.
+
+Algorithms: ?
+
+Memberships: &#8712; {{zcls|symbols|sharpwt|#WT}}
+----
+
+===== <span id="3sum" style="color:red">3SUM</span>: Do there exist members of a list satisfying <math>a+b+c=0</math>? =====
+Given a list <math>X=\{x_i\}_{i=1}^n</math> of integers, do there exist elements <math>a,b,c\in X</math> such that <math>a+b+c=0</math>? This problem is important enough to computational geometry that there is defined a class of problems to which it is reducible: {{zcls|symbols|3sumhard|3SUM-hard}}.
+
+Algorithms: ?
+
+Memberships: ?
+----
+
+===== <span id="approximate_shortest_lattice_vector" style="color:red">Approximate Shortest Lattice Vector</span>: Does the shortest vector exceed kn? =====
+
+Given a lattice L in '''Z'''<sup>n</sup> and an integer n, does the shortest vector of L have (Euclidean) length at most kn?
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#np|NP]] &#8745; [[Complexity Zoo#conp|coNP]], <math>\notin</math> [[Complexity Zoo#p|P]]?
+----
+
+===== <span id="boolean_convolution" style="color:red">Boolean Convolution</span>: Convolution of two n-bit integers.  =====
+
+Compute the convolution of two n-bit integers in binary notation <math>\sum_{i+j=k}x_i \cdot y_j</math>, where the multiplicands are respectively the i-1 and j-1 bits of the two integer inputs, and k is the k-1 bit of the output. It is a Boolean function with n input bits and 2n-1 output bits.
+
+It has monotone circuit complexity <math>\Omega(n^{3/2})</math> (Weiss) and nonmonotone circuit complexity <math>n\log n 2^{O(\log^* n)}</math> (Furer [[zooref#fur07|[Fur07]]]). <math>\log^*(n)</math> means iteratively taking <math>\log</math> of n until the result is less than 2. Nonmonotone circuits use the discrete Fourier transform (Wegener [[zooref#weg87|[Weg87]]]).
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#fp|FP]]
+<br>Properties: [[Zoo_Glossary#puniform|P-nonuniform?]], [[Zoo_Glossary#gap|monotone-nonmonotone gap]]
+----
+
+===== <span id="boolean_matrix_multiplication" style="color:red">Boolean Matrix Multiplication</span>: Monotone product of Boolean matrices =====
+Boolean Matrix Multiplication is a Boolean function with 2n<sup>2</sup> input bits (two nxn matrices) and n<sup>2</sup> output bits (an nxn matrix).  The function is defined using the usual row-column rule, but using OR instead of binary addition.
+
+It has monotone circuit complexity of exactly <math>2n^3-n^2</math> (Pratt [[zooref#pra74|[Pra74]]]), but its nonmonotone circuit complexity is the same as matrix multiplication, presently <math>O(n^{2.376})</math> (Wegener [[zooref#weg87|[Weg87]]]).
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#fp|FP]]
+<br>Properties: [[Zoo_Glossary#puniform|P-nonuniform?]], [[Zoo_Glossary#gap|monotone-nonmonotone gap]]
+----
+
+===== <span id="boolean_sorting" style="color:red">Boolean Sorting</span>: Sort n input bits.  =====
+
+A Boolean function with n inputs and n outputs that puts the 0s before the 1s. For example, 101 → 011 and 11000 → 00011.
+
+It has monotone circuit complexity <math>\Theta(n \log n)</math> (Lamagna and Savage [[zooref#LS74|[LS74]]]) and nonmonotone circuit complexity <math>\Theta(n)</math> (Muller and Preparata [[zooref#MP75|[MP75]]]). The nonmonotone circuits use binary rather than unary addition to count the 0 inputs.
+
+The outputs are the [[#threshold(k)|Threshold(k)]] functions in reverse order; in particular, the middle output is [[#majority|Majority]].
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#fp|FP]]
+<br>Properties: [[Zoo_Glossary#ospeedup|O-optimal]], symmetric, [[Zoo_Glossary#gap|monotone-nonmonotone gap]]
+
+----
+
+===== <span id="clique-like" style="color:red">Clique-Like</span>: Tardos' Clique-like approximation =====
+Clique-Like is a Boolean function with <math>n^2</math> inputs (an adjacency matrix) and one output.
+
+It has monotone circuit complexity of <math>\Omega\left(e^{cn^{1/6-o(1)}}\right)</math> (Tardos [[zooref#tar88|[Tar88]]]).  By contrast it has polynomial nonmonotone circuit complexity, because it reduces to [[#linear_programming|Linear Programming]].
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#p|P]] 
+<br>Properties: [[Zoo_Glossary#gap|monotone-nonmonotone gap]]
+
+----
+
+===== <span id="coloring" style="color:red">Coloring</span>: Color a Graph So Adjacent Vertices Have Different Colors =====
+The input is a graph, G, with a number of colors, C. The output is whether there exists an assignment of each vertex to one of C colors so that no two adjacent vertices have the same color. If such an assignment exists, we say G is C-colorable. C-coloring is the problem of determining if a graph is C colorable.
+
+Even 3-Coloring is NP hard. For some &epsilon, it is NP hard to even find a 3-coloring where only an &epsilon fraction of edges have the same colors on both sides.
+
+Variations on this problem may also ask for the coloring, or the minimum C so that a graph is C-colorable.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#npc|NP-complete]]
+
+----
+
+
+{{Garden-Problem
+    |id=constraint-sat
+    |title=Constraint Satisfaction Problem
+    |descript=Generalized version of satisfiability problems
+    |body=
+Given two sets of relations <math>I,T</math>, where <math>I</math> is the ''instance'' (not to be confused with an instance of CSP) and <math>T</math> is the ''template'', over the same vocabulary, where the vocabulary defines the names and arities of allowed relations, is there a mapping <math>h</math> such that for all relations <math>R(x_1, x_2, \dots, x_k)\in I</math>, <math>R\left(h(x_1, x_2, \dots, x_k)\right)\in T</math>?
+
+Algorithms: ?
+
+''Memberships:'' [[Complexity Zoo:N#npc|NP-complete]].
+
+''See Also:'' [[zooref#fv93|[FV93]]].
+}}
+
+===== <span id="discrete_logarithm" style="color:red">Discrete Logarithm</span>: Reverse exponentiation =====
+
+The discrete logarithm problem is to solve for x in the equation a<sup>x</sup> = b in some number-theoretic abelian group, typically either the group of units of a finite field or an elliptic curve over a finite field.  Like the related [[#integer_factorization|Integer Factorization]], the fastest classical algorithm is the number field sieve, with heuristic time complexity <math>2^{O(n^{1/3}(\log n)^{2/3})}</math>.  Also like [[#integer_factorization|Integer Factorization]], Shor's algorithm solves Discrete Logarithm in quantum polynomial time.  In fact, Shor's algorithm solves Discrete Logarithm even in a black-box abelian group, provided that group elements have unique names.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity_Zoo:F#fnp|FNP]] &#8745; [[Complexity_Zoo:F#fbqp|FBQP]]
+<br>Properties: Is a one-way function?
+
+----
+
+{{Garden-Problem
+    |id=equality
+    |title=Equality
+    |descript=Are two strings equal?
+    |body=
+If Alice has a string <math>x\in\left\{0,1\right\}^n</math> and Bob has a string <math>y\in\left\{0,1\right\}^n</math>, define EQUALITY(''x'', ''y'') = 1 if and only if ''x'' = ''y''.
+
+Algorithms: ?
+
+Memberships: <!-- TODO: Fill in. -->
+}}
+
+===== <span id="graph_automorphism" style="color:red">Graph Automorphism</span>: Is there a nontrivial automorphism? =====
+
+Graph Automorphism is equivalent to [[#graph_isomorphism|Graph Isomorphism]] in the case where the two graphs are identical.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#np|NP]]  &#8745;  [[Complexity Zoo#coam|coAM]].
+
+----
+
+===== <span id="graph_isomorphism" style="color:red">Graph Isomorphism</span>: Are two graphs isomorphic? =====
+
+Given two graphs, are they isomorphic, i.e., is there a bijection between their vertices which preserves edges?  
+
+Luks showed that Graph Isomorphism for bounded-valence graphs is in P non-uniformly (the exponent of algorithm's running time depends on the bound). Combining Luks' algorithm with a trick due to Zemlyachenko yields a time complexity upper bound of <math>2^{O(\sqrt{v \log v})}</math> for graphs with v vertices.  However, some practical Graph Isomorphism algorithms, such as NAUTY, seem to run much faster than this rigorous upper bound.
+
+Like [[#perfect_matching|Perfect Matching]], it is not known to be complete for a natural complexity class.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#np|NP]]  &#8745;  [[Complexity Zoo#coam|coAM]], [[Zoo_Glossary#puniform|P-nonuniform?]]
+
+Properties: In [[Complexity Zoo#np|NP]]\[[Complexity Zoo#p|P]] but not [[Complexity Zoo:N#npc|NP-complete]]?
+
+----
+
+{{Garden-Problem
+    |id=group_nonmembership
+    |title=Group Non-Membership
+    |descript=Is an element of ''G'' a member of a subgroup ''H''?
+    |body=
+
+Defined by [[zooref#wat00|[Wat00]]]. Let <math>G</math> be a group, whose elements are represented by polynomial-size strings. We're given a "black box" that correctly multiplies and inverts elements of <math>G</math>. Then given elements <math>g\in G</math> and <math>h_1,\dots,h_k\in G</math>, we can asked to find if <math>g\notin\left\langle h_1, \dots, h_k \right\rangle</math> (the subgroup generated by <math>h_1,\dots,h_k\in G</math>).
+
+Algorithms: ?
+
+''Memberships:'' [[Complexity Zoo:Q#qma|QMA]] [[zooref#wat00|[Wat00]]].
+}}
+
+===== <span id="" style="color:red">Hamiltonian circuit</span>: Exists one Hamiltonian circuit?=====
+
+Given a Graph <math>G</math>, '''exists one Hamiltonian circuit''' in <math>G</math>?
+
+Algorithms: ?
+
+''Memberships:'' [[Complexity Zoo:N#npc|NP-complete]]
+
+----
+
+===== <span id="integer_factorization" style="color:red">Integer Factorization</span>: Find an integer's prime factors =====
+
+
+Algorithms: The fastest known algorithm for integer factorization is the number field sieve.  It has heuristic randomized time complexity <math>2^{O(n^{1/3}(\log n)^{2/3})}</math> for inputs with n digits.
+
+On the other hand, Shor's algorithm famously solves
+Integer Factorization in ''quantum'' polynomial time.
+
+Memberships: &#8712; [[Complexity Zoo:F#fnp|FNP]] &#8745; [[Complexity Zoo#fbqp|FBQP]]
+
+Properties: In [[Complexity Zoo#np|NP]]\[[Complexity Zoo#p|P]] but not [[Complexity Zoo#npc|NP]]-complete?
+
+----
+
+===== <span id="integer_factor" style="color:red">Integer Factor &#8804; k </span>: Is there a factor &#8804; k? =====
+
+With an upper bound on the desired prime factor, this problem is subtly different from Integer Factorization.
+
+Algorithms: The fastest algorithm is either the number field sieve or Lenstra's elliptic curve method, depending on the relative size of n and k.  Lenstra's algorithm has heuristic randomized time complexity <math>\mathrm{poly}(n)2^{O(\sqrt{k(\log k))})}</math> if n and k have n and k digits, respectively.
+
+Memberships: &#8712; [[Complexity Zoo#np|NP]] &#8745; [[Complexity Zoo#conp|coNP]]
+
+----
+
+===== <span id="integer_multiplication" style="color:red">Integer Multiplication</span>: Product of two n-bit integers =====
+
+Integer Multiplication has an [[Zoo_Glossary#ospeedup|O-optimal]] linear-time algorithm on a RAM or SMM, but is thought to have [[Zoo_Glossary#ospeedup|O-speedup]] on Turing machines or [[Zoo_Glossary#puniform|P-uniform]] Boolean circuits.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#fp|FP]] 
+<br>Properties: [[Zoo_Glossary#puniform|P-nonuniform?]] 
+
+----
+
+===== <span id="k-local-ham" style="color:red">k-Local Hamiltonian</span>: Find the smallest eigenvalue of ''m'' ''k''-local Hamiltonians acting on ''n'' qubits. =====
+
+Given an ''n''-qubit Hilbert space, as well as a collection H<sub>1</sub>,...,H<sub>''m''</sub> of Hamiltonians (i.e. Hermitian positive semidefinite matrices), each of which acts on at most ''k'' qubits of the space. Also given real numbers ''a'',''b'' such that <math>b-a \in \Theta(1/\mathsf{poly}(n))</math>. Decide whether the smallest eigenvalue of <math>H=\sum_{i=1}^m H_i</math> is less than ''a'' or greater than ''b'', promised that one of these is the case.
+
+Algorithms: ?
+
+Memberships: ?
+
+''Properties:''
+* [[Complexity Zoo:Q#qma|QMA]]-complete for ''k'' = 5 [[Zooref#ksv02|[KSV02]]].
+* [[Complexity Zoo:Q#qma|QMA]]-complete for ''k'' = 3 [[Zooref#kr03|[KR03]]].
+* [[Complexity Zoo:Q#qma|QMA]]-complete for ''k'' = 2, under the assumption that [[Complexity Zoo:P#p|P]]&ne;[[Complexity Zoo:Q#q|QMA]] [[Zooref#kkr04|[KKR04]]].
+* 2-LH has been fully classified by [[zooref#cm16|[CM16]]], similar to Schaefer's Dichotomy Theorem for SAT. See also [[zooref#pm15|[PM15]]], [[zooref#cmp18|[CMP18]]] for classifications under additional restrictions.
+----
+
+===== <span id="k-round_sorting" style="color:red">k-Round Sorting</span>: Sort inputs in &#8804; k rounds =====
+
+There are k-round sorting networks not known to be constructible in deterministic polynomial time which outperform the best-known networks constructible in deterministic polynomial time [[zooref#GGK03|[GGK03]]].
+
+Algorithms: ?
+
+Memberships: ?
+
+Properties: [[Zoo_Glossary#puniform|P-nonuniform?]]
+----
+
+===== <span id="linear_programming" style="color:red">Linear Programming</span>: Maximize a linear function with linear constraints =====
+
+The Linear Programming problem is to maximize a linear function in a convex polytope. It was famously shown to be in FP by Leonid Khachiyan by means of the ellipsoid method.  The main algorithms used in practice are simplex and interior-point methods.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#fp|FP]]
+----
+
+===== <span id="majority" style="color:red">Majority</span>: Are most inputs 1? =====
+
+Majority is a Boolean function with n input bits and 1 output bit. The output is 1 if the majority of input bits are 1. Examples: 001 &#8594; 0, 1100  &#8594; 1.
+
+Majority<math>\in</math>[[Complexity Zoo#p|P]]. Majority <math>\notin</math>[[Complexity_Zoo:R#reg|REG]]. Therefore, REG<math>\subsetneq</math>P.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#p|P]] 
+<br>Properties: [[Zoo_Glossary#ospeedup|O-optimal]], symmetric.
+
+Related Problems: See also [[#boolean_sorting|Boolean Sorting]] and the [http://www.math.ucdavis.edu/~greg/zoology/relations.html#majority Complexity Zoology] entry.
+----
+
+===== <span id="matrix_multiplication" style="color:red">Matrix Multiplication</span>: Multiply two <math>n\times n</math> matrices =====
+
+Multiply two dense <math>n\times n</math> matrices over a field <math>F</math>. Matrix Multiplication has [[Zoo_Glossary#ospeedup|O-speedup]] among Strassen-type bilinear algorithms [[zooref#cw82|[CW82]]]. Determining the minimal number of multiplications needed to compute a bilinear form (of which Matrix Multiplication is one) is {{zcls|n|npc|NP-complete}} ([[zooref#has90|[Has90]]]). This suggests that Matrix Multiplication is [[Zoo_Glossary#puniform|P-nonuniform]] over bilinear algorithms if {{zcls|n|np}}<math>\neq</math>{{zcls|c|conp|coNP}}.
+
+If the group-theoretic algorithms of Cohn et al can perform Matrix Multiplication in <math>O(n^2)</math>, then Matrix Multiplication has [[Zoo_Glossary#ospeedup|O-speedup]] among algorithms of the type they consider [[zooref#cksu05|[CKSU05]]]. 
+
+Algorithms:
+
+Memberships: &#8712; {{zcls|f|fp}} 
+<br>Properties: [[Zoo_Glossary#ospeedup|O-speedup?]], [[Zoo_Glossary#puniform|P-nonuniform]]? 
+----
+
+===== <span id="parity" style="color:red">Parity</span>: Is the number of 1 inputs odd? =====
+Parity is a Boolean function with n inputs and 1 output. The output is 1 if the number of 1 inputs is odd. Examples: 001 &#8594; 1, 11011 &#8594; 0.
+
+Parity<math>\in</math>[[Complexity Zoo#p|P]]. Parity <math>\notin</math>[[Complexity_Zoo:F#fo|FO]] ([[zooref#Ajt83|[Ajt83]]] and [[zooref#FSS84|[FSS84]]]). Therefore, FO<math>\subsetneq</math>P.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#p|P]]
+<br>Properties: [[Zoo_Glossary#ospeedup|O-optimal]], symmetric.
+
+Related Problems: Equals XOR. See the [http://www.math.ucdavis.edu/~greg/zoology/relations.html#parity Complexity Zoology] entry.
+----
+
+===== <span id="perfect_matching" style="color:red">Perfect Matching</span>: Is there a perfect matching?  =====
+
+Perfect Matching is a Boolean function with n<sup>2</sup> inputs (an adjacency matrix) describing a bipartite graph and one output which is 1 if the graph has a perfect matching.
+
+Perfect Matching reduces to Linear Programming, and is therefore in [[Complexity Zoo#p|P]], although specialized algorithms are also known.
+
+It has monotone circuit complexity of <math>n^{\Omega(\log n)}</math> (Razborov [[zooref#raz85b|[Raz85b]]]) but polynomial nonmonotone circuit complexity. 
+
+Perfect Matching is nonuniformly reducible to determinant and is in [[Complexity Zoo#rnc|RNC]] and [[zooref#mvv87|[MVV87]]], [[zooref#kuw86|[KUW86]]], but no deterministic [[Zoo#nc|NC]] algorithm is known.
+
+Like [[#graph_isomorphism|Graph Isomorphism]], it is not known to be complete for a natural complexity class. There is a randomized or nonuniform log-space reduction of Perfect Matching to [[#graph_isomorphism|Graph Isomorphism]] [[zooref#tor00|[Tor00]]].
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#p|P]] 
+<br>Properties: [[Zoo_Glossary#gap|monotone-nonmonotone gap]], [[Zoo_Glossary#puniform|P-nonuniform?]].
+
+----
+
+===== <span id="permanent" style="color:red">Permanent</span>: What is a 0-1 matrix's permanent   =====
+
+The permanent of an ''n''-by-''n'' 0-1 matrix (''a''<sub>''i,j''</sub>) is defined as
+<math>\sum_{\sigma}\prod_{i=1}^n a_{i,\sigma(i)}</math>
+where &sigma; ranges over all permutations of the numbers 1, 2, ..., ''n''. The value of the permanent is equivalent to [[#sharpperfect_matching|#Perfect Matching]]
+
+Algorithms:
+
+Memberships: &#8712; [[Complexity Zoo:Symbols#sharpp|#P]] 
+
+Properties: [[Complexity Zoo:Symbols#sharpp|#P]]-complete 
+
+----
+
+===== <span id="prodlh" style="color:red">prodLH</span>: Given a local Hamiltonian, find the minimum energy of a product state. =====
+
+Similar to [[#k-local-ham|k-LH]], except instead of searching over all quantum states, solutions are restricted to be product states.
+<br> A product state is a tensor product of un-entangled qubits. Individual qubits may be in superposition, but no entanglement. <math>\rho_1\otimes \rho_2\otimes \dots \rho_n</math>.
+
+Algorithms: ?
+
+Memberships: Since product states have efficient classical descriptions, prodLH is always contained in [[Complexity Zoo:N#np|NP]].
+
+''Properties:''
+* prodLH has been fully classified for 2-qubit terms by [[zooref#kptwy24|[KPTWY24]]].
+----
+
+
+
+{{Garden-Problem
+    |id=ra
+    |title=Ring Automorphism
+    |descript=Does a ring have a non-trivial automorphism?
+    |body=
+A special case of [[#ri|Ring Isomorphism]] where the two rings investigated are the same, and where we are looking for non-trivial automorphisms.
+}}
+
+{{Garden-Problem
+    |id=ri
+    |title=Ring Isomorphism
+    |descript=Are two rings isomorphic?
+    |body=
+Given two rings, are they isomorphic to each other? The counting version of the problem, #RI, asks how many different isomorphisms exist between the two rings.
+
+Algorithms: ?
+
+''Memberships:'' {{zcls|n|np}} &cap; {{zcls|c|coam|coAM}} {{zcite|KS05}}.
+}}
+
+===== <span id="qbf" style="color:red">QBF</span>: Quantified Boolean Formula  =====
+
+Given a Boolean formula with universal and existential quantifiers, is it true? Quantified Boolean Formula (QBF) is the canonical PSPACE-complete problem.
+
+Note that {{zcite|Pap94}} calls this problem QSAT to emphasize its relationship to [[#sat|SAT]]. In particular, any instance of QBF can be written as <math>\exists x_1 \forall x_2 \cdots Q_n x_n \phi(x_1, x_2, \dots, x_n)</math>, where <math>\phi</math> is a Boolean formula as in SAT, and where <math>Q_n</math> is either a universal or existential quantifier, depending on whether <math>n</math> is even or odd. This characterization lends itself well as a candidate for reductions from two-player games.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#pspace|PSPACE]] 
+
+----
+
+{{Garden-Problem
+    |id=qksat
+    |title=Quantum k-SAT
+    |descript=Quantum Analog for [[#sat|SAT]]
+    |body=
+Given a set of measurements, each ''i'' of which involves no more than ''k'' qubits and accepts with probability ''P''<sub>''i''</sub>, and given the promise that either there exists a state such that the number of accepting measurements is "very large," or that for all states, the number of accepting measurements is very small. We are asked which of the two promise conditions holds.
+
+Algorithms: ?
+
+''Properties:'' [[Complexity Zoo:Q#qma|QMA]]-complete for ''k'' = 3.<!-- TODO: Cite this! -->
+
+''See also:'' [http://www.scottaaronson.com/democritus/lec13.html Democritus Lecture 13].
+}}
+
+===== <span id="sat" style="color:red">SAT</span>: Is there a satisfying truth assignment?  =====
+The SAT problem is to decide whether a given Boolean formula has any satisfying truth assignments.  SAT is in NP, since a "yes" answer can be proved by just exhibiting a satisfying assignment.
+
+Algorithms: ?
+
+''Memberships:'' &#8712; {{zcls|n|npc|NP-complete}}
+----
+
+===== <span id="setcover" style="color:red">Set Cover</span>: Cover a set with some of its subsets  =====
+Given a universe <math>\mathcal{U}</math> and a family <math>\mathcal{S}</math> of subsets of <math>\mathcal{U}</math>, a ''cover'' is a subfamily <math>\mathcal{C}\subseteq\mathcal{S}</math> of sets whose union is <math>\mathcal{U}</math>. In the set covering decision problem, the input is a pair <math>(\mathcal{U},\mathcal{S})</math> and an integer <math>k</math>; the question is whether
+there is a set covering of size <math>k</math> or less. In the set covering optimization problem, the input is a pair <math>(\mathcal{U},\mathcal{S})</math>, and the task is to find a set covering that uses the fewest sets.
+
+''Algorithms'': A simple greedy algorithm yields an <math>H(l)</math>-approximation (and hence, <math>(\ln(l)+1)</math>-approximation)where <math>l</math> is the size of largest subset in <math>\mathcal{S}</math> and <math>H(l)</math> is <math>l</math>th Harmonic number. 
+
+Set covering cannot be approximated in polynomial time to within a factor of 
+<math>\bigl(1-o(1)\bigr)\cdot\ln{n}</math>, unless '''NP''' has quasi-polynomial time algorithms [[zooref#fie98|[Fie98]]]. In addition, Set covering cannot be approximated in polynomial time to within a factor of <math>c\cdot\ln{n}</math>, where <math>c</math> is a constant, unless '''P'''<math>=</math>'''NP'''. The largest value of <math>c</math> is proved in [[zooref#ams06|[AMS06]]].
+
+''Memberships:'' Decision problem &#8712; {{zcls|n|npc|NP-complete}}, Optimization problem &#8712; {{zcls|n|npo|NP Optimization}}
+----
+
+===== <span id="ksat" style="color:red"><math>k</math>-SAT</span>: Satisfiability with clauses of length <math>k</math> ====
+For some natural number <math>k</math>, an instance of <math>k</math>-SAT is an instance of [[#sat|SAT]] in conjunctive normal form (CNF) where all clauses are the logical OR of <math>k</math> Boolean variables. 
+
+Algorithms: ?
+
+Memberships: It is known that 2SAT is in {{zcls|p|p}} while 3SAT is in {{zcls|n|npc|NP-complete}}.
+}}
+
+
+===== <span id="shortest_implicant" style="color:red">Short Implicant</span>: Is there a short implicant? =====
+
+Given a DNF expression &#934;, is there a conjunction of at most k negated or non-negated literals that implies &#934;?
+
+Algorithms: ?
+
+Memberships: [[Complexity Zoo#gc|GC]]-complete
+----
+
+===== <span id="stochastic_games" style="color:red">Stochastic Games</span>: Is there a first player advantage? =====
+
+White, Black, and Nature alternate moving a token on the edges of a directed graph. Nature's moves are random. Given a graph, start and target nodes for the token, does White have a strategy which will make the token reach the target with probability &#8805; 1/2?
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#np|NP]] &#8745; [[Complexity Zoo#conp|coNP]],  <math>\notin</math>[[Complexity Zoo#p|P]]'''?
+
+----
+
+===== <span id="tautology" style="color:red">Tautology</span>: Are all truth assignments satisfying? =====
+
+Tautology is {{zcls|c|conp|coNP}}-complete. 
+
+Algorithms: ?
+
+''Memberships:'' &#8712; {{zcls|c|conp|coNP}}
+
+''Properties:'' [[Zoo_Glossary#pspeedup|p-speedup]]? (If so then {{zcls|n|np}} <math>\neq</math> {{zcls|c|conp|coNP}})
+
+----
+
+===== <span id="square_root" style="color:red">Square Root mod n</span>: Find square roots mod n =====
+
+The Square Root mod n problem is to solve for x in the equation x<sup>2</sup> = a mod N.  Rabin noted that [[#integer_factorization|Integer Factorization]] BPP-reduces to Square Root mod n and vice-versa; the problems are equivalent.
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#fp|FP]] 
+
+Properties: Is a one-way function?
+
+----
+
+===== <span id="threshold(k)" style="color:red">Threshold(k)</span>: Are &#8805; k inputs 1?=====
+Threshold(k) is a Boolean function with n input bits and one output bit.
+
+[[#boolean_sorting|Boolean Sorting]] is equivalent to the n Threshold(k) functions in reverse order. [[#majority|Majority]] is equivalent to Threshold(<math>\lceil n/2\rceil</math>).
+
+Algorithms: ?
+
+Memberships: &#8712; [[Complexity Zoo#p|P]] 
+<br>Properties: symmetric.
+
+----
+
+===== <span id="unique-ksat" style="color:red">Unique ''k''-SAT</span>: [[#ksat|''k''-SAT]] with uniqueness promise.  =====
+
+The Unique <math>k</math>-SAT problem is a [[Zoo Glossary#promise-problem|promise problem]] variant of [[#ksat|<math>k</math>-SAT]], where the promise is that each instance has either no satisfying assignment, or has exactly one satisfying assignment.
+
+Intuitively, adding this promise restricts us to only the hardest instances, as the more satisfying assignments there are, the easier it should be to find one. This intuition is justified by {{zcite|CIK+03}}, where it is also shown that if Unique <math>k</math>-SAT can be solved in deterministic time <math>O(2^{\epsilon n})</math> for all <math>\epsilon>0</math>, then so can <math>k</math>-SAT for all <math>k\ge 3</math>.
+
+Algorithms: ?
+
+Memberships: ?
+
+----

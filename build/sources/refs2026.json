@@ -1,0 +1,3402 @@
+{
+"aar02": {
+"id": "aar02",
+"key": "Aar02",
+"text": "S. Aaronson. Quantum lower bound for the collision problem, Proceedings of ACM STOC'2002, pp. 635-642, 2002. arXiv:quant-ph/0111102."
+},
+"aar03": {
+"id": "aar03",
+"key": "Aar03",
+"text": "S. Aaronson. Lower bounds for local search by quantum arguments, Proceedings of ACM STOC 2004. arXiv:quant-ph/0307149, ECCC TR03-057."
+},
+"aar03b": {
+"id": "aar03b",
+"key": "Aar03b",
+"text": "S. Aaronson. Multilinear formulas and skepticism of quantum computing, Proceedings of ACM STOC 2004. arXiv:quant-ph/0311039, ECCC TR03-079."
+},
+"aar04b": {
+"id": "aar04b",
+"key": "Aar04b",
+"text": "S. Aaronson. Limitations of quantum advice and one-way communication, Proceedings of IEEE Complexity 2004, pp. 320-332, 2004. arXiv:quant-ph/0402095, ECCC TR04-026."
+},
+"aar05": {
+"id": "aar05",
+"key": "Aar05",
+"text": "S. Aaronson. Quantum computing and hidden variables, Physical Review A 71:032325, March 2005. arXiv:quant-ph/0408035."
+},
+"aar05b": {
+"id": "aar05b",
+"key": "Aar05b",
+"text": "S. Aaronson. Quantum computing, postselection, and probabilistic polynomial-time, Proceedings of the Royal Society A, 461(2063):3473-3482, 2005. arXiv:quant-ph/0412187."
+},
+"aar05c": {
+"id": "aar05c",
+"key": "Aar05c",
+"text": "S. Aaronson. NP-complete problems and physical reality. ACM SIGACT News, March 2005 quant-ph/0502072."
+},
+"aar06": {
+"id": "aar06",
+"key": "Aar06",
+"text": "S. Aaronson. Oracles are subtle but not malicious, Proceedings of IEEE Complexity 2006, 2006. arXiv:cs.CC/0504048, ECCC TR05-040."
+},
+"aar06b": {
+"id": "aar06b",
+"key": "Aar06b",
+"text": "S. Aaronson. QMA/qpoly is contained in PSPACE/poly: de-Merlinizing quantum protocols, Proceedings of IEEE Complexity 2006, 2006. arXiv:quant-ph/0510230."
+},
+"aar10": {
+"id": "aar10",
+"key": "Aar10",
+"text": "S. Aaronson. BQP and the Polynomial Hierarchy, Proceedings of ACM STOC 2010. arXiv:0910.4698, ECCC TR09-104."
+},
+"aar18": {
+"id": "aar18",
+"key": "Aar18",
+"text": "S. Aaronson. PDQP/qpoly = ALL, arXiv:1805.08577."
+},
+"aboe08": {
+"id": "aboe08",
+"key": "ABOE08",
+"text": "D. Aharonov, M. Ben-Or, E. Eban. Interactive Proofs for Quantum Computations, arXiv:0810.5375."
+},
+"ak06": {
+"id": "ak06",
+"key": "AK06",
+"text": "S. Aaronson and G. Kuperberg. Quantum Versus Classical Proofs and Advice. Theory of Computing 3(7):129-157, 2007 https://theoryofcomputing.org/articles/v003a007/ arXiv:quant-ph/0604056"
+},
+"abjl2014": {
+"id": "abjl2014",
+"key": "ABFL2014",
+"text": "S. Aaronson, A. Bouland, J. Fitzsimons, M. Lee The space \"just above\" BQP arXiv:arxiv.org/abs/1412.6507"
+},
+"ab00": {
+"id": "ab00",
+"key": "AB00",
+"text": "E. Allender and D. A. M. Barrington. Uniform Circuits for Division: Consequences and Problems. J. Comput. System Sci. 65 (2002), no. 4, 695--716. ECCC TR00-65, 2000."
+},
+"abd08": {
+"id": "abd08",
+"key": "ABD+08",
+"text": "S. Aaronson, S. Beigi, A. Drucker, B. Fefferman and P. Shor. The power of unentanglement Theory of Computing, 5(1):1-42, 2009 arXiv:0804.0802"
+},
+"abf94": {
+"id": "abf94",
+"key": "ABF+94",
+"text": "J. Aspnes, R. Beigel, M. L. Furst, and S. Rudich. The expressive power of voting polynomials, Combinatorica 14(2):135-148, 1994. http://www.cs.yale.edu/~aspnes/stoc91voting.ps"
+},
+"abk02": {
+"id": "abk02",
+"key": "ABK+02",
+"text": "E. Allender, H. Buhrman, M. Koucký, D. van Melkebeek, and D. Ronneburger. Power from random strings, Proceedings of IEEE FOCS'2002, pp. 669-678, 2002. ECCC TR02-028."
+},
+"abl98": {
+"id": "abl98",
+"key": "ABL98",
+"text": "A. Ambainis, D. M. Barrington, and H. LêThanh. On counting AC0 circuits with negative constants, Proceedings of MFCS (Mathematical Foundations of Computer Science), pp. 419-427, 1998. ECCC TR98-020."
+},
+"abo99": {
+"id": "abo99",
+"key": "ABO99",
+"text": "E. Allender, R. Beals, and M. Ogihara. The complexity of matrix rank and feasible systems of linear equations, Computational Complexity 8(2):99-126, 1999. ECCC TR96-024, DIMACS TR 97-40."
+},
+"abv95": {
+"id": "abv95",
+"key": "ABV95",
+"text": "W. Aiello, M. Bellare, and R. Venkatesan. Knowledge on the average - perfect, statistical, and logarithmic, Proceedings of ACM STOC'95, 1995."
+},
+"acg99": {
+"id": "acg99",
+"key": "ACG+99",
+"text": "G. Ausiello, P. Crescenzi, G. Gambosi, V. Kann, A. Marchetti-Spaccamela, and M. Protasi. Complexity and Approximation: Combinatorial optimization problems and their approximability properties, Springer-Verlag, 1999. See also \"A compendium of NP optimization problems\" (P. Crescenzi and V. Kann, eds.), http://www.nada.kth.se/~viggo/wwwcompendium/."
+},
+"acjr21": {
+"id": "acjr21",
+"key": "ACJ+21",
+"text": "M. Arenas, L. A. Croquevielle, R. Jayaram, and C. Riveros. #NFA admits an FPRAS: Efficient Enumeration, Counting, and Uniform Generation for Logspace Classes. Journal of the ACM 68(6):48:1-48:40, 2021."
+},
+"adh97": {
+"id": "adh97",
+"key": "ADH97",
+"text": "L. Adleman, J. DeMarrais, and M. Huang. Quantum computability, SIAM Journal on Computing 26:1524-1540, 1997."
+},
+"adl78": {
+"id": "adl78",
+"key": "Adl78",
+"text": "L. Adleman. Two theorems on random polynomial time. FOCS 78."
+},
+"ad14": {
+"id": "ad14",
+"key": "AD14",
+"text": "S. Aaronson and A. Drucker. A Full Characterization of Quantum Advice, SIAM Journal on Computing 43(3):1131–1183, 2014. arXiv:1004.0377."
+},
+"afm01": {
+"id": "afm01",
+"key": "AFM01",
+"text": "L. Antuñes, L. Fortnow, and D. van Melkebeek. Computational depth, Proceedings of IEEE Complexity'01, pp. 266-273, 2001. https://people.cs.uchicago.edu/~fortnow/papers/depth-j.pdf"
+},
+"ag00": {
+"id": "ag00",
+"key": "AG00",
+"text": "C. Alvarez and R. Greenlaw. A compendium of problems complete for symmetric logarithmic space, Journal of Computational Complexity 9:73-95, 2000. ECCC TR96-039."
+},
+"ag04": {
+"id": "ag04",
+"key": "AG04",
+"text": "S. Aaronson and D. Gottesman. Improved Simulation of Stabilizer Circuits, Phys. Rev. A 70, 052328, 2004. arXiv:quant-ph/0406196."
+},
+"agh90": {
+"id": "agh90",
+"key": "AGH90",
+"text": "W. Aiello, S. Goldwasser, and J. Håstad. On The Power Of Interaction. Combinatorica 10 (1990), no. 1, 3--25."
+},
+"agk07": {
+"id": "agk07",
+"key": "AGK07",
+"text": "D. Aharonov, D. Gottesman, S. Irani, and J. Kempe;stad. The power of quantum systems on a line. Comm. Math. Physics, vol. 287, no. 1, pp. 41-65 (2009) arXiv:0705.4077"
+},
+"agl21": {
+"id": "agl21",
+"key": "AGL21",
+"text": "D. Aharonov, A. B. Grilo, and Y. Liu, StoqMA vs. MA: the power of error reduction arXiv:2010.02835."
+},
+"ah87": {
+"id": "ah87",
+"key": "AH87",
+"text": "L. Adleman and M. Huang. Recognizing primes in random polynomial time, Proceedings of ACM STOC'87, pp. 462-470, 1987."
+},
+"ah87b": {
+"id": "ah87b",
+"key": "AH87b",
+"text": "W. Aiello and J. Håstad. Perfect zero-knowledge languages can be recognized in two rounds, Proceedings of IEEE FOCS 1987, pp. 439-448, 1987."
+},
+"aik04": {
+"id": "aik04",
+"key": "AIK04",
+"text": "B. Applebaum, Y. Ishai, and E. Kushilevitz. Cryptography in NC0, SIAM Journal of Computing, 36(4):845-888, 2006, http://www.eng.tau.ac.il/%7Ebennyap/pubs/nc0-full.pdf."
+},
+"aj93": {
+"id": "aj93",
+"key": "AJ93",
+"text": "C. Alvarez and B. Jenner. A very hard log-space counting class, Theoretical Computer Science 107:3-30, 1993."
+},
+"ak02": {
+"id": "ak02",
+"key": "AK02",
+"text": "V. Arvind and P. Kurur. Graph isomorphism is in SPP, Information and Computation, 204(5):835-852, 2006 ECCC TR02-037"
+},
+"ak96": {
+"id": "ak96",
+"key": "AK96",
+"text": "F. Ablayev and M. Karpinski. On the power of randomized branching programs, Proceedings of the International Colloquium on Automata, Languages, and Programming (ICALP), Springer-Verlag 1099, pp. 348-356, 1996. ECCC TR95-054, DIMACS TR 96-46."
+},
+"akl79": {
+"id": "akl79",
+"key": "AKL+79",
+"text": "R. Aleliunas, R. M. Karp, R. J. Lipton, L. Lovász, and C. Rackoff. Random walks, traversal sequences, and the complexity of maze problems, Proceedings of IEEE FOCS'79, pp. 218-223, 1979."
+},
+"aks02": {
+"id": "aks02",
+"key": "AKS02",
+"text": "M. Agrawal, N. Kayal, and N. Saxena. Primes is in P, Annals of Mathematics, 160 (2004), 781-793. http://www.cse.iitk.ac.in/primality.pdf."
+},
+"aks95": {
+"id": "aks95",
+"key": "AKS+95",
+"text": "V. Arvind, J. Köbler, U. Schöning, and R. Schuler. If NP has polynomial-size circuits, then MA=AM, Theoretical Computer Science 137, 1995. http://www.informatik.hu-berlin.de/Institut/struktur/algorithmenII/Papers/ma-am.ps.gz"
+},
+"all96": {
+"id": "all96",
+"key": "All96",
+"text": "E. Allender. Circuit complexity before the dawn of the new millennium, Proceedings of the 16th Annual Conference on Foundations of Software Technology and Theoretical Computer Science (FST&TCS), Lecture Notes in Computer Science 1180, pp. 1-18, 1996. DIMACS TR 97-49."
+},
+"all99": {
+"id": "all99",
+"key": "All99",
+"text": "E. Allender. The permanent requires large uniform threshold circuits, Chicago Journal of Theoretical Computer Science 7, 1999. DIMACS TR 97-51."
+},
+"alm98": {
+"id": "alm98",
+"key": "ALM+98",
+"text": "S. Arora, C. Lund, R. Motwani, M. Sudan, and M. Szegedy. Proof verification and hardness of approximation problems, Journal of the ACM 45(3):501-555, 1998. ECCC TR98-008."
+},
+"amb14": {
+"id": "amb14",
+"key": "Amb14",
+"text": "A. Ambainis. On physical problems that are slightly more difficult than QMA, Proceedings of the 2014 IEEE 29th Conference on Computational Complexity, 2014. arXiv:quant-ph/1312.4758."
+},
+"amp02": {
+"id": "amp02",
+"key": "AMP02",
+"text": "F. Ablayev, C. Moore, and C. Pollett. Quantum and stochastic branching programs of bounded width, Proceedings of the International Colloquium on Automata, Languages, and Programming (ICALP), 2002. arXiv:quant-ph/0201139, ECCC TR02-013."
+},
+"ams06": {
+"id": "ams06",
+"key": "AMS06",
+"text": "N. Alon, D. Moshkovitz, and S. Safra. Algorithmic construction of sets for k-restrictions, ACM Transactions on Algorithms (TALG) 2(2): 153–177, 2006. doi:10.1145/1150334.1150336"
+},
+"ani+23": {
+"id": "ani+23",
+"key": "Ani+23",
+"text": "Joshua Ani et al. Complexity of Motion Planning of Arbitrarily Many Robots: Gadgets, Petri Nets, and Counter Machines. 2023. arxiv: [https://arxiv.org/abs/2306.01193]"
+},
+"an02": {
+"id": "an02",
+"key": "AN02",
+"text": "D. Aharonov and T. Naveh. Quantum NP - a survey, arXiv:quant-ph/0210077."
+},
+"ap95": {
+"id": "ap95",
+"key": "AP95",
+"text": "G. Ausiello and M. Protasi Local search, reducibility, and approximability of NP optimization problems, Information Processing Letters 54:73-79, 1995."
+},
+"ar01": {
+"id": "ar01",
+"key": "AR01",
+"text": "M. Alekhnovich and A. A. Razborov. Resolution is not automatizable unless W[P] is tractable, Proceedings of IEEE FOCS'01, pp. 210-219, 2001."
+},
+"ar03": {
+"id": "ar03",
+"key": "AR03",
+"text": "D. Aharonov and O. Regev. A lattice problem in quantum NP, arXiv:quant-ph/0307220."
+},
+"ar88": {
+"id": "ar88",
+"key": "AR88",
+"text": "E. Allender and R. Rubinstein. P-printable sets, SIAM Journal on Computing 17(6):1193-1202, 1988."
+},
+"ar16": {
+"id": "ar16",
+"key": "AR16",
+"text": "B. Applebaum and P. Raykov. From Private Simultaneous Messages to Zero-Information Arthur-Merlin Protocols and Back, Proceedings of TCC(A2), pp. 65-82, 2016."
+},
+"aro96": {
+"id": "aro96",
+"key": "Aro96",
+"text": "S. Arora. Polynomial time approximation scheme for Euclidean TSP and other geometric problems, Journal of the ACM 45(5) 753-782, 1998. https://www.cs.princeton.edu/~arora/pubs/tsp.ps"
+},
+"arz99": {
+"id": "arz99",
+"key": "ARZ99",
+"text": "E. Allender, K. Reinhardt, and S. Zhou. Isolation, matching, and counting: uniform and nonuniform upper bounds, Journal of Computer and System Sciences 59:164-181, 1999. http://www.cs.rutgers.edu/pub/allender/matching.pdf."
+},
+"as94": {
+"id": "as94",
+"key": "AS94",
+"text": "E. Allender and M. Strauss. Measure on small complexity classes with applications for BPP, Proceedings of IEEE FOCS'94, pp. 807-818, 1994. ECCC TR94-004, DIMACS TR 94-18."
+},
+"as98": {
+"id": "as98",
+"key": "AS98",
+"text": "S. Arora and M. Safra. Probabilistic checking of proofs: a new characterization of NP, Journal of the ACM 45(1):70-122, 1998. http://www.cs.princeton.edu/~arora/pubs/as.ps."
+},
+"asv00": {
+"id": "asv00",
+"key": "ASV00",
+"text": "A. Ambainis, L. Schulman, and U. Vazirani. Quantum computing with highly mixed states, Proceedings of ACM STOC'2000, pp. 705-714, 2000. arXiv:quant-ph/0003136."
+},
+"atw00": {
+"id": "atw00",
+"key": "ATW+00",
+"text": "R. Armoni, A. Ta-Shma, A. Wigderson, and S. Zhou. An O(log(n)4/3) algorithm for (s,t) connectivity in undirected graphs, Journal of the ACM 47(2):294-311, 2000. http://whiteboard.cs.tau.ac.il/~amnon/Papers/ATWZ.jacm00.pdf"
+},
+"aw09": {
+"id": "aw09",
+"key": "AW09",
+"text": "S. Aaronson and J. Watrous. Closed Timelike Curves Make Quantum and Classical Computing Equivalent, Proceedings of the Royal Society A 465:631-647, 2009. arXiv:0808.2669."
+},
+"aw90": {
+"id": "aw90",
+"key": "AW90",
+"text": "E. Allender and K. W. Wagner. Counting hierarchies: polynomial time and constant depth circuits, Bulletin of the EATCS 40, February 1990. http://people.cs.uchicago.edu/~fortnow/beatcs/column40.ps."
+},
+"babai85": {
+"id": "babai85",
+"key": "Bab85",
+"text": "L. Babai. Trading Group Theory for Randomness. In 17th STOC, pages 421--429, 1985."
+},
+"bab87": {
+"id": "bab87",
+"key": "Bab87",
+"text": "L. Babai. Random oracles separate PSPACE from the polynomial-time hierarchy. Information Processing Letters, 26 (1987) 51-53."
+},
+"bar02": {
+"id": "bar02",
+"key": "Bar02",
+"text": "B. Barak. A probabilistic-time hierarchy theorem for \"slightly non-uniform\" algorithms, Proceedings of RANDOM'2002, 2002. http://www.math.weizmann.ac.il/~/boaz/Papers/bptime.ps"
+},
+"bar89": {
+"id": "bar89",
+"key": "Bar89",
+"text": "D. A. M. Barrington. Bounded-width polynomial-size branching programs can recognize exactly those languages in NC1, Journal of Computer and System Sciences 38:150-164, 1989."
+},
+"baz95": {
+"id": "baz95",
+"key": "Baz95",
+"text": "C. Bazgan. Approximation de problèmes d'optimisation et de fonctions totales de NP, PhD thesis, INRIA, Orsay, France, 1998. http://l1.lamsade.dauphine.fr/~bazgan/Papers/these.ps"
+},
+"bb12": {
+"id": "bb12",
+"key": "BB12",
+"text": "M. Bläser and B. Manthey. Smoothed Complexity Theory, Proceedings of the 37th Int. Symp. on Mathematical Foundations of Computer Science, 2012. ArXiv: 1202.1936."
+},
+"bb92": {
+"id": "bb92",
+"key": "BB92",
+"text": "A. Berthiaume and G. Brassard. The quantum challenge to structural complexity theory. Proceedings of Structure in Complexity Theory, 1992, 132--137. DOI"
+},
+"bbb97": {
+"id": "bbb97",
+"key": "BBB+97",
+"text": "C. H. Bennett, E. Bernstein, G. Brassard, and U. Vazirani. Strengths and weaknesses of quantum computing, SIAM Journal on Computing, 26(5):1510-1523, 1997. arXiv:quant-ph/9701001."
+},
+"bbf98": {
+"id": "bbf98",
+"key": "BBF98",
+"text": "R. Beigel, H. Buhrman, and L. Fortnow. NP might not be as easy as detecting unique solutions, Proceedings of ACM STOC'98, pp. 203-208, 1998. http://people.cs.uchicago.edu/~fortnow/papers/newiso.ps."
+},
+"bbr94": {
+"id": "bbr94",
+"key": "BBR94",
+"text": "D. A. M. Barrington, R. Beigel, and S. Rudich. Representing Boolean functions as polynomials modulo composite integers, Computational Complexity, 4:367-382, 1994. http://www.cis.temple.edu/~beigel/papers/bbr-mods-cc.html."
+},
+"bbs86": {
+"id": "bbs86",
+"key": "BBS86",
+"text": "J. Balcázar, R. Book, and U. Schöning. Sparse sets, lowness, and highness, SIAM Journal on Computing 15:739-747, 1986."
+},
+"bce95": {
+"id": "bce95",
+"key": "BCE+95",
+"text": "P. Beame, S. Cook, J. Edmonds, R. Impagliazzo, and T. Pitassi. The relative complexity of NP search problems, Proceedings of ACM STOC'95, pp. 303-314, 1995. http://www.cs.washington.edu/homes/beame/search.ps"
+},
+"bch86": {
+"id": "bch86",
+"key": "BCH86",
+"text": "P. Beame, S. Cook, and J. Hoover. Log depth circuits for division and related problems, SIAM Journal on Computing 15:994-1003, 1986 http://www.cs.washington.edu/homes/beame/papers/division.ps."
+},
+"bcg92": {
+"id": "bcg92",
+"key": "BCG+92",
+"text": "S. Ben-David, B. Chor, O. Goldreich, and M. Luby. On the theory of average case complexity, Journal of Computer and System Sciences 44(2):193-219, 1992. http://www.cs.technion.ac.il/~shai/aver.pdf"
+},
+"bckls14": {
+"id": "bckls14",
+"key": "BCK+14",
+"text": "H. Buhrman, R. Cleve, M. Koucky, B. Loff, and F. Speelman. Computing with a full memory: catalytic space, Symposium on the Theory of Computing (STOC) 857-866, 2014."
+},
+"bcs97": {
+"id": "bcs97",
+"key": "BCS+97",
+"text": "L. Blum, F. Cucker, M. Shub, and S. Smale. Complexity and Real Computation, Springer-Verlag, 1997."
+},
+"bcd89": {
+"id": "bcd89",
+"key": "BCD+89",
+"text": "A. Borodin, S. A. Cook, P. W. Dymond, W. L. Ruzzo, and M. L. Tompa. Two applications of inductive counting for complementation problems, SIAM Journal on Computing 18:559-578, 1989."
+},
+"bcp83": {
+"id": "bcp83",
+"key": "BCP83",
+"text": "A. Borodin, S. A. Cook, and N. Pippenger. Parallel computations for well-endowed rings and space-bounded probabilistic machines, Information and Control 58:113-136, 1983."
+},
+"bchtv17": {
+"id": "bchtv17",
+"key": "BCHTV17",
+"text": "A. Bouland, L. Chen, D. Holden, J. Thaler, and P. N. Vasudevan. On the Power of Statistical Zero Knowledge, Foundations of Computer Science, pp. 708-719, 2017. arXiv:[https://arxiv.org/pdf/1609.02888]."
+},
+"bcy11": {
+"id": "bcy11",
+"key": "BCY11",
+"text": "F.G.S.L. Brandão, M. Christandl, and J. Yard. A quasipolynomial-time algorithm for the quantum separability problem. Proceedings of ACM STOC'11, pp. 343-352, 2011. arXiv:1011.2751."
+},
+"bd99": {
+"id": "bd99",
+"key": "BD99",
+"text": "H. Buhrman and W. van Dam. Bounded quantum query complexity, Proceedings of IEEE Complexity'99, pp. 149-156, 1999. arXiv:quant-ph/9903035."
+},
+"bdg88": {
+"id": "bdg88",
+"key": "BDG88",
+"text": "J. L. Balcázar, J. Díaz, and J. Gabarró Structural complexity 1"
+},
+"bdh92": {
+"id": "bdh92",
+"key": "BDH+92",
+"text": "G. Buntrock, C. Damm, U. Hertrampf, and Ch. Meinel. Structure and importance of logspace-MOD-classes, Mathematical Systems Theory 25:223-237, 1992. http://www.num.math.uni-goettingen.de/damm/papers/BDHM92.ps.gz."
+},
+"bei89": {
+"id": "bei89",
+"key": "Bei89",
+"text": "R. Beigel. On the relativized power of additional accepting paths, Proceedings of IEEE Complexity'89, pp. 216-224, 1989. http://www.cis.temple.edu/~beigel/papers/ukp-structures.PS.gz."
+},
+"bei94": {
+"id": "bei94",
+"key": "Bei94",
+"text": "R. Beigel. Perceptrons, PP, and the polynomial hierarchy, Computational Complexity 4:339-349, 1994. http://www.cis.temple.edu/~beigel/papers/delta2p-cc.PS.gz."
+},
+"ber80": {
+"id": "ber80",
+"key": "Ber80",
+"text": "L. Berman. The complexity of logical theories, Theoretical Computer Science 11:71-78, 1980."
+},
+"bf92": {
+"id": "bf92",
+"key": "BF92",
+"text": "R. Beigel and J. Feigenbaum. On Being Incoherent Without Being Very Hard. Comput. Complexity 2 (1992), no. 1, 1--17 http://www.cis.temple.edu/~beigel/papers/bf-coherent-cc.html"
+},
+"bf99": {
+"id": "bf99",
+"key": "BF99",
+"text": "H. Buhrman and L. Fortnow. One-sided versus two-sided randomness, Proceedings of the 16th Symposium on Theoretical Aspects of Computer Science (STACS), pp. 100-109, 1999. http://people.cs.uchicago.edu/~fortnow/papers/rpvsbpp.ps."
+},
+"bfl91": {
+"id": "bfl91",
+"key": "BFL91",
+"text": "L. Babai, L. Fortnow, and C. Lund. Nondeterministic exponential time has two-prover interactive protocols, Computational Complexity 1:3-40, 1991. http://people.cs.uchicago.edu/~fortnow/papers/mip2.ps."
+},
+"bfm88": {
+"id": "bfm88",
+"key": "BFM88",
+"text": "M. Blum, P. Feldman, and S. Micali. Non-interactive zero-knowledge proofs and their applications, Proceedings of the 20th STOC, ACM, 1988."
+},
+"bfm23": {
+"id": "bfm23",
+"key": "BFM23",
+"text": "Roozbeh Bassirian, Bill Fefferman, and Kunal Marwaha. Quantum Merlin-Arthur and proofs without relative phase. arXiv:2306.13247"
+},
+"bfs86": {
+"id": "bfs86",
+"key": "BFS86",
+"text": "L. Babai, P. Frankl, and J. Simon. Complexity classes in communication complexity theory, Proceedings of IEEE FOCS'86, pp. 337-347, 1986."
+},
+"bft98": {
+"id": "bft98",
+"key": "BFT98",
+"text": "H. Buhrman, L. Fortnow, and T. Thierauf. Nonrelativizing separations, Proceedings of IEEE Complexity'98, pp. 8-12, 1998. http://people.cs.uchicago.edu/~fortnow/papers/nonrel.ps."
+},
+"bgs75": {
+"id": "bgs75",
+"key": "BGS75",
+"text": "T. Baker, J. Gill, and R. Solovay. Relativizations of the P=?NP question, SIAM Journal on Computing 4:431-442, 1975."
+},
+"bh77": {
+"id": "bh77",
+"key": "BH77",
+"text": "L. Berman and J. Hartmanis. On isomorphism and density of NP and other complete sets, SIAM Journal on Computing 6:305-322, 1977."
+},
+"bg03": {
+"id": "bg03",
+"key": "BG03",
+"text": "M. Ben-Or and D. Gutfreund. Trading help for interaction in statistical zero-knowledge proofs, J. Cryptology 16 (2003), no. 2, 95--116. http://www.cs.huji.ac.il/~danig/pubs/help_interaction.ps"
+},
+"bg69": {
+"id": "bg69",
+"key": "BG69",
+"text": "R. Book and S. Greibach. Quasi-realtime languages, Proceedings of ACM STOC pp. 15-18, 1969. http://portal.acm.org/citation.cfm?id=800169.805416"
+},
+"bg81": {
+"id": "bg81",
+"key": "BG81",
+"text": "C. H. Bennett and J. Gill. Relative to a random oracle A, PA != NPA != coNPA with probability 1, SIAM Journal on Computing, 10(1):96-113, 1981. DOI:10.1137/0210008"
+},
+"bg92": {
+"id": "bg92",
+"key": "BG92",
+"text": "R. Beigel and J. Gill. Counting classes: thresholds, parity, mods, and fewness, Theoretical Computer Science 103(1):3-23, 1992. http://www.cis.temple.edu/~beigel/papers/bg-mods-tcs.PS.gz."
+},
+"bg98": {
+"id": "bg98",
+"key": "BG98",
+"text": "R. Beigel and J. Goldsmith. Downward separation fails catastrophically for limited nondeterminism classes, SIAM Journal on Computing 17(5):1420-1429, 1998. http://www.cis.temple.edu/~beigel/papers/bg-beta-draft.PS.gz."
+},
+"bg94": {
+"id": "bg94",
+"key": "BG94",
+"text": "M. Bellare and S. Goldwasser. The complexity of decision versus search, SIAM Journal on Computing 23(1):91-119, 1994. http://www.cs.ucsd.edu/users/mihir/papers/compip.pdf"
+},
+"bgg90": {
+"id": "bgg90",
+"key": "BGG+90",
+"text": "M. Ben-Or, O. Goldreich, S. Goldwasser, J. Håstad, J. Kilian, S. Micali, and P. Rogaway. Everything provable is provable in zero-knowledge, Advances in Cryptology: CRYPTO'88 (S. Goldwasser, ed.), Lecture Notes in Computer Science 403, Springer-Verlag, pp. 37-56, 1990."
+},
+"bgk88": {
+"id": "bgk88",
+"key": "BGK+88",
+"text": "M. Ben-Or, S. Goldwasser, J. Kilian, and A. Wigderson. Multi-prover interactive proofs: how to remove intractability, Proceedings of ACM STOC'88, pp. 113-131, 1988."
+},
+"bg82": {
+"id": "bg82",
+"key": "BG82",
+"text": "A. Blass and Y. Gurevich. On the unique satisfiability problem, Information and Control 55(1-3):80-88, 1982."
+},
+"bgm02": {
+"id": "bgm02",
+"key": "BGM02",
+"text": "E. Böhler, C. Glaßer, and D. Meister. Error-bounded probabilistic computations between MA and AM, Mathematical foundations of computer science 2003, 249--258. http://haegar.informatik.uni-wuerzburg.de/users/glasser/publications/sbp-ma-am-tr.pdf"
+},
+"bgr93": {
+"id": "bgr93",
+"key": "BGR93",
+"text": "B. von Braunmühl, R. Gengler, and R. Rettinger. The alternation hierarchy for sublogarithmic space is infinite, Computational Complexity, v.3 n.3, p.207-230, July 1993 [doi>10.1007/BF01271368] [http://portal.acm.org/citation.cfm?id=218886]"
+},
+"bh91": {
+"id": "bh91",
+"key": "BH91",
+"text": "S. R. Buss and L. Hay. On truth-table reducibility to SAT, Information and Computation 91(1):86-102, 1991."
+},
+"bh97": {
+"id": "bh97",
+"key": "BH97",
+"text": "C. Berg and J. Håstad. On the BPP hierarchy problem, Technical Report TRITA-NA-9702, Royal Institute of Technology, Sweden, 1997. [ftp://ftp.nada.kth.se/pub/documents/Theory/Christer-Berg/bpp.ps ftp://ftp.nada.kth.se/pub/documents/Theory/Christer-Berg/bpp.ps]."
+},
+"bhr00": {
+"id": "bhr00",
+"key": "BHR00",
+"text": "B. Borchert, L. Hemaspaandra, and J. Rothe. Restrictive Acceptance Suffices for Equivalence Problems. LMS J. Comput. Math. 3 (2000), 86--95 arXiv:cs.CC/9907041."
+},
+"bhw89": {
+"id": "bhw89",
+"key": "BHW89",
+"text": "R. Beigel, L. Hemachandra, and G. Wechsung. On the power of probabilistic polynomial time, Proceedings of IEEE Complexity'89, pp. 225-230, 1989."
+},
+"bhz87": {
+"id": "bhz87",
+"key": "BHZ87",
+"text": "R. B. Boppana, J. Håstad, and S. Zachos. Does co-NP have short interactive proofs?, Information Processing Letters 25:127-132, 1987."
+},
+"bk89": {
+"id": "bk89",
+"key": "BK89",
+"text": "M. Blum and S. Kannan. Designing programs that check their work, Proceedings of ACM STOC'89, 1989."
+},
+"bkl00": {
+"id": "bkl00",
+"key": "BKL+00",
+"text": "D. A. M. Barrington, P. Kadau, K.-J. Lange, and P. McKenzie. On the complexity of some problems on groups input as multiplication tables, http://www-fs.informatik.uni-tuebingen.de/~lange/Arbeiten/fologlog/bklm/neu.ps.gz Proceedings of IEEE Complexity'2000, 2000."
+},
+"bks95": {
+"id": "bks95",
+"key": "BKS95",
+"text": "R. Beigel, M. Kummer, and F. Stephan. Approximable sets, Information and Computation 120(2):304-314, 1995. http://www.cis.temple.edu/~beigel/papers/bks-queries2-ic.PS.gz."
+},
+"bl25": {
+"id": "bl25",
+"key": "BL25",
+"text": "B. Barch and D. Lidar. Computational Complexity and Simulability of Non-Hermitian Quantum Dynamics. arXiv:arXiv:2506.03435."
+},
+"blm98": {
+"id": "blm98",
+"key": "BLM+98",
+"text": "D. A. M. Barrington, C.-J. Lu, P. B. Miltersen, and S. Skyum. Searching constant width mazes captures the AC0 hierarchy, Proceedings of the 1998 Symposium of Theoretical Aspects of Computer Science (STACS'98), 1998. ECCC TR97-044."
+},
+"blm99": {
+"id": "blm99",
+"key": "BLM+99",
+"text": "D. A. M. Barrington, C.-J. Lu, P. B. Miltersen, and S. Skyum. On monotone planar circuits, Proceedings of IEEE Complexity'99, 1999. http://www.brics.dk/~bromille/Papers/mpc.ps"
+},
+"bls84": {
+"id": "bls84",
+"key": "BLS84",
+"text": "R. Book, T. Long, and A. Selman. Quantitative relativizations of complexity classes, SIAM Journal on Computing 13(3):461-487, 1984."
+},
+"blu67": {
+"id": "blu67",
+"key": "Blu67",
+"text": "M. Blum. A Machine-Independent Theory of the Complexity of Recursive Functions. J. ACM 14: 322-336, 1967."
+},
+"bm04": {
+"id": "bm04",
+"key": "BM04",
+"text": "J. Buresh-Oppenheim and T. Morioka. Relativized NP search problems and propositional proof systems, Proceedings of IEEE Complexity 2004, pp. 54-67, 2004. ECCC TR03-084."
+},
+"bm88": {
+"id": "bm88",
+"key": "BM88",
+"text": "L. Babai and S. Moran. Arthur-Merlin games: a randomized proof system, and a hierarchy of complexity classes, Journal of Computer and Systems Sciences 36:254-276, 1988."
+},
+"boo72": {
+"id": "boo72",
+"key": "Boo72",
+"text": "R. Book. On languages accepted in polynomial time, SIAM Journal on Computing 1(4):281-287, 1972."
+},
+"boo74": {
+"id": "boo74",
+"key": "Boo74",
+"text": "R. Book. Comparing complexity classes, Journal of Computer and System Sciences 3(9):213-229, 1974."
+},
+"boo94": {
+"id": "boo94",
+"key": "Boo94",
+"text": "R. Book. On collapsing the polynomial-time hierarchy, Information Processing Letters 52(5):235-237, 1994."
+},
+"bor77": {
+"id": "bor77",
+"key": "Bor77",
+"text": "A. Borodin. On relating time and space to size and depth, SIAM Journal on Computing 6:733-744, 1977."
+},
+"bra77": {
+"id": "bra77",
+"key": "Bra77",
+"text": "F.-J. Brandenburg. On one-way auxiliary pushdown automata, Proceedings of the Third GI-Conference on Theoretical Computer Science, Springer LNCS vol. 48, pp. 132-144, 1977."
+},
+"bra79": {
+"id": "bra79",
+"key": "Bra79",
+"text": "G. Brassard. A note on the complexity of cryptography IEEE Transactions on Information Theory, 25(2):232-233, 1979."
+},
+"bra06": {
+"id": "bra06",
+"key": "Bra06",
+"text": "S. Bravyi. Efficient algorithm for a quantum analogue of 2-SAT, arXiv:quant-ph/0602108v1, 2006."
+},
+"brs91": {
+"id": "brs91",
+"key": "BRS91",
+"text": "R. Beigel, N. Reingold, and D. A. Spielman. PP is closed under intersection, Proceedings of ACM STOC'91, pp. 1-9, 1991. http://www.cis.temple.edu/~beigel/papers/brs-pp-jcss.PS.gz."
+},
+"bru90": {
+"id": "bru90",
+"key": "Bru90",
+"text": "J. Bruck. Harmonic analysis of polynomial threshold functions, SIAM J. Discrete Math., 3 (1990) 168-177."
+},
+"bs00": {
+"id": "bs00",
+"key": "BS00",
+"text": "B. Borchert and F. Stephan. Looking for an Analogue of Rice's Theorem in Circuit Complexity Theory. MLQ Math. Log. Q. 46 (2000), no. 4, 489--504, 2000. Also Proc. 5th Kurt Gödel Colloq. KGS 1997, Springer LNCS 1289, pp. 114-127. MLQ KGS 1997"
+},
+"bs90": {
+"id": "bs90",
+"key": "BS90",
+"text": "J. Bruck and R. Smolensky. Polynomial threshold functions, AC0 functions and spectral norms, Proceedings of IEEE FOCS'90, pp. 632-641, 1990."
+},
+"bs90b": {
+"id": "bs90b",
+"key": "BS90b",
+"text": "R. B. Boppana and M. Sipser. The complexity of finite functions. chapter in Handbook of Theoretical Computer Science, Volume A (J. van Leeuwen, editor), Elsevier, 1990."
+},
+"bsf02": {
+"id": "bsf02",
+"key": "BSF02",
+"text": "A. Ben-Hur, H. T. Siegelmann, and S. Fishman. A theory of complexity for continuous time systems, Journal of Complexity 18(1):51-86, 2002. http://cmgm.stanford.edu/~asab/Papers/dds2.ps.gz"
+},
+"bt04": {
+"id": "bt04",
+"key": "BT04",
+"text": "H. Buhrman and L. Torenvliet. Separating complexity classes using structural properties, Proceedings of IEEE Complexity 2004, pp. 130-138, 2004. http://staff.science.uva.nl/~leen/PAPERS/superrobustsets.pdf"
+},
+"bt88": {
+"id": "bt88",
+"key": "BT88",
+"text": "D. A. M. Barrington and D. Thérien. Finite monoids and the fine structure of NC1, Journal of the ACM 35(4):941-952, 1988."
+},
+"bur00": {
+"id": "bur00",
+"key": "Bur00",
+"text": "P. Bürgisser. Completeness and Reduction in Algebraic Complexity Theory, Springer Series in Algorithms and Computation in Mathematics, Volume 7, 2000."
+},
+"buss17": {
+"id": "buss17",
+"key": "Buss17",
+"text": "S. Buss. Uniform Proofs of ACC Representations, Archive for Mathematical Logic 56(5–6):639–669, 2017."
+},
+"bv97": {
+"id": "bv97",
+"key": "BV97",
+"text": "E. Bernstein and U. Vazirani. Quantum complexity theory, SIAM Journal on Computing, 26(5):1411-1473, 1997. http://www.cs.berkeley.edu/~vazirani/bv.ps"
+},
+"bvw98": {
+"id": "bvw98",
+"key": "BVW98",
+"text": "R. Book, H. Vollmer, and K. W. Wagner. Probabilistic type-2 operators and \"almost\"-classes, Computational Complexity 7(3):265-289, 1998."
+},
+"bvw07": {
+"id": "bvw07",
+"key": "BVW07",
+"text": "H. Burhman, N. Vereshchagin, R. de Wolf. On computation and communication with small bias. Proceedings of IEEE Conference on Computational Complexity 2007 24-32, 2007."
+},
+"bw03": {
+"id": "bw03",
+"key": "BW03",
+"text": "H. Buhrman and R. de Wolf. Quantum Zero-Error Algorithms Cannot be Composed, Information Processing Letters, 87(2):79-84, 2003. arXiv:quant-ph/0211029."
+},
+"cai01": {
+"id": "cai01",
+"key": "Cai01",
+"text": "J.-Y. Cai. S2P is contained in ZPPNP, Proceedings of IEEE FOCS'2001, pp. 620-629, 2001."
+},
+"cai86": {
+"id": "cai86",
+"key": "Cai86",
+"text": "J.-Y. Cai. With probability one, a random oracle separates PSPACE from the polynomial hierarchy, Proceedings of ACM STOC'86, pp. 21-29, 1986."
+},
+"cai87": {
+"id": "cai87",
+"key": "Cai87",
+"text": "J. Cai. Probability one separation of the Boolean hieararchy, Lecture Notes in Computer Science, vol 247, p148-158, 1987."
+},
+"cch01": {
+"id": "cch01",
+"key": "CCH+01",
+"text": "J.-Y. Cai, V. Chakaravarthy, L. Hemaspaandra, and M. Ogihara. Some Karp-Lipton-type theorems based on S2, University of Rochester Computer Science Technical Report TR-759, November 2001."
+},
+"cc93": {
+"id": "cc93",
+"key": "CC93",
+"text": "L. Cai and J. Chen. On fixed-parameter tractability and approximability of NP-hard optimization problems, Proceedings of ISTCS'93 - Israel Symposium on Theory of Computing and Systems, pp. 118-126, 1993."
+},
+"cc97": {
+"id": "cc97",
+"key": "CC97",
+"text": "L. Cai and J. Chen. On fixed-parameter tractability and approximability of NP optimization problems, Journal of Computer and System Sciences 54(3):465-474, 1997."
+},
+"cf91": {
+"id": "cf91",
+"key": "CF91",
+"text": "J.-Y. Cai and M. Furst. PSPACE survives constant-width bottlenecks, International Journal of Foundations of Computer Science 2(1):67-76, 1991."
+},
+"co22": {
+"id": "co22",
+"key": "CO22",
+"text": "Wojciech Czerwiński and Łukasz Orlikowski Reachability in vector addition systems is Ackermann-complete, Proceedings of the 62nd Annual IEEE Symposium on Foundations of Computer Science, pages 1229–1240, 2022 arXiv: [https://arxiv.org/abs/2104.13866]"
+},
+"can96": {
+"id": "can96",
+"key": "Can96",
+"text": "R. Canetti. More on BPP and the polynomial-time hierarchy, Information Processing Letters 57:237-241, 1996."
+},
+"ccg94": {
+"id": "ccg94",
+"key": "CCG+94",
+"text": "R. Chang, B. Chor, O. Goldreich, J. Hartmanis, J. Håstad, D. Ranjan, and P. Rohatgi. The random oracle hypothesis is false, Journal of Computer and System Sciences 49(1):24-39, 1994."
+},
+"cgqtz24": {
+"id": "cgqtz24",
+"key": "CGQ+24",
+"text": "Z. Chen, J. A. Grochow, Y. Qiao, G. Tang, and C. Zhang. On the complexity of isomorphism problems for tensors, groups, and polynomials III: actions by classical groups. Proc. ITCS '24 doi:10.4230/LIPIcs.ITCS.2024.31"
+},
+"cs12": {
+"id": "cs12",
+"key": "CS12",
+"text": "André Chailloux and Or Sattath. The Complexity of the Separable Hamiltonian Problem, Proceedings of the 2012 IEEE Annual Conference on Computational Complexity (CCC), pp. 32-41, 2012. arXiv: 1111.5247."
+},
+"ctw13": {
+"id": "ctw13",
+"key": "CTW13",
+"text": "A. Chattopadhyay, J. Torán, F. Wagner. Graph Isomorphism is Not AC0-Reducible to Group Isomorphism ACM Transactions on Computation Theory Volume 5, Issue 4, November 2013, pp.1--13. [https://doi.org/10.1145/2540088]"
+},
+"cw22": {
+"id": "cw22",
+"key": "CW22",
+"text": "B. Chapman and R. Williams. Smaller ACC0 Circuits for Symmetric Functions, 13th Innovations in Theoretical Computer Science Conference (ITCS 2022), pp. 38:1--38:19, 2022. arXiv:2107.04706, LIPIcs-ITCS-2022-38."
+},
+"che16": {
+"id": "che16",
+"key": "Che16",
+"text": "L. Chen A Note on Oracle Separations for BQP, arXiv:1605.00619."
+},
+"cd05": {
+"id": "cd05",
+"key": "CD05",
+"text": "X. Chen and X. Deng 3-NASH is PPAD-Complete, ECCC TR05-134."
+},
+"ccd03": {
+"id": "ccd03",
+"key": "CCD+03",
+"text": "A. M. Childs, R. Cleve, E. Deotto, E. Farhi, S. Gutmann, and D. A. Spielman. Exponential algorithmic speedup by quantum walk, Proceedings of ACM Symposium on Theory of Computing, pp. 59-68, 2003. arXiv:quant-ph/0209131."
+},
+"cdl01": {
+"id": "cdl01",
+"key": "CDL01",
+"text": "A. Chiu, G. Davida, and B. Litow. Division in logspace-uniform NC1, Theoretical Informatics and Applications 35(3):259, 2001."
+},
+"cfl93": {
+"id": "cfl93",
+"key": "CFL+93",
+"text": "A. Condon, J. Feigenbaum, C. Lund, and P. Shor. Probabilistically checkable debate systems and approximation algorithms for PSPACE-hard functions (extended abstract), Proceedings of ACM STOC'93, pp. 305-314, 1993."
+},
+"cgh88": {
+"id": "cgh88",
+"key": "CGH+88",
+"text": "J.-Y. Cai, T. Gundermann, J. Hartmanis, L. Hemachandra, V. Sewelson, K. Wagner, and G. Wechsung. The Boolean hierarchy I: structural properties, SIAM Journal on Computing 17:1232-1252, 1988. Part II: applications in 18:95-111, 1989."
+},
+"cgr04": {
+"id": "cgr04",
+"key": "CGR+04",
+"text": "M. Crasmaru, C. Glaßer, K. W. Regan, and S. Sengupta. A protocol for serializing unique strategies, Proceedings of MFCS 2004 pp. 660-672, 2004. https://www.cse.buffalo.edu/~regan/papers/pdf/CGRS04.pdf"
+},
+"ch89": {
+"id": "ch89",
+"key": "CH89",
+"text": "J.-Y. Cai and L. A. Hemachandra. On the power of parity polynomial time, Proceedings of the Symposium on Theoretical Aspects of Computer Science (STACS), Lecture Notes in Computer Science 349, pp. 229-240, Springer, 1989."
+},
+"cht04": {
+"id": "cht04",
+"key": "CHT+04",
+"text": "R. Cleve, P. Høyer, B. Toner, and J. Watrous. Consequences and limits of nonlocal strategies, Proceedings of IEEE Complexity, pp. 236-249, 2004. arXiv:quant-ph/0404076."
+},
+"chu41": {
+"id": "chu41",
+"key": "Chu41",
+"text": "A. Church. The calculi of lambda-conversion, Annals of Mathematical Studies 6, Princeton Univ. Press, 1941."
+},
+"ckk95": {
+"id": "ckk95",
+"key": "CKK+95",
+"text": "F. Cucker, M. Karpinski, P. Koiran, T. Lickteig, and K. Werther. On real Turing machines that toss coins, Proceedings of ACM STOC'95, pp. 335-342, 1995."
+},
+"cks81": {
+"id": "cks81",
+"key": "CKS81",
+"text": "A. K. Chandra, D. C. Kozen, and L. J. Stockmeyer. Alternation, Journal of the ACM 28:114-133, 1981."
+},
+"cks99": {
+"id": "cks99",
+"key": "CKS+99",
+"text": "P. Crescenzi, V. Kann, R. Silvestri, and L. Trevisan. Structure in approximation classes, SIAM Journal on Computing 28:1759-1782, 1999. ECCC TR96-066."
+},
+"cksu05": {
+"id": "cksu05",
+"key": "CKSU05",
+"text": "H. Cohn, R. Kleinberg, B. Szegedy, and C. Umans. Group-theoretic Algorithms for Matrix Multiplication. Proceedings of the 46th Annual IEEE Symposium on Foundations of Computer Science (FOCS) 379-388, 2005."
+},
+"cm01": {
+"id": "cm01",
+"key": "CM01",
+"text": "M. Cryan and P. B. Miltersen. On pseudorandom generators in NC0, Proceedings of the 26th International Symposium on Mathematical Foundations of Computer Science (MFCS), pp. 272-284, 2001."
+},
+"cm16": {
+"id": "cm16",
+"key": "CM16",
+"text": "T. Cubitt and A. Montanaro. Complexity Classification of Local Hamiltonian Problems. SIAM Journal on Computing 45:2, 2016. doi:10.1137/140998287."
+},
+"cmp18": {
+"id": "cmp18",
+"key": "CMP18",
+"text": "T. Cubitt, A. Montanaro, and S. Piddock. Universal quantum Hamiltonians. PNAS 115:38, 2018. doi:10.1073/pnas.1804949115."
+},
+"cmi00": {
+"id": "cmi00",
+"key": "CMI00",
+"text": "Clay Mathematics Institute. The P versus NP problem (a millennium prize problem), with official problem description by S. Cook, [https://www.claymath.org/millennium/p-vs-np/], 2000, last accessed 2025."
+},
+"cns99": {
+"id": "cns99",
+"key": "CNS99",
+"text": "J.-Y. Cai, A. P. Nerurkar, and D. Sivakumar. Hardness and hierarchy theorems for probabilistic quasi-polynomial time, Proceedings of ACM STOC'99, pp. 726-735, 1999."
+},
+"cob64": {
+"id": "cob64",
+"key": "Cob64",
+"text": "A. Cobham. The intrinsic computational difficulty of functions, Proceedings of the 1964 Congress on Logic, Mathematics and the Methodology of Science, pp. 24-30, 1964."
+},
+"cob66": {
+"id": "cob66",
+"key": "Cob66",
+"text": "A. Cobham. The recognition problem for the set of perfect squares, Proceedings of the 7th Symposium on Switching and Automata Theory, pp. 78-87, 1966."
+},
+"con73": {
+"id": "con73",
+"key": "Con73",
+"text": "R. Constable. Type 2 computational complexity, Proceedings of ACM STOC'73, pp. 108­-121, 1973."
+},
+"con92": {
+"id": "con92",
+"key": "Con92",
+"text": "A. Condon. The complexity of stochastic games, Information and Computation 96(2):203-224, 1992."
+},
+"coo71": {
+"id": "coo71",
+"key": "Coo71",
+"text": "S. A. Cook. The complexity of theorem-proving procedures, Proceedings of ACM STOC'71, pp. 151-158, 1971."
+},
+"coo71b": {
+"id": "coo71b",
+"key": "Coo71b",
+"text": "S. A. Cook. Characterizations of pushdown machines in terms of time-bounded computers, Journal of the ACM 18(1):4-18, 1971."
+},
+"coo79": {
+"id": "coo79",
+"key": "Coo79",
+"text": "S. A. Cook. Deterministic CFL's are accepted simultaneously in polynomial time and log squared space, Proceedings of ACM STOC'79, pp. 338-345, 1979."
+},
+"coo85": {
+"id": "coo85",
+"key": "Coo85",
+"text": "S. A. Cook. A taxonomy of problems with fast parallel algorithms, Information and Control 64:2-22, 1985."
+},
+"cm23": {
+"id": "cm23",
+"key": "CM23",
+"text": "J. Cook and D. Moshkovitz. Tighter MA/1 Circuit Lower Bounds from Verifier Efficient PCPs for PSPACE, APPROX/RANDOM 2023 55:1-55:22, 2023. ECCC TR22-014."
+},
+"cp95": {
+"id": "cp95",
+"key": "CP95",
+"text": "P. Crescenzi and C. Papadimitriou. Reversible simulation of space-bounded computations, Theoretical Computer Science 143:159-165, 1995."
+},
+"cr96": {
+"id": "cr96",
+"key": "CR96",
+"text": "S. Chaudhuri and J. Radhakrishnan. Deterministic Restrictions in Circuit Complexity, Proceedings of ACM STOC 1996, pp. 30-36, 1996."
+},
+"cs92": {
+"id": "cs92",
+"key": "CS92",
+"text": "J. Castro and C. Seara. Characterizations of some complexity classes between Θ2p and Δ2p, Proceedings of STACS 1992, pp. 305-317, 1992."
+},
+"ct94": {
+"id": "ct94",
+"key": "CT94",
+"text": "P. Crescenzi and L. Trevisan. An approximation scheme preserving reducibility and its applications, Proceedings of 14th Annual Conference on Foundations of Software Technology and Theoretical Computer Computer Science (FSTTCS), pp. 330-341, Lecture Notes in Computer Science 880, Springer-Verlag, 1994."
+},
+"ct97": {
+"id": "ct97",
+"key": "CT97",
+"text": "M. Cesati and L. Trevisan. On the efficiency of polynomial time approximation schemes, ECCC TR97-001, 1997."
+},
+"ct07": {
+"id": "ct07",
+"key": "CT07",
+"text": "X. Chen and S.-H. Teng. Paths beyond local search: A nearly tight bound for randomized fixed-point computation. FOCS 2007."
+},
+"cw82": {
+"id": "cw82",
+"key": "CW82",
+"text": "D. Coppersmith and S. Winograd. On the Asymptotic Complexity of Matrix Multiplication. SIAM J. Comput. 11(3): 472-492,1982."
+},
+"cw00": {
+"id": "cw00",
+"key": "CW00",
+"text": "R. Cleve and J. Watrous. Fast parallel circuits for the quantum Fourier transform, Proceedings of IEEE Focs'2000, pp. 526-536, 2000. arXiv:quant-ph/0006004."
+},
+"dam90": {
+"id": "dam90",
+"key": "Dam90",
+"text": "C. Damm. Problems complete for ⊕L, Information Processing Letters 36:247-250, 1990. doi:10.1016/0020-0190(90)90150-V"
+},
+"dam91": {
+"id": "dam91",
+"key": "Dam91",
+"text": "C. Damm. DET=L(#L), Technical Report Informatik-Preprint 8, Fachbereich Informatik der Humboldt–Universit ̈at zu Berlin, 1991."
+},
+"dc89": {
+"id": "dc89",
+"key": "DC89",
+"text": "P. W. Dymond and S. Cook. Complexity theory of parallel time and hardware, Information and Computation 80:205-226, 1989. doi:10.1016/0890-5401(89)90009-6"
+},
+"ddp98": {
+"id": "ddp98",
+"key": "DDP+98",
+"text": "A. De Santis, G. Di Crescenzo, G. Persiano, and M. Yung. Image density is complete for non-interactive SZK, Proceedings of the 25th International Colloquium on Automata, Languages, and Programming (ICALP), Lecture Notes in Computer Science, pp. 784-795, 1998. doi:10.1007/BFb0055102 (Note: Some results in the paper were later retracted.)"
+},
+"dek76": {
+"id": "dek76",
+"key": "Dek76",
+"text": "M. I. Dekhtyar. On the relativization of deterministic and nondeterministic complexity classes, Mathematical Foundations of Computer Science (MFCS '76), pp. 255-259, Springer LNCS 45, 1976. doi:10.1007/3-540-07854-1_183"
+},
+"dggj04": {
+"id": "dggj04",
+"key": "DGGJ04",
+"text": "M. Dyer, L.A. Goldberg, C. Greenhill, M. Jerrum. On the relative complexity of approximate counting problems, Algorithmica , pp. 471–500, 2000. ePrint:[https://doi.org/10.1007/s00453-003-1073-y"
+},
+"dgpv20": {
+"id": "dgpv20",
+"key": "DGPV20",
+"text": "P. Dixon, S. Gayen, A. Pavan, N. V. Vinodchandran. Perfect Zero Knowledge: New Upperbounds and Relativized Separations, Theory of Cryptography Conference (TCC '20), pp. 768, 2020. ePrint:[https://doi.org/10.1007/978-3-030-64375-1_24 doi:10.1007/978-3-030-64375-1_24"
+},
+"df97": {
+"id": "df97",
+"key": "DF97",
+"text": "R. G. Downey and M. R. Fellows. Threshold dominating sets and an improved characterization of W[2], Theoretical Computer Science 189, 1997. doi:10.1016/S0304-3975(97)00101-1"
+},
+"df99": {
+"id": "df99",
+"key": "DF99",
+"text": "R. G. Downey and M. R. Fellows. Parameterized Complexity, Springer-Verlag Monographs in Computer Science, 1999. doi:10.1007/978-1-4612-0515-9"
+},
+"dft96": {
+"id": "dft96",
+"key": "DFT96",
+"text": "R. G. Downey, M. R. Fellows, and U. Taylor. On the parameteric complexity of relational database queries and a sharper characterization of W[1], Combinatorics, Complexity, and Logic, Proceedings of DMTCS'96, Springer-Verlag, pp. 194-213, 1996. Author's website version"
+},
+"dft98": {
+"id": "dft98",
+"key": "DFT96",
+"text": "R. G. Downey, M. R. Fellows, and U. Taylor. Parameterized circuit complexity and the W hierarchy. Theoret. Computer Sci., 191(1–2):97–115, January 1998. doi:10.1016/S0304-3975(96)00317-9"
+},
+"dgp05": {
+"id": "dgp05",
+"key": "DGP05",
+"text": "C. Daskalakis, P. W. Goldberg, and C. H. Papadimitriou The Complexity of Computing a Nash Equilibrium, SIAM J. Comput. 39(1):195-259, 2009. doi:10.1137/070699652 Originally appeared in STOC 2006, Author's website conference version."
+},
+"dhi02": {
+"id": "dhi02",
+"key": "DHI02",
+"text": "W. van Dam, S. Hallgren, and L. Ip. Quantum algorithms for hidden shift problems, SIAM J. Comput. 36(3):763-778, 2006. doi:10.1137/S009753970343141X Originally appeared on arXiv:quant-ph/0211140 and SODA 2003."
+},
+"dp05": {
+"id": "dp05",
+"key": "DP05",
+"text": "C. Daskalakis and C. H. Papadimitriou. Three-player games are hard, ECCC TR05-139, 2005."
+},
+"dp08": {
+"id": "DP08",
+"key": "DP08",
+"text": "M. David and T. Pitassi. Separating NOF communication complexity classes RP and NP. ECCC TR08-014 and arXiv:0802.3860 [cs.CC], 2008."
+},
+"drp21": {
+"id": "drp21",
+"key": "Drp21",
+"text": "Thomas G. Draper. Quantum Computers Can Find Quadratic Nonresidues in Deterministic Polynomial Time, [https://arxiv.org/abs/2106.03991]"
+},
+"dw86": {
+"id": "dw86",
+"key": "DW86",
+"text": "E. Dahlhaus and M. K. Warmuth. Membership for growing context-sensitive grammars is polynomial, Journal of Computer and System Sciences 33:456-472, 1986. doi:10.1016/0022-0000(86)90062-0 Originally appeared in CAAP 1986"
+},
+"edm65": {
+"id": "edm65",
+"key": "Edm65",
+"text": "J. Edmonds. Paths, trees, and flowers, Canadian Journal of Mathematics 17(3):449-467, 1965. doi:10.4153/CJM-1965-045-4"
+},
+"ey07": {
+"id": "ey07",
+"key": "EY07",
+"text": "K. Etessami and M. Yannakakis. On the Complexity of Nash Equilibria and Other Fixed Points. SIAM J. Comput. 2010. doi:10.1137/080720826 Originally appeared in FOCS 2007. Author's website version"
+},
+"fag73": {
+"id": "fag73",
+"key": "Fag73",
+"text": "R. Fagin. Contributions to the Model Theory of Finite Structures, Ph.D. Thesis (1973), U.C. Berkeley"
+},
+"fag74": {
+"id": "fag74",
+"key": "Fag74",
+"text": "R. Fagin. Generalized first-order spectra and polynomial-time recognizable sets, Complexity of Computation (R. M. Karp, ed.), SIAM-AMS Proceedings Vol. 7, 1974. Author's uploaded copy"
+},
+"fen02": {
+"id": "fen02",
+"key": "Fen02",
+"text": "S. Fenner. PP-lowness and a simple definition of AWPP, Theory Comput. Syst. 36 (2003), no. 2, 199--212. doi:10.1007/s00224-002-1089-8 ECCC TR02-036."
+},
+"ff..": {
+"id": "ff..",
+"key": "FF..",
+"text": "S. Fenner, L. Fortnow, Unpublished."
+},
+"ffk93": {
+"id": "ffk93",
+"key": "FFK+93",
+"text": "S. Fenner, L. Fortnow, S. Kurtz, and L. Li. An oracle builder's toolkit, Inform. Comput. 182(2):95-136, 2003. doi:10.1016/S0890-5401(03)00018-X Originally appeared in Structure in Complexity Theory, pages 120-131, 1993. Author's website version."
+},
+"ffk94": {
+"id": "ffk94",
+"key": "FFK94",
+"text": "S. Fenner, L. Fortnow, and S. Kurtz. Gap-definable counting classes, Journal of Computer and System Sciences 48(1):116-148, 1994. doi:10.1016/S0022-0000(05)80024-8. Originally appeared in Structure in Complexity Theory, 1991. Author's website version."
+},
+"fg02": {
+"id": "fg02",
+"key": "FG02",
+"text": "J. Flum and M. Grohe. The parameterized complexity of counting problems, SIAM J. Comput. 33(4):892-922, 2004. doi:10.1137/S0097539703427203 Originally appeared in FOCS '02."
+},
+"fgh98": {
+"id": "fgh98",
+"key": "FGH+98",
+"text": "S. Fenner, F. Green, S. Homer, and R. Pruim. Quantum NP is hard for PH, Proceedings of the Sixth Italian Conference on Theoretical Computer Science, World-Scientific, pp. 241-252, 1998. arXiv:quant-ph/9812056."
+},
+"fgl91": {
+"id": "fgl91",
+"key": "FGL+91",
+"text": "U. Feige, S. Goldwasser, L. Lovász, S. Safra, and M. Szegedy. Approximating clique is almost NP-complete, Proceedings of IEEE FOCS'91, pp. 2-12, 1991. doi:10.1109/SFCS.1991.185341"
+},
+"fgmsz89": {
+"id": "fgmsz89",
+"key": "FGM+89",
+"text": "M. Furer, O. Goldreich, Y. Mansour, M. Sipser, and S. Zachos. On Completeness and Soundness in Interactive Proof Systems. In Advances in Computing Research: a research annual, Vol.~5 (Randomness and Computation, S. Micali, ed.), pages 429--442, 1989."
+},
+"fie98": {
+"id": "fie98",
+"key": "Fie98",
+"text": "U. Feige. A threshold of ln(n) for approximating set cover. Journal of the ACM (JACM), 45(4): 634--652, 1998. doi:10.1145/285055.285059"
+},
+"fk05": {
+"id": "fk05",
+"key": "FK05",
+"text": "L. Fortnow and A. Klivans. NP with small advice, Proceedings of IEEE Complexity'2005, pp. 228-234, 2005. doi:10.1109/CCC.2005.15 Author's website version."
+},
+"fk97": {
+"id": "fk97",
+"key": "FK97",
+"text": "U. Feige and J. Kilian. Limited versus polynomial nondeterminism, Chicago Journal of Theoretical Computer Science Article 1, 1997. doi:10.4086/cjtcs.1997.001"
+},
+"fk97b": {
+"id": "fk97b",
+"key": "FK97b",
+"text": "U. Feige and J. Kilian. Making games short, Proceedings of ACM STOC'1997, pp. 506-516, 1997. doi:10.1145/258533.258644"
+},
+"fmf16": {
+"id": "fmf16",
+"key": "FMF16",
+"text": "H. Filho, R. Machado, and C. Figueiredo. Hierarchical complexity of 2-clique-colouring weakly chordal graphs and perfect graphs having cliques of size at least 3, Theoretical Computer Science 618, 2016. doi:10.1016/j.tcs.2016.01.027 arXiv:cs.CC/1312.2086."
+},
+"for94": {
+"id": "for94",
+"key": "For94",
+"text": "L. Fortnow. The role of relativization in complexity theory, Bulletin of the EATCS 52, February 1994. Author's website version."
+},
+"for02": {
+"id": "for02",
+"key": "For02",
+"text": "J. Forster. A linear lower bound on the unbounded error probabilistic communication complexity, Journal of Computer and System Sciences 65(4):612-625, 2002. doi:10.1016/S0022-0000(02)00019-3 Originally appeared in CCC '01"
+},
+"fr74": {
+"id": "fr74",
+"key": "FR74",
+"text": "M. J. Fischer and M. O. Rabin. Super-exponential complexity of Presburger arithmetic, Complexity of Computation (R. M. Karp, ed.), SIAM-AMS Symposium on Applied Mathematics, 1974. Reprinted in 1998 at doi:10.1007/978-3-7091-9459-1_5. Preliminary version MIT Project MAC Tech Report."
+},
+"fr96": {
+"id": "fr96",
+"key": "FR96",
+"text": "L. Fortnow and N. Reingold. PP is closed under truth-table reductions, Information and Computation 124(1):1–6, 1996. doi:10.1006/inco.1996.0001"
+},
+"fr98": {
+"id": "fr98",
+"key": "FR98",
+"text": "L. Fortnow and J. D. Rogers. Complexity limitations on quantum computation, J. Comput. Syst. Sci. 59(2): 240–252. 1999. Special issue for selected papers from the 13th IEEE Conference on Computational Complexity. Originally appeared in CCC '98. arXiv:cs.CC/9811023."
+},
+"fr21": {
+"id": "fr21",
+"key": "FR21",
+"text": "B. Fefferman and Z. Remscrim. Eliminating intermediate measurements in space-bounded Quantum computation, Proceedings of ACM STOC'2021, pp. 1343–1356, 2021. arXiv:cs.CC/2006.03530."
+},
+"fri57": {
+"id": "fri57",
+"key": "Fri57",
+"text": "R. M. Friedberg. Two recursively enumerable sets of incomparable degrees of unsolvability, Proceedings of the National Academy of Sciences, 43:236-238, 1957. doi:10.1073/pnas.43.2.236."
+},
+"frs88": {
+"id": "frs88",
+"key": "FRS88",
+"text": "L. Fortnow, J. Rompel, and M. Sipser. On the power of multiprover interactive protocols, Theoret. Comput. Sci. 134(2):545-557, 1994. doi:10.1016/0304-3975(94)90251-8 Originally appeared in Complexity '88 Author's website version."
+},
+"fs04": {
+"id": "fs04",
+"key": "FS04",
+"text": "L. Fortnow and R. Santhanam. Hierarchy theorems for probabilistic polynomial time, Proceedings of IEEE FOCS'2004, 2004. doi:10.1109/FOCS.2004.33 Author's website version"
+},
+"fs88": {
+"id": "fs88",
+"key": "FS88",
+"text": "L. Fortnow and M. Sipser. Are there interactive protocols for co-NP languages? Inform. Process. Lett. 28 (1988), no. 5, 249--251. doi:10.1016/0020-0190(88)90199-8 Author's website version"
+},
+"fss84": {
+"id": "fss84",
+"key": "FSS84",
+"text": "M. Furst, J. Saxe, and M. Sipser. Parity, circuits, and the polynomial hierarchy, Mathematical Systems Theory 17:13-27, 1984. doi:10.1007/BF01744431 Originally appeared in FOCS '81."
+},
+"fsw09": {
+"id": "fsw09",
+"key": "FSW09",
+"text": "L. Fortnow, R. Santhanam and R. Williams. Fixed-Polynomial Size Circuit Bounds, Poceedings of the 24th Annual IEEE Conference on Computational Complexity, pp. 19-26, 2009. doi:CCC.2009.21 Author's website version."
+},
+"fur07": {
+"id": "fur07",
+"key": "Fur07",
+"text": "M. Furer. Faster Integer Multiplication, Proc. ACM STOC 2007, pp. 57-66. doi:10.1145/1250790.1250800"
+},
+"fv93": {
+"id": "fv93",
+"key": "FV93",
+"text": "T. Feder and M. Y. Vardi. Monotone monadic SNP and constraint satisfaction, Proceedings of the 25th ACM Symposium on Theory of Computing, pp. 612-622, 1993. DOI:10.1145/167088.167245."
+},
+"gas02": {
+"id": "gas02",
+"key": "Geff91",
+"text": "V. Geffert. Nondeterministic computations in sublogarithmic space and space constructibility, SIAM Journal on Computing v. 20 iss. 3, 1991. [http://portal.acm.org/citation.cfm?id=114454&dl=GUIDE&coll=GUIDE&CFID=74222314&CFTOKEN=30698817]"
+},
+"gg66": {
+"id": "gg66",
+"key": "GG66",
+"text": "S. Ginsburg and S. Greibach. Deterministic context free languages, Information and Control 9:620-648, 1966."
+},
+"ggk03": {
+"id": "ggk03",
+"key": "GGK03",
+"text": "W. Gasarch, E. Golub, and C. Kruskal. Constant time parallel sorting: an empirical view, J. Comput. Syst. Sci. 67:63-91, 2003."
+},
+"ghj91": {
+"id": "ghj91",
+"key": "GHJ+91",
+"text": "J. Goldsmith, L. A. Hemaspaandra, D. Joseph, and P. Young. Near-testable sets. SIAM J. Comput. 20 (1991), no. 3, 506--523"
+},
+"ghp00": {
+"id": "ghp00",
+"key": "GHP00",
+"text": "F. Green, S. Homer, and C. Pollett. On the complexity of quantum ACC, Proceeedings of IEEE Complexity'2000, pp. 250-262, 2000. See also: F. Green, S. Homer, C. Moore, and S. Pollett. Counting, fanout, and the complexity of quantum ACC, arXiv:quant-ph/0106017, 2001."
+},
+"gil77": {
+"id": "gil77",
+"key": "Gil77",
+"text": "J. Gill. Computational complexity of probabilistic Turing machines, SIAM Journal on Computing 6(4):675-695, 1977."
+},
+"gj79": {
+"id": "gj79",
+"key": "GJ79",
+"text": "M. R. Garey and D. S. Johnson. Computers and Intractability: A Guide to the Theory of NP-Completeness, Freeman, 1979."
+},
+"gk14": {
+"id": "gk14",
+"key": "GK14",
+"text": "S. Gharibian, and J. Kempe. Hardness of approximation for quantum problems, Quantum Information & Computation 14(5 & 6): 517-540, 2014. Extended abstract appeared in Proceeedings of the 39th International Colloquium on Automata, Languages, and Programming (ICALP), pages 387-398, Springer, 2012."
+},
+"gk25": {
+"id": "gk25",
+"key": "GK25",
+"text": "S. Gharibian, and J. Kamminga. On the complexity of estimating ground state entanglement and free energy. arXiv:2510.06796."
+},
+"gkm15": {
+"id": "gkm15",
+"key": "GKM15",
+"text": "V. Girard, M. Koucky, and P. McKenzie. Nonuniform catalytic space and the direct sum for space, ECCC [https://eccc.weizmann.ac.il/report/2015/138/]"
+},
+"gkr15": {
+"id": "gkr15",
+"key": "GKR15",
+"text": "S. Goldwasser, Y. Kalai, and G. Rothblum. Delegating Computation: Interactive Proofs for Muggles, Journal of the ACM 62(4), 2015"
+},
+"gkr95": {
+"id": "gkr95",
+"key": "GKR+95",
+"text": "F. Green, J. Köbler, K. W. Regan, T. Schwentick, and J. Torán. The power of the middle bit of a #P function, Journal of Computer and System Sciences 50(3):456-467, 1995."
+},
+"gl14": {
+"id": "gl14",
+"key": "GL14",
+"text": "D. Gavinsky and S. Lovett. En route to the log-rank conjecture: New reductions and equivalent formulations, Proceedings of ICALP'14, pp. 514-524, 2014."
+},
+"glm96": {
+"id": "glm96",
+"key": "GLM96",
+"text": "J. Goldsmith, M. A. Levy, and M. Mundhenk. Limited nondeterminism, SIGACT News 27(2):20-29, 1996. http://cs.engr.uky.edu/~goldsmit/papers/extended.ps"
+},
+"glm+15": {
+"id": "glm+15",
+"key": "GLM+15",
+"text": "M. Göös, S. Lovett, R. Meka, T. Watson, and D. Zuckerman. Rectangles Are Nonnegative Juntas, Proceedings of ACM STOC'15, pp. 257-266, 2015."
+},
+"glv24": {
+"id": "glv24",
+"key": "GLV24",
+"text": "K. Gajulapalli, Z. Li, I. Volkovich Oblivious Classes Revisited: Lower Bounds and Hierarchies, ECCC [https://eccc.weizmann.ac.il/report/2024/049/]"
+},
+"gm15": {
+"id": "gm15",
+"key": "GM15",
+"text": "O. Goldreich and O. Meir. Input-Oblivious Proof Systems and a Uniform Complexity Perspective on P/poly, Transactions on Computation Theory 7(4): 16, 2015. https://eccc.weizmann.ac.il/report/2011/023/"
+},
+"gmr89": {
+"id": "gmr89",
+"key": "GMR89",
+"text": "S. Goldwasser, S. Micali, and C. Rackoff. The knowledge complexity of interactive proof systems, SIAM Journal on Computing 18(1):186-208, 1989."
+},
+"gmw91": {
+"id": "gmw91",
+"key": "GMW91",
+"text": "O. Goldreich, S. Micali, and A. Wigderson. Proofs that yield nothing but their validity or all languages in NP have zero-knowledge proof systems, Journal of the ACM 38(1):691-729, 1991."
+},
+"gsv98": {
+"id": "gsv98",
+"key": "GSV98",
+"text": "O. Goldreich, A. Sahai, and S. Vadhan. Honest-verifier statistical zero-knowledge equals general statistical zero-knowledge, Proceedings of ACM STOC'98, pp. 399-408, 1998."
+},
+"gn13": {
+"id": "gn13",
+"key": "GN13",
+"text": "D. Gosset and D. Nagaj. Quantum 3-SAT is QMA1-complete, arXiv:[http://arxiv.org/abs/1302.0290], 2013."
+},
+"gol97": {
+"id": "gol97",
+"key": "Gol97",
+"text": "O. Goldreich. Notes on Levin's theory of average-case complexity, ECCC TR97-058."
+},
+"gp01": {
+"id": "gp01",
+"key": "GP01",
+"text": "F. Green and R. Pruim. Relativized separation of EQP from P^NP, Information Processing Letters 80 (2001) 257-260. http://cs.clarku.edu/~fgreen/papers/eqp.ps"
+},
+"gp86": {
+"id": "gp86",
+"key": "GP86",
+"text": "L. Goldschlager and I. Parberry. On the construction of parallel computers from various bases of Boolean functions, Theoretical Computer Science 43(1):43-58, 1986."
+},
+"gp91": {
+"id": "gp91",
+"key": "GP91",
+"text": "O. Goldreich and E. Petrank. Quantifying knowledge complexity, Proceedings of IEEE FOCS'91, pp. 59-68, 1991. http://www.wisdom.weizmann.ac.il/~oded/PS/gp.ps"
+},
+"gpw15": {
+"id": "gpw15",
+"key": "GPW15",
+"text": "M. Göös, T. Pitassi, and T. Watson. Deterministic Communication vs. Partition Number, Proceedings of IEEE FOCS'15, 1077-1088, 2015."
+},
+"gpw16a": {
+"id": "gpw16a",
+"key": "GPW16a",
+"text": "M. Göös, T. Pitassi, and T. Watson. Zero-Information Protocols and Unambiguity in Arthur-Merlin Communication, Algorithmica, Online First, 2016."
+},
+"gpw16b": {
+"id": "gpw16b",
+"key": "GPW16b",
+"text": "M. Göös, T. Pitassi, and T. Watson. The Landscape of Communication Complexity Classes, Proceedings of ICALP'16, to appear, 2016."
+},
+"gpy19": {
+"id": "gpy19",
+"key": "GPY19",
+"text": "S. Gharibian, S. Piddock, and J. Yirka. Oracle complexity classes and local measurements on physical Hamiltonians, arXiv: 1909.05981v1 [quant-ph], 2019."
+},
+"gq19": {
+"id": "gq19",
+"key": "GQ19",
+"text": "J. A. Grochow and Y. Qiao. On the Complexity of Isomorphism Problems for Tensors, Groups, and Polynomials I: Tensor Isomorphism-Completeness, SIAM J. Comput. 52(2):568-617, 2023 doi:10.1137/21M1441110. Originally appeared in ITCS '21 and arXiv:1907.00309."
+},
+"gq21": {
+"id": "gq21",
+"key": "GQ21",
+"text": "J. A. Grochow and Y. Qiao. On p-Group Isomorphism: search-to-decision, counting-to-decision, and nilpotency class reductions via tensors, ACM Trans. Comput. Theory 16(1):2:1-2:39. doi:10.1145/3625308. Originally appeared in CCC '21."
+},
+"gra92": {
+"id": "gra92",
+"key": "Grä92",
+"text": "E. Grädel Capturing complexity classes b fragments of second order logic Information and computaiton 119 (1995), 129-135"
+},
+"gre90": {
+"id": "gre90",
+"key": "Gre90",
+"text": "F. Green. An oracle separating +P from PPPH, Inform. Process. Lett. 37 (1991), no. 3, 149--153."
+},
+"gre93": {
+"id": "gre93",
+"key": "Gre93",
+"text": "F. Green. On the power of deterministic reductions to C=P, Math. Systems Theory 26 (1993), no. 2, 215--233."
+},
+"gri83": {
+"id": "gri83",
+"key": "Gri83",
+"text": "D. Ju. Grigor'ev. Complexity of 'wild' matrix problems and of the isomorphism of algebras and graphs, Journal of Mathematical Sciences 22(3):1285-1289, 1983. doi:10.1007/BF01084390"
+},
+"gri01": {
+"id": "gri01",
+"key": "Gri01",
+"text": "M. Grigni. A Sperner lemma complete for PPA, Information Processing Letters 77:5-6 (2001), pp. 255-259."
+},
+"gro12": {
+"id": "gro12",
+"key": "Gro12",
+"text": "J. A. Grochow. Matrix Lie algebra isomorphism, Proceedings of the 2012 IEEE 27th Conference on Computational Complexity, 2012. doi:10.1109/CCC.2012.34 ECCC TR11-168, 2011."
+},
+"gs86": {
+"id": "gs86",
+"key": "GS86",
+"text": "S. Goldwasser and M. Sipser. Private coins versus public coins in interactive proof systems, Proceedings of ACM STOC'86, pp. 58-68, 1986."
+},
+"gs88": {
+"id": "gs88",
+"key": "GS88",
+"text": "J. Grollman and A. L. Selman. Complexity measures for public-key cryptosystems, SIAM Journal on Computing 17:309-335, 1988."
+},
+"gs89": {
+"id": "gs89",
+"key": "GS89",
+"text": "Y. Gurevich and S. Shelah. Nearly Linear Time, Proceedings of LFCS'89, Springer LNCS 363, pp. 108-118, 1989."
+},
+"gs90": {
+"id": "gs90",
+"key": "GS90",
+"text": "M. Grigni and M. Sipser. Monotone complexity, Proceedings of LMS Workshop on Boolean Function Complexity (M. S. Paterson, ed.), Durham, Cambridge University Press, 1990. http://www.mathcs.emory.edu/~mic/papers/4.ps"
+},
+"gs91": {
+"id": "gs91",
+"key": "GS91",
+"text": "M. Grigni and M. Sipser. Monotone separation of NC1 from logspace, Proceedings of IEEE Complexity'91, pp. 294-298, 1991."
+},
+"gs15": {
+"id": "gs15",
+"key": "GS15",
+"text": "S. Gharibian, and J. Sikora. Ground state connectivity of local Hamiltonians, Proceeedings of the 42nd International Colloquium on Automata, Languages, and Programming (ICALP), volume 9134 of Lecture Notes in Computer Science, pages 617-628, 2015."
+},
+"gss03": {
+"id": "gss03",
+"key": "GSS+03",
+"text": "C. Glaßer, A. L. Selman, S. Sengupta, and L. Zhang. Disjoint NP-pairs, ECCC TR03-011, 2003."
+},
+"gsssy18": {
+"id": "gsssy18",
+"key": "GSSSY18",
+"text": "S. Gharibian, M. Santha, J. Sikora, A. Sundaram, and J. Yirka. Quantum Generalizations of the Polynomial Hierarchy with Applications to QMA(2), Computational Complexity 31, 13, 2022. doi:10.1007/s00037-022-00231-8."
+},
+"gst03": {
+"id": "gst03",
+"key": "GST03",
+"text": "D. Gutfreund, R. Shaltiel, and A. Ta-Shma. Uniform hardness vs. randomness tradeoffs for Arthur-Merlin games, Comput. Complexity 12 (2003), no. 3-4, 85--130. http://www.cs.huji.ac.il/~danig/pubs/ccc.ps."
+},
+"gsv99": {
+"id": "gsv99",
+"key": "GSV99",
+"text": "O. Goldreich, A. Sahai, and S. Vadhan. Can statistical zero knowledge be made non-interactive? or on the relationship of SZK and NISZK, ECCC TR99-013, 1999. Abstract appeared in CRYPTO'99."
+},
+"gtw91": {
+"id": "gtw91",
+"key": "GTW+91",
+"text": "R. Gavaldá, L. Torenvliet, O. Watanabe, and J. Balcázar. Generalized Kolmogorov complexity in relativized separations, Proceedings of MFCS'91 (Mathematical Foundations of Computer Science), Springer-Verlag Lecture Notes in Computer Science, vol. 452, pp. 269-276, 1991."
+},
+"gup95": {
+"id": "gup95",
+"key": "Gup95",
+"text": "S. Gupta. Closure properties and witness reduction, Journal of Computer and System Sciences 50(3):412-432, 1995. [ftp://ftp.cis.ohio-state.edu/pub/tech-report/1993/TR46.ps.gz ftp://ftp.cis.ohio-state.edu/pub/tech-report/1993/TR46.ps.gz]"
+},
+"gur87": {
+"id": "gur87",
+"key": "Gur87",
+"text": "Y. Gurevich. Complete and incomplete randomized NP problems, Proceedings of IEEE FOCS'87, pp. 111-117, 1987."
+},
+"gur89": {
+"id": "gur89",
+"key": "Gur89",
+"text": "E. Gurari. An Introduction to the Theory of Computation, Computer Science Press, 1989. http://www.cse.ohio-state.edu/~gurari/theory-bk/theory-bk.html."
+},
+"gut05": {
+"id": "gut05",
+"key": "Gut05",
+"text": "G. Gutoski. Upper bounds for quantum interactive proofs with competing provers, Proceedings of IEEE Complexity'2005, pp. 334-343, 2005. http://www.cs.uwaterloo.ca/~gmgutosk/gutoskig_competing.pdf."
+},
+"gv02": {
+"id": "gv02",
+"key": "GV02",
+"text": "M. de Graaf and P. Valiant. Comparing EQP and MODp^kP using polynomial degree lower bounds, arXiv:quant-ph/0211179, 2002."
+},
+"gv99": {
+"id": "gv99",
+"key": "GV99",
+"text": "O. Goldreich and S. Vadhan. Comparing entropies in statistical zero-knowledge with applications to the structure of SZK, Proceedings of IEEE Complexity'99, pp. 54-73, 1999. ECCC TR98-063."
+},
+"gw05": {
+"id": "gw05",
+"key": "GW05",
+"text": "G. Gutoski and J. Watrous. Quantum interactive proofs with competing provers, Proceedings of STACS'2005, pp. 605-616, Springer-Verlag, 2005. arXiv:cs.CC/0412102."
+},
+"gw07": {
+"id": "gw07",
+"key": "GW07",
+"text": "G. Gutoski and J. Watrous. Toward a general theory of quantum games, In Proceedings of the 39th ACM Symposium on Theory of Computing (STOC'07), pages 565-574, 2007. arXiv:quant-ph/0611234."
+},
+"gw10": {
+"id": "gw10",
+"key": "GW10",
+"text": "G. Gutoski and X. Wu. Short quantum games characterize PSPACE, 2010. arXiv:arXiv:1011.2787."
+},
+"gw96": {
+"id": "gw96",
+"key": "GW96",
+"text": "A. Gál and A. Wigderson. Boolean complexity classes vs. their arithmetic analogs, Random Structures and Algorithms 9:1-13, 1996. ECCC TR95-049."
+},
+"gw14": {
+"id": "gw14",
+"key": "GW14",
+"text": "M. Göös and T. Watson. Communication Complexity of Set-Disjointness for All Probabilities, Proceedings of RANDOM'14, 721-736, 2014."
+},
+"gy16": {
+"id": "gy16",
+"key": "GY16",
+"text": "S. Gharibian, and J. Yirka. The complexity of simulating local measurements on quantum systems, Quantum 3, pp. 189, 2019. doi:10.22331/q-2019-09-30-189."
+},
+"gy24": {
+"id": "gy24",
+"key": "GY24",
+"text": "S. Grewal, and J. Yirka. The Entangled Quantum Polynomial Hierarchy Collapses, arXiv:quant-ph/2401.01453, 2024."
+},
+"gz97": {
+"id": "gz97",
+"key": "GZ97",
+"text": "O. Goldreich and D. Zuckerman. Another proof that BPP subseteq PH (and more), ECCC TR97-045."
+},
+"ghj22": {
+"id": "ghj22",
+"key": "GHJ+22",
+"text": "M. Göös, A. Hollender, S. Jain, G. Maystre, W. Pires, R. Robere, R. Tao Separations in Proof Complexity and TFNP, ECCC TR22-058."
+},
+"hal02": {
+"id": "hal02",
+"key": "Hal02",
+"text": "S. Hallgren. Polynomial-time quantum algorithms for Pell's equation and the principal ideal problem, Proceedings of ACM STOC'2002, 2002. http://www.cse.psu.edu/~hallgren/pell.pdf."
+},
+"har78": {
+"id": "har78",
+"key": "Har78",
+"text": "J. Hartmanis. Feasible Computations and Provable Complexity Properties, SIAM, 1978."
+},
+"har87": {
+"id": "har87",
+"key": "Har87",
+"text": "J. Hartmanis. The collapsing hierarchies, Bulletin of the EATCS 33, October 1987. http://external.nj.nec.com/homepages/fortnow/beatcs/column33.ps."
+},
+"har87b": {
+"id": "har87b",
+"key": "Har87b",
+"text": "J. Hartmanis. Sparse complete sets for NP and the optimal collapse of the polynomial hierarchy, Bulletin of the EATCS 32, June 1987. http://external.nj.nec.com/homepages/fortnow/beatcs/column32.ps."
+},
+"has87": {
+"id": "has87",
+"key": "Has87",
+"text": "J. Håstad. Computational Limitations for Small-Depth Circuits, MIT Press, 1987."
+},
+"has88": {
+"id": "has88",
+"key": "Has88",
+"text": "J. Håstad. Oneway permutations in NC0, Information Processing Letters 26:153-155, 1988."
+},
+"has90": {
+"id": "has90",
+"key": "Has90",
+"text": "J. Håstad. Tensor rank is NP-complete, J. Algorithms, 11(4):644-654, 1990."
+},
+"has01": {
+"id": "has01",
+"key": "Has01",
+"text": "J. Håstad. Some optimal inapproximability results, Journal of the ACM, 48(4):798-3859, 2001. http://www-sunos4.nada.kth.se/~johanh/optimalinap.ps"
+},
+"hcc92": {
+"id": "hcc92",
+"key": "HCC+92",
+"text": "J. Hartmanis, R. Chang, S. Chari, D. Ranjan, and P. Rohatgi. Relativization: a revisionistic retrospective, Bulletin of the EATCS 47, June 1992. http://external.nj.nec.com/homepages/fortnow/beatcs/column47.ps."
+},
+"hck88": {
+"id": "hck88",
+"key": "HCK+88",
+"text": "J. Hartmanis, R. Chang, J. Kadin, and S. G. Mitchell. Some observations about relativization of space bounded computations, Bulletin of the EATCS 35, June 1988. http://external.nj.nec.com/homepages/fortnow/beatcs/column35.ps."
+},
+"hel84": {
+"id": "hel84",
+"key": "Hel84a",
+"text": "H. Heller. Relativized polynomial hierarchies extending two levels, Mathematical Systems Theory 17(2):71-84, 1984."
+},
+"hel84b": {
+"id": "hel84b",
+"key": "Hel84b",
+"text": "H. Heller. On Relativized Polynomial and Exponential Computations, SIAM Journal on Computing 13(4):717-725, 1984."
+},
+"hel86": {
+"id": "hel86",
+"key": "Hel86",
+"text": "H. Heller. On Relativized Exponential and Probabilistic Complexity Classes, Inform. and Control 71 (1986), no. 3, 231--243"
+},
+"hem89": {
+"id": "hem89",
+"key": "Hem89",
+"text": "L. Hemachandra. The strong exponential hierarchy collapses, Journal of Computer and System Sciences 39(3):299-322, 1989."
+},
+"her90": {
+"id": "her90",
+"key": "Her90",
+"text": "U. Hertrampf. Relations among MOD-classes, Theoretical Computer Science 74:325-328, 1990."
+},
+"her97": {
+"id": "her97",
+"key": "Her97",
+"text": "U. Hertrampf. Acceptance by transformation monoids (with an application to local self-reductions), Proceedings of IEEE Complexity'97, pp. 213-224, 1997."
+},
+"hes01": {
+"id": "hes01",
+"key": "Hes01",
+"text": "W. Hesse. Division is in uniform TC0, Proceedings of the International Colloquium on Automata, Languages, and Programming (ICALP), 2001. http://www.cs.umass.edu/~whesse/div.ps"
+},
+"hh76": {
+"id": "hh76",
+"key": "HH76",
+"text": "J. Hartmanis and J. Hopcroft. Independence results in computer science, ACM SIGACT News 8(4):13-24, 1976."
+},
+"hh86": {
+"id": "hh86",
+"key": "HH86",
+"text": "J. Hartmanis and L. Hemachandra. Complexity classes without machines: on complete languages for UP, Proceedings of ICALP'86, Springer-Verlag Lecture Notes in Computer Science volume 226, pp. 123-135, 1986."
+},
+"hhh98": {
+"id": "hhh98",
+"key": "HHH98",
+"text": "E. Hemaspaandra, L. Hemaspaandra, and H. Hempel. What's up with downward collapse: using the easy-hard technique to link Boolean and polynomial hierarchy collapses, SIGACT News 29(3):10-22, 1998. arXiv:cs.CC/9910002."
+},
+"hhk05": {
+"id": "hhk05",
+"key": "HHK+05",
+"text": "L. Hemaspaandra, C. Homan, S. Kosub, and K. Wagner. The complexity of computing the size of an interval, Technical Report TR-856, Department of Computer Science, University of Rochester, 2005. This is an expanded version of HKW01"
+},
+"hhn95": {
+"id": "hhn95",
+"key": "HHN+95",
+"text": "L. Hemaspaandra, A. Hoene, A. Naik, M. Ogihara, A. Selman, T. Thierauf, and J. Wang. Nondeterministically selective sets, International Journal of Foundations of Computer Science (IJFCS), 6(4):403-416, 1995."
+},
+"hhr97": {
+"id": "hhr97",
+"key": "HHR97",
+"text": "E. Hemaspaandra, L. Hemaspaandra, and J. Rothe. Exact analysis of Dodgson elections: Lewis Carroll's 1876 voting system is complete for parallel access to NP, Proceedings of ICALP'97, Springer-Verlag Lecture Notes in Computer Science, 1997. arXiv:cs.CC/9907036."
+},
+"hht97": {
+"id": "hht97",
+"key": "HHT97",
+"text": "Y. Han, L. Hemaspaandra, and T. Thierauf. Threshold computation and cryptographic security, SIAM Journal on Computing 26(1):59-78, 1997."
+},
+"hi02": {
+"id": "hi02",
+"key": "HI02",
+"text": "W. Hesse and N. Immerman. Complete problems for dynamic complexity classes, Proceedings of Logic in Computer Science (LICS), 2002. http://www.cs.umass.edu/~immerman/pub/completeLICS.pdf"
+},
+"hjv93": {
+"id": "hjv93",
+"key": "HJV93",
+"text": "L. Hemaspaandra, R. Jain, and N. K. Vereshchagin. Banishing robust Turing completeness, International Journal of Foundations of Computer Science, 3-4:245-265, 1993."
+},
+"hkw01": {
+"id": "hkw01",
+"key": "HKW01",
+"text": "L. Hemaspaandra, S. Kosub, and K. Wagner. The complexity of computing the size of an interval, Proceedings of ICALP'01, Springer-Verlag Lecture Notes in Computer Science, 2001."
+},
+"hls65": {
+"id": "hls65",
+"key": "HLS65",
+"text": "J. Hartmanis, P. L. Lewis II, and R. E. Stearns. Hierarchies of memory-limited computations, Proceedings of the 6th Annual IEEE Symposium on Switching Circuit Theory and Logic Design, pp. 179-190, 1965."
+},
+"hm13": {
+"id": "hm13",
+"key": "HM13",
+"text": "A. W. Harrow and A. Montanaro. Testing product states, quantum Merlin-Arthur games and tensor optimisation, Journal of the ACM vol. 60 no. 1, 2013 arXiv:1001.0017."
+},
+"hmp93": {
+"id": "hmp93",
+"key": "HMP+93",
+"text": "A. Hajnal, W. Maass, P. Pudlák, M. Szegedy, and G. Turán. Threshold circuits of bounded depth, Journal of Computer and System Sciences 46(2):129-154, 1993."
+},
+"hn06": {
+"id": "hn06",
+"key": "HN06",
+"text": "D. Harnik and M. Naor. On the compressibility of NP instances and cryptographic applications. Proceedings of the 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 719-728, 2006. http://www.cs.technion.ac.il/~harnik/Compress.pdf"
+},
+"hno96": {
+"id": "hno96",
+"key": "HNO+96",
+"text": "L. Hemaspaandra, A. Naik, M. Ogihara, and A. Selman. Computing solutions uniquely collapses the polynomial hierarchy, SIAM Journal on Computing 25(4):697-708, 1996. ECCC TR96-027."
+},
+"ho02": {
+"id": "ho02",
+"key": "HO02",
+"text": "L. Hemaspaandra and M. Ogihara. The Complexity Theory Companion, Springer-Verlag, 2002. See also http://www.cs.rochester.edu/u/lane/=companion/."
+},
+"hpv77": {
+"id": "hpv77",
+"key": "HPV77",
+"text": "J. Hopcroft, W. Paul, and L. Valiant. On time versus space, Journal of the ACM 24(2):332-337, 1977."
+},
+"hr90": {
+"id": "hr90",
+"key": "HR90",
+"text": "B. Halstenberg and R. Reischuk. Relations between communication complexity classes, Journal of Computer and System Sciences 41(3):402-429, 1990."
+},
+"hrv00": {
+"id": "hrv00",
+"key": "HRV00",
+"text": "U. Hertrampf, S. Reith, and H. Vollmer. A note on closure properties of logspace MOD classes, Information Processing Letters 75(3):91-93, 2000. http://www.thi.uni-hannover.de/forschung/publikationen/daten/he-re-vo99.ps.gz"
+},
+"hs65": {
+"id": "hs65",
+"key": "HS65",
+"text": "J. Hartmanis and R. E. Stearns. On the computational complexity of algorithms, Transactions of the AMS 117:285-305, 1965."
+},
+"hs92": {
+"id": "hs92",
+"key": "HS92",
+"text": "S. Homer and A. L. Selman. Oracles for structural properties: the isomorphism problem and public-key cryptography, Journal of Computer and System Sciences 44(2):287-301, 1992."
+},
+"hs05": {
+"id": "hs05",
+"key": "HS05",
+"text": "P. Høyer and R. Špalek. Qauntum fan-out is powerful, Theory of computing (1)1:81-103, 2005."
+},
+"ht03": {
+"id": "ht03",
+"key": "HT03",
+"text": "C. M. Homan and M. Thakur. One-way permutations and self-witnessing languages, Journal of Computer and System Sciences 67 (2003), 608-622. [https://www.sciencedirect.com/science/article/pii/S0022000003000680]."
+},
+"ht06": {
+"id": "ht06",
+"key": "HT06",
+"text": "L. Hella and J. M. Turull-Torres. Computing queries with higher-order logics, Theorical. Comput. Sci. 355 (2006), 197-214. [http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6V1G-4J614M7-6&_user=1516330&_coverDate=04%2F11%2F2006&_rdoc=1&_fmt=high&_orig=search&_sort=d&_docanchor=&view=c&_searchStrId=1404146870&_rerunOrigin=google&_acct=C000053443&_version=1&_urlVersion=0&_userid=1516330&md5=6d794cde4e4a89dfa74f13967cdacb08]."
+},
+"hy84": {
+"id": "hy84",
+"key": "HY84",
+"text": "J. Hartmanis and Y. Yesha. Computation times of NP sets of different densities, Theoretical Computer Science 34:17-32, 1984."
+},
+"iba72": {
+"id": "iba72",
+"key": "Iba72",
+"text": "O. Ibarra. A note concerning nondeterministic tape complexities, Journal of the ACM 4:608-612, 1972. doi:10.1145/321724.321727"
+},
+"ikw01": {
+"id": "ikw01",
+"key": "IKW01",
+"text": "R. Impagliazzo, V. Kabanets, and A. Wigderson. In search of an easy witness: exponential time vs. probabilistic polynomial time, J. Comput. Syst. Sci., 2002. doi:10.1016/S0022-0000(02)00024-7 Originally appearing in IEEE CCC 2001. Author's website version"
+},
+"il90": {
+"id": "il90",
+"key": "IL90",
+"text": "R. Impagliazzo and L. A. Levin. No better ways to generate hard NP instances than picking uniformly at random, Proceedings of IEEE FOCS'90, pp. 812-821, 1990. doi:10.1109/FSCS.1990.89604"
+},
+"im03": {
+"id": "IM03",
+"key": "IM03",
+"text": "R. Impagliazzo and P. Moser. A zero-one law for RP and derandomization of AM if NP is not small, Information and Computation 207(7):787-792, 2009. doi:10.1016/j.ic.2009.02.002 Originally appeared as \"A zero one law for RP\" in IEEE CCC 2003."
+},
+"imp95": {
+"id": "Imp95",
+"key": "Imp95",
+"text": "R. Impagliazzo. A personal view of average-case complexity, Proceedings of the 10th Conference on Structure in Complexity Theory, 134-147, 1995. doi:10.1109/SCT.1995.514853 Author's website version"
+},
+"imm82": {
+"id": "imm82",
+"key": "Imm82",
+"text": "N. Immerman. Relational queries computable in in polynomial time. Information and Control 68(1-3):86-104, 1986. doi:10.1016/S0019-9958(86)80029-8 Originally appeared in STOC 1982. Author's website conference version"
+},
+"imm83": {
+"id": "imm83",
+"key": "Imm83",
+"text": "N. Immerman. Languages That Capture Complexity Classes SIAM J. Comput., 16(4):760-778, 1986. doi:10.1137/0216051 Originally appeared as \"Languages Which Capture Complexity Classes\" in STOC 1983. Author's website version"
+},
+"imm88": {
+"id": "imm88",
+"key": "Imm88",
+"text": "N. Immerman. Nondeterministic space is closed under complement, SIAM Journal on Computing, 17:935-938, 1988. doi:10.1137/0217058 Originally appeared in SCT 1988 Author's website version"
+},
+"imm89": {
+"id": "imm89",
+"key": "Imm89",
+"text": "N. Immerman. Expressibility and Parallel Complexity SIAM Journal on Computing, 18:625-638, 1989. doi:10.1137/0218043 Author's website version"
+},
+"imm98": {
+"id": "imm98",
+"key": "Imm98",
+"text": "N. Immerman. Descriptive Complexity, Springer Graduate Texts in Computer Science, 1998. doi:10.1007/978-1-4612-0539-5"
+},
+"imp02": {
+"id": "imp02",
+"key": "Imp02",
+"text": "R. Impagliazzo. Hardness as randomness: a survey of universal derandomization, Proceedings of the ICM, Beijing, vol. 3, pp. 649-658, 2002. arXiv:cs.CC/0304040."
+},
+"in96": {
+"id": "in96",
+"key": "IN96",
+"text": "R. Impagliazzo and M. Naor. Efficient cryptographic schemes provably as secure as subset sum, Journal of Cryptology 9(4):199-216, 1996. doi:10.1007/BF00189260 Originally appeared in FOCS 1989 (technically SFCS). Author's website version"
+},
+"ipz01": {
+"id": "ipz01",
+"key": "IPZ01",
+"text": "R. Impagliazzo, R. Paturi, and F. Zane. Which problems have strongly exponential complexity, Journal of Computer and System Sciences 63(4):512-530, 2001. doi:10.1006/jcss.2001.1774 Originally appeared in SFCS 1998. Author's website journal version"
+},
+"is91": {
+"id": "is91",
+"key": "IS91",
+"text": "R. Impagliazzo and M. Sudan. Private communication, cited in [#bg94\" style=\"color:maroon\">[BG94], 1991."
+},
+"it89": {
+"id": "it89",
+"key": "IT89",
+"text": "R. Impagliazzo and G. Tardos. Decision versus search problems in super-polynomial time, in Proceedings of IEEE FOCS 1989, pp. 222-227, 1989. doi:SFCS.1989.63482"
+},
+"ito10": {
+"id": "ito10",
+"key": "Ito10",
+"text": "T. Ito Polynomial-Space Approximation of No-Signaling Provers, in Proceedings of the International Colloquium on Automata, Languages, and Programming (ICALP), 2010, pp. 140-151. doi:10.1007/978-3-642-14165-2_13 arXiv:0908.2363."
+},
+"iv12": {
+"id": "iv12",
+"key": "IV12",
+"text": "T. Ito and T. Vidick. A multi-prover interactive proof for NEXP sound against entangled provers, to appear in Proceedings of IEEE FOCS 2012 doi:10.1109/FOCS.2012.11 arXiv:1207.0550."
+},
+"iw97": {
+"id": "iw97",
+"key": "IW97",
+"text": "R. Impagliazzo and A. Wigderson. P=BPP if E requires exponential circuits: derandomizing the XOR lemma, Proceedings of ACM STOC'97, pp. 220-229, 1997. doi:10.1145/258533.258590 Author's website version"
+},
+"jnvwy20": {
+"id": "jnvwy20",
+"key": "JNVWY20",
+"text": "Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen. MIP* = RE, arXiv:2001.04383, 2020."
+},
+"jer07": {
+"id": "jer07",
+"key": "Jeř07",
+"text": "E. Jeřábek. Approximate counting in bounded arithmetic, Journal of Symbolic Logic 72(3):959–993, 2007. Available on JSTOR"
+},
+"jer12": {
+"id": "jer12",
+"key": "Jeř12",
+"text": "E. Jeřábek. Integer factoring and modular square roots, Journal of Computer and System Sciences 82(2):380–394, 2016. doi:10.1016/j.jcss.2015.08.001 arXiv:1207.5220"
+},
+"jjuw09": {
+"id": "JJUW09",
+"key": "JJUW09",
+"text": "R. Jain, Z. Ji, S. Upadhyay, and J. Watrous. QIP = PSPACE, J. ACM 58(6):1-27, 2011. doi:10.1145/2049697.2049704 arXiv:0907.4737."
+},
+"jks02": {
+"id": "jks02",
+"key": "JKS02",
+"text": "J. C. Jackson, A. R. Klivans, and R. A. Servedio. Learnability beyond AC0, Proceedings of ACM STOC'2002, pp. 776-784, 2002. doi:10.1145/509907.510018 Author's website version"
+},
+"jl95": {
+"id": "jl95",
+"key": "JL95",
+"text": "D. W. Juedes and J. H. Lutz. The complexity and distribution of hard problems, SIAM Journal on Computing 24(2):279-295, 1995. doi:10.1137/S0097539792238133 Author's website version"
+},
+"joh90": {
+"id": "joh90",
+"key": "Joh90",
+"text": "D. S. Johnson. A catalog of complexity classes, chapter 2 in Handbook of Theoretical Computer Science, Volume A (J. van Leeuwen, editor), Elsevier, 1990."
+},
+"jon98": {
+"id": "jon98",
+"key": "Jon98",
+"text": "N. D. Jones. LOGSPACE and PTIME Characteried by Programming Languages, Theoret. Comput. Sci. 228(1-2):151-174, 1999. doi:10.1016/S0304-3975(98)00357-0 https://core.ac.uk/download/pdf/82651296.pdf"
+},
+"jpy88": {
+"id": "jpy88",
+"key": "JPY88",
+"text": "D. S. Johnson, C. H. Papadimitriou, and M. Yannakakis. How easy is local search?, Journal of Computer and System Sciences 37:79-100, 1988. DOI:10.1016/0022-0000(88)90046-3 Originally appeared in FOCS 1985."
+},
+"jsv01": {
+"id": "jsv01",
+"key": "JSV01",
+"text": "M. Jerrum, A. Sinclair, and E. Vigoda. A polynomial-time approximation algorithm for the permanent of a matrix with non-negative entries, J. ACM 51(4):671-697, 2004. doi:10.1145/1008731.1008738 Originally appeared in STOC 2001 , ECCC TR00-079."
+},
+"jun85": {
+"id": "jun85",
+"key": "Jun85",
+"text": "H. Jung. On probabilistic time and space, Proceedings of 12th International Colloquium on Automata, Languages, and Programming (ICALP), Lecture Notes in Computer Science, 194:310-317, 1985. doi:10.1007/BFb0015756"
+},
+"jw04": {
+"id": "jw04",
+"key": "JW04",
+"text": "M. Jerrum and U. Wagner. Counting, Sampling, and Integrating: Algorithms and Complexity, Chapter 3 (lecture notes labeled as under construction). http://www.dcs.ed.ac.uk/home/mrj/ETHbook/chap3.ps."
+},
+"jw09": {
+"id": "jw09",
+"key": "JW09",
+"text": "R. Jain and J. Watrous. Parallel approximation of non-interactive zero-sum quantum games, Proceedings of the 24th Annual IEEE Conference on Computational Complexity, pages 243–253, 2009. doi:10.1109/CCC.2009.26 arXiv:0808.2775 [quant-ph]."
+},
+"jw23": {
+"id": "jw23",
+"key": "JW23",
+"text": "Fernando Granha Jeronimo and Pei Wu. The Power of Unentangled Quantum Proofs with Non-negative Amplitudes. STOC 2023. arXiv:2402.18790"
+},
+"jwb03": {
+"id": "jwb03",
+"key": "JWB03",
+"text": "D. Janzing, P. Wocjan, and T. Beth. Cooling and low energy state preparation for 3-local Hamiltonians are FQMA-complete, arXiv:quant-ph/0303186, 2003."
+},
+"jy88": {
+"id": "jy88",
+"key": "JY88",
+"text": "D. S. Johnson and M. Yannakakis. On generating all maximal independent sets, Information Processing Letters 27(3):119-123, 1988. doi:10.1016/0020-0190(88)90065-8"
+},
+"kad88": {
+"id": "kad88",
+"key": "Kad88",
+"text": "J. Kadin. The polynomial time hierarchy collapses if the Boolean hierarchy collapses, SIAM Journal on Computing 17:1263-1282, 1988."
+},
+"kan82": {
+"id": "kan82",
+"key": "Kan82",
+"text": "R. Kannan. Circuit-size lower bounds and non-reducibility to sparse sets, Information and Control 55:40-56, 1982."
+},
+"kar72": {
+"id": "kar72",
+"key": "Kar72",
+"text": "R. M. Karp. Reducibility among combinatorial problems, Complexity of Computer Computations (J. W. Thatcher and R. E. Miller, eds.), Plenum Press, 1972."
+},
+"kar86": {
+"id": "kar86",
+"key": "Kar86",
+"text": "H. Karloff. A Las Vegas algorithm for maximum matching, Combinatorica 6:387-392, 1986."
+},
+"kf84": {
+"id": "kf84",
+"key": "KF84",
+"text": "C. M. R. Kintala and P. Fischer. Refining nondeterminism in relativized complexity classes, SIAM Journal on Computing 13:329-337, 1984."
+},
+"kgn19": {
+"id": "kgn19",
+"key": "KGN19",
+"text": "H. Kobayashi, F. le Gall and H. Nishimura. Generalized Quantum Arthur-Merlin Games, SIAM Journal on Computing 48:865-902, 2019."
+},
+"kha79": {
+"id": "kha79",
+"key": "Kha79",
+"text": "L. G. Khachiyan. A polynomial algorithm for linear programming, Soviet Math Doklady 20:191-194, 1979."
+},
+"kha93": {
+"id": "kha93",
+"key": "Kha93",
+"text": "M. Kharitonov. Cryptographic hardness of distribution-specific learning, Proceedings of ACM STOC'93, pp. 372-381, 1993."
+},
+"k23": {
+"id": "k23",
+"key": "K23",
+"text": "B. Kjos-Hanssen. Maximal automatic complexity and context-free languages, Lecture Notes Series, Institute for Mathematical Sciences, National University of Singapore 42:335-352, 2023."
+},
+"ki02": {
+"id": "ki02",
+"key": "KI02",
+"text": "V. Kabanets and R. Impagliazzo. Derandomizing polynomial identity tests means proving circuit lower bounds, Computational Complexity 13:1–46, 2004. DOI:10.1007/s00037-004-0182-6, https://www.cs.sfu.ca/~kabanets/Research/poly.html"
+},
+"kkr04": {
+"id": "kkr04",
+"key": "KKR04",
+"text": "J. Kempe, A. Kitaev, and O. Regev. The Complexity of the Local Hamiltonian Problem, SIAM Journal of Computing, Vol. 35(5), p. 1070-1097 (2006). arXiv:quant-ph/0406180."
+},
+"kl82": {
+"id": "kl82",
+"key": "KL82",
+"text": "R. M. Karp and R. J. Lipton. Turing machines that take advice, Enseign. Math. 28:191-201, 1982."
+},
+"kla03": {
+"id": "kla03",
+"key": "Kla03",
+"text": "H. Klauck. Rectangle size bounds and threshold covers in communication complexity, Proceedings of IEEE CCC'03, pp. 118-134, 2003."
+},
+"kla07": {
+"id": "kla07",
+"key": "Kla07",
+"text": "H. Klauck. Lower bounds for quantum communication complexity, SIAM Journal on Computing 37(1):20-46, 2007."
+},
+"kla11": {
+"id": "kla11",
+"key": "Kla11",
+"text": "H. Klauck. On Arthur Merlin games in communication complexity, Proceedings of IEEE CCC'11, pp. 189-199, 2011."
+},
+"kle71": {
+"id": "kle71",
+"key": "Kle71",
+"text": "S. C. Kleene. Introduction to Metamathematics, Elsevier, 1971."
+},
+"km02": {
+"id": "km02",
+"key": "KM02",
+"text": "H. Kobayashi and K. Matsumoto. Quantum multi-prover interactive proof systems with limited prior entanglement, Proceedings of ISAAC'2002, pp. 115-127, 2002. arXiv:cs.CC/0102013."
+},
+"km92": {
+"id": "km92",
+"key": "KM92",
+"text": "D. Koller and N. Megiddo. On the Complexity of Two-person Zero-sum Games in Extensive Form, Games and Economic Behavior 4, 528-552, 1992. http://theory.stanford.edu/~megiddo/pdf/recall.pdf"
+},
+"km99": {
+"id": "km99",
+"key": "KM99",
+"text": "A. Klivans and D. van Melkebeek. Graph nonisomorphism has subexponential size proofs unless the polynomial hierarchy collapses, in Proceedings of ACM STOC'99, pp. 659-667, 1999."
+},
+"kms99": {
+"id": "kms99",
+"key": "KMS+99",
+"text": "S. Khanna, R. Motwani, M. Sudan, and U. Vazirani. On syntactic versus computational views of approximability, SIAM Journal on Computing 28:164-191, 1999. ECCC TR95-023."
+},
+"kmsy14": {
+"id": "kmsy14",
+"key": "KMSY14",
+"text": "G. Kol, S. Moran, A. Shpilka, and A. Yehudayoff. Approximate nonnegative rank is equivalent to the smooth rectangle bound, Proceedings of the ICALP'14, pp. 701-712, 2014."
+},
+"kmy01": {
+"id": "kmy01",
+"key": "KMY01",
+"text": "H. Kobayashi, K. Matsumoto, and T. Yamakami. Quantum certificate verification: single versus multiple quantum certificates, arXiv:quant-ph/0110006, 2001."
+},
+"ko82": {
+"id": "ko82",
+"key": "Ko82",
+"text": "K. Ko. Some observations on the probabilistic algorithms and NP-hard problems, Information Processing Letters 14(1):39-43, 1982."
+},
+"ko85": {
+"id": "ko85",
+"key": "Ko85",
+"text": "K. Ko. On some natural complete operators, Theoretical Computer Science 37(1):1-30, 1985."
+},
+"kob02": {
+"id": "kob02",
+"key": "Kob02",
+"text": "H. Kobayashi. Non-interactive quantum statistical and perfect zero-knowledge, arXiv:quant-ph/0207158, 2002."
+},
+"kob89": {
+"id": "kob89",
+"key": "Kob89",
+"text": "J. Köbler. Strukturelle Komplexität von Anzahlproblemen, PhD thesis, Universität Stuttgart, 1989."
+},
+"koi96": {
+"id": "koi96",
+"key": "Koi96",
+"text": "P. Koiran. Hilbert's Nullstellensatz is in the polynomial hierarchy, Journal of Complexity 12(4):273-286, 1996, DIMACS TR 96-27."
+},
+"koz92": {
+"id": "koz92",
+"key": "Koz92",
+"text": "D. C. Kozen. On the Myhill-Nerode theorem for trees, Bulletin of the EATCS 47:170-173, 1992."
+},
+"koz97": {
+"id": "koz97",
+"key": "Koz97",
+"text": "D. C. Kozen. Automata and Computability, Springer-Verlag, 1997."
+},
+"kp89": {
+"id": "kp89",
+"key": "KP89",
+"text": "J. Krajicek and P. Pudlak. Propositional Proof Systems, the Consistency of First Order Theories and the Complexity of Computations, J. Symb. Log., 54:1063-79, 1989."
+},
+"kptwy24": {
+"id": "kptwy24",
+"key": "KPTWY24",
+"text": "J. Kallaugher, O. Parekh, K. Thompson, Y. Wang, and J. Yirka. Complexity Classification of Product State Problems for Local Hamiltonians. arXiv:2401.06725, 2024."
+},
+"kr03": {
+"id": "kr03",
+"key": "KR03",
+"text": "J. Kempe and O. Regev. 3-Local Hamiltonian is QMA-complete, Quantum Inf. Comput., 3(3):258-264, 2003. arXiv:quant-ph/0302079."
+},
+"kr24": {
+"id": "kr24",
+"key": "KR24",
+"text": "Jonas Kamminga, Dorian Rudolph. On the Complexity of Pure-State Consistency of Local Density Matrices. arXiv:2411.03096."
+},
+"kra..": {
+"id": "kra..",
+"key": "Kra..",
+"text": "H. Krawczyk. Unpublished."
+},
+"krc00": {
+"id": "krc00",
+"key": "KRC00",
+"text": "V. Kabanets, C. Rackoff, and S. A. Cook. Efficiently approximable real-valued functions, ECCC TR00-034, 2000."
+},
+"kre88": {
+"id": "kre88",
+"key": "Kre88",
+"text": "M. Krentel. The complexity of optimization problems, Journal of Computer and System Sciences 36:490-509, 1988."
+},
+"krr13": {
+"id": "krr13",
+"key": "KRR13",
+"text": "Y. T. Kalai, R. Raz, and R. D. Rothblum. How to Delegate Computations: The Power of No-Signaling Proofs, ePrint Report 2013/862, 2013."
+},
+"krs90": {
+"id": "krs90",
+"key": "KRS90",
+"text": "C. P. Kruskal, L. Rudolph, and M. Snir. A complexity theory of efficient parallel algorithms, Theoretical Computer Science 71:95-132, 1990."
+},
+"kst89": {
+"id": "kst89",
+"key": "KST+89",
+"text": "J. Köbler, U. Schöning, and J. Torán. On counting and approximation, Acta Informatica 26:363-379, 1989."
+},
+"kst89b": {
+"id": "kst89b",
+"key": "KST+89b",
+"text": "J. Köbler, U. Schöning, S. Toda, and J. Torán. Turing machines with few accepting computations and low sets for PP, Proceedings of IEEE Complexity'89, pp. 208-215, 1989. http://www.informatik.hu-berlin.de/Forschung_Lehre/algorithmenII/Papers/few.ps.gz"
+},
+"kst92": {
+"id": "kst92",
+"key": "KST92",
+"text": "J. Köbler, U. Schöning, and J. Torán. Graph isomorphism is low for PP, Computational Complexity 2:301-330, 1992."
+},
+"kst93": {
+"id": "kst93",
+"key": "KST93",
+"text": "J. Köbler, U. Schöning, and J. Torán. The Graph Isomorphism Problem: Its Structural Complexity, Birkhäuser, 1993."
+},
+"ksv02": {
+"id": "ksv02",
+"key": "KSV02",
+"text": "A. Kitaev, A. Shen, and M. N. Vyalyi. Classical and Quantum Computation, American Mathematical Society, 2002."
+},
+"kt94": {
+"id": "kt94",
+"key": "KT94",
+"text": "P. G. Koliatis and M. N. Thakur. Logical definability of NP optimization problems, Information and Computation 115:321-353, 1994."
+},
+"kt96": {
+"id": "kt96",
+"key": "KT96",
+"text": "J. Köbler and S. Toda. On the power of generalized MOD-classes, Mathematical Systems Theory 29(1):33-46, 1996. [ftp://theorie.informatik.uni-ulm.de/pub/papers/ti/mod.ps.gz ftp://theorie.informatik.uni-ulm.de/pub/papers/ti/mod.ps.gz]"
+},
+"kup09": {
+"id": "kup09",
+"key": "Kup09",
+"text": "G. Kuperberg. How hard is it to approximate the Jones polynomial?, 2009. arXiv:quant-ph/0908.0512v1."
+},
+"kur64": {
+"id": "kur64",
+"key": "Kur64",
+"text": "S. Y. Kuroda. Classes of languages and linear-bounded automata, Information and Control 7:207-233, 1964."
+},
+"kur83": {
+"id": "kur83",
+"key": "Kur83",
+"text": "S. Kurtz. On the random oracle hypothesis, Information and Control 57:40-47, 1983."
+},
+"kur85": {
+"id": "kur85",
+"key": "Kur85",
+"text": "S. Kurtz. On Relativized Exponential and Probabilistic Complexity Classes, Information and Control 71:231-243, 1985."
+},
+"kuw86": {
+"id": "kuw86",
+"key": "KUW86",
+"text": "R. Karp, E. Upfal, and A. Wigderson. Constructing a perfect matching is in random NC, Combinatorica 6:35-48, 1986."
+},
+"kv88": {
+"id": "kv88",
+"key": "KV88",
+"text": "M. Karpinski and R. Verbeek. Randomness, provability, and the separation of Monte Carlo time and space, Lecture Notes in Computer Science 270, pp. 189-207, Springer, 1988."
+},
+"kv94": {
+"id": "kv94",
+"key": "KV94",
+"text": "M. Kearns and L. Valiant. Cryptographic limitations on learning Boolean formulae and finite automata, Journal of the ACM 41(1):67-95, 1994. http://www.cis.upenn.edu/~mkearns/papers/crypto.pdf"
+},
+"kv96": {
+"id": "kv96",
+"key": "KV96",
+"text": "M. Karpinski and R. Verbeek. On Randomized Versus Deterministic Computation, Theoret. Comput. Sci. 154 (1996), no. 1, 23--39. ECCC TR95-021."
+},
+"kw..": {
+"id": "kw..",
+"key": "KW..",
+"text": "A. Kitaev and J. Watrous. Unpublished."
+},
+"kw00": {
+"id": "kw00",
+"key": "KW00",
+"text": "A. Kitaev and J. Watrous. Parallelization, amplification, and exponential time simulation of quantum interactive proof systems, Proceedings of ACM STOC'2000, pp. 608-617, 2000. https://cs.uwaterloo.ca/~watrous/Papers/QuantumInteractiveProofs.pdf"
+},
+"kw88": {
+"id": "kw88",
+"key": "KW88",
+"text": "M. Karchmer and A. Wigderson. Monotone circuits for connectivity require superlogarithmic depth, Proceedings of ACM STOC'88, pp. 539-550, 1988."
+},
+"kw93": {
+"id": "kw93",
+"key": "KW93",
+"text": "M. Karchmer and A. Wigderson. On span programs, Proceedings of IEEE Complexity'93, pp. 102-111, 1993."
+},
+"kw98": {
+"id": "kw98",
+"key": "KW98",
+"text": "J. Köbler and O. Watanabe. New collapse consequences of NP having small circuits, SIAM Journal on Computing 28(1):311-324, 1998. http://www.informatik.hu-berlin.de/forschung/gebiete/algorithmenII/Publikationen/Papers/collapse.ps.gz"
+},
+"kw15": {
+"id": "kw15",
+"key": "KW15",
+"text": "J. Kwisthout. Tree-width and the computational complexity of MAP approximations in Bayesian networks, Journal of Artificial Intelligence Research 53:699-720, 2015. http://www.socsci.ru.nl/johank/tree-width_PP.pdf"
+},
+"lad75": {
+"id": "lad75",
+"key": "Lad75",
+"text": "R. Ladner. On the structure of polynomial time reducibility, Journal of the ACM 22:155-171, 1975. doi:10.1145/321864.321877"
+},
+"lau83": {
+"id": "lau83",
+"key": "Lau83",
+"text": "C. Lautemann. BPP and the polynomial time hierarchy, Information Processing Letters 17:215-218, 1983. doi:10.1016/0020-0190(83)90044-3"
+},
+"lee02": {
+"id": "lee02",
+"key": "Lee02",
+"text": "T. Lee. Arithmetical definability over finite structures, Mathematical Logic Quarterly, Vol. 49(4), 2003. doi:10.1002/malq.200310041 Author's webpage version"
+},
+"ler22": {
+"id": "ler22",
+"key": "Ler22",
+"text": "Jérôme Leroux The Reachability Problem for Petri Nets is Not Primitive Recursive, Proceedings of the 62nd Annual IEEE Symposium on Foundations of Computer Science, Pages 1241–1252, 2022 arXiv: [https://arxiv.org/abs/2104.12695]"
+},
+"lev73": {
+"id": "lev73",
+"key": "Lev73",
+"text": "L. A. Levin. Universal sequential search problems (in Russian), Problemy Peredachi Informatsii 9(3):265-266, 1973. http://mi.mathnet.ru/ppi914 English translation digitally available in Trakhtenbrot \"A survey of Russian approaches to perebor (brute-force search) algorithms\", Ann. Hist. Comput. 6(4):384-400, 1984, doi:10.1109/MAHC.1984.10036."
+},
+"lev86": {
+"id": "lev86",
+"key": "Lev86",
+"text": "L. A. Levin. Average case complete problems, SIAM Journal on Computing, 15:285-286, 1986. doi:10.1137/0215020"
+},
+"lfk90": {
+"id": "lfk90",
+"key": "LFK+90",
+"text": "C. Lund, L. Fortnow, H. Karloff, and N. Nisan. Algebraic methods for interactive proofs, J. ACM, 39(4):859-868, 1992. doi:10.1145/146585.146605 Originally appeared in FOCS 1990 Authors' webpage version"
+},
+"li93": {
+"id": "li93",
+"key": "Li93",
+"text": "L. Li. On the Counting Functions, PhD thesis, University of Chicago, 1993. http://newtraell.cs.uchicago.edu/files/tr_authentic/TR-93-12.ps"
+},
+"li23": {
+"id": "li23",
+"key": "Li23",
+"text": "Z. Li. Symmetric Exponential Time Requires Near-Maximum Circuit Size: Simplified, Truly Uniform, Electronic Colloquium on Computational Complexity (ECCC), 2023 ECCC Version"
+},
+"lire93": {
+"id": "LiRe93",
+"key": "LiRe93",
+"text": "M. Liskiewicz, R. Reischuk. The complexity world below logarithmic space, Proceedings of the Structure in Complexity Theory Conference, 64-78, 1993. doi:10.1109/SCT.1994.315816 Author's webpage version"
+},
+"li11": {
+"id": "li11",
+"key": "Li11",
+"text": "Y. D. Li. BQP and PPAD, Electronic Colloquium on Computational Complexity TR11-103, 2011. arXiv:1108.0223 [cs.CC]"
+},
+"ll76": {
+"id": "ll76",
+"key": "LL76",
+"text": "R. Ladner and N. A. Lynch. Relativization of questions about log space computability, Mathematical Systems Theory 10:19-32, 1976. doi:10.1007/BF01683260"
+},
+"lmn93": {
+"id": "lmn93",
+"key": "LMN93",
+"text": "N. Linial, Y. Mansour, and N. Nisan. Constant depth circuits, Fourier transform, and learnability, Journal of the ACM 40(3):607-620, 1993. doi:10.1145/174130.174138"
+},
+"lmsv01": {
+"id": "lmsv01",
+"key": "LMSV01",
+"text": "C. Lautemann, P. McKenzie, T. Schwentick, H. Vollmer. The Descriptive Complexity Approach to LOGCFL. J. Comput. Syst. Sci. 62(4):629-652. doi:10.1006/jcss.2000.1742"
+},
+"lmt97": {
+"id": "lmt97",
+"key": "LMT97",
+"text": "K. Lange, P. McKenzie, and A. Tapp. Reversible space equals deterministic space (extended abstract), Journal of Computer and System Sciences, 60(2):354-367, 2000. doi:10.1006/jcss.1999.1672 Originally appeared in CCC 1997"
+},
+"lp82": {
+"id": "lp82",
+"key": "LP82",
+"text": "H. R. Lewis and C. H. Papadimitriou. Symmetric space-bounded computation, Theoretical Computer Science 19:161-187, 1982. doi:10.1016/0304-3975(82)90058-5"
+},
+"ls74": {
+"id": "ls74",
+"key": "LS74",
+"text": "E. A. Lamagna and J. E. Savage Combinational complexity of some monotone functions, FOCS (previously SWAT) 140-44, 1974. doi:10.1109/SWAT.1974.9"
+},
+"lut91": {
+"id": "lut91",
+"key": "Lut91",
+"text": "J. H. Lutz. An upward measure separation theorem, Theoretical Computer Science 81:127-135, 1991. doi:10.1016/0304-3975(91)90320-2 Author's webpage version"
+},
+"lut93": {
+"id": "Lut93",
+"key": "Lut93",
+"text": "J. H. Lutz. The quantitative structure of exponential time, Proc. 8th Structure in Complexity Theory Conference, 158-175, 1993. doi:10.1109/SCT.1993.336530 See also version in Complexity Theory Retrospective II, Springer, 1998."
+},
+"lv97": {
+"id": "lv97",
+"key": "LV97",
+"text": "M. Li and P. Vitányi. An Introduction to Kolmogorov Complexity and Its Applications (second edition), Springer, 1997. doi:10.1007/978-0-387-49820-1"
+},
+"mv97": {
+"id": "mv97",
+"key": "MV97",
+"text": "Meena Mahajan and V. Vinay. Determinant: Combinatorics, Algorithms, and Complexity, Chicago J. Theoret. Comput. Sci., Article 5, 1997. doi:10.4086/cjtcs.1997.005"
+},
+"m08": {
+"id": "m08",
+"key": "M08",
+"text": "L. Malka. How to achieve perfect simulation, and a complete problem for non-interactive perfect zero-knowledge. J. Cryptology 28:533-550, 2015. doi:10.1007/s00145-013-9165-6 Originally appeared in TCC 2008 Author's website version."
+},
+"mah18": {
+"id": "mah18",
+"key": "Mah18",
+"text": "U. Mahadev. Classical Verification of Quantum Computations, arXiv:abs/1804.01082."
+},
+"mah82": {
+"id": "mah82",
+"key": "Mah82",
+"text": "S. R. Mahaney. Sparse complete sets for NP: Solution of a conjecture by Berman and Hartmanis, Journal of Computer and System Sciences 25:130-143, 1982. doi:10.1016/0022-0000(82)90002-2 Originally appeared in FOCS 1980"
+},
+"may94": {
+"id": "may94",
+"key": "May94",
+"text": "E. Mayordomo. Almost every set in exponential time is P-bi-immune, Theoretical Computer Science 136(2):487-506, 1994. doi:10.1016/0304-3975(94)00023-C Originally appeared in MFCS 1992"
+},
+"may94b": {
+"id": "may94b",
+"key": "May94b",
+"text": "E. Mayordomo. Contributions to the study of resource-bounded measure, PhD thesis, Universitat Politecnica de Catalunya, 1994. Available on ECCC."
+},
+"ms89": {
+"id": "ms89",
+"key": "MS89",
+"text": "E. W. Mayr and A. Subramanian. The complexity of circuit value and network stability, J. Comput. Syst. Sci. 44(2):302-323, 1992. doi:10.1016/0022-0000(92)90024-D Originally appeared in Complexity '89. Stanford technical report STAN-CS-89-1278"
+},
+"mc00": {
+"id": "mc00",
+"key": "MC00",
+"text": "C. Moore and J. P. Crutchfield. Quantum automata and quantum grammars, Theoretical Computer Science 237:275-306, 2000. doi:10.1016/S0304-3975(98)00191-1 Preprint available as arXiv:quant-ph/9707031."
+},
+"mel00": {
+"id": "Mel00",
+"key": "Mel00",
+"text": "D. van Melkebeek. The zero-one law holds for BPP, Theoretical Computer Science 244(1-2):283-288, 2000. doi:10.1016/S0304-3975(00)00191-2"
+},
+"mes99": {
+"id": "mes99",
+"key": "Mes99",
+"text": "J. Messner. On optimal algorithms and optimal proof systems, STACS, Lecture Notes in Computer Science 1563:541-550, 1999. doi:10.1007/3-540-49116-3_51"
+},
+"mil76": {
+"id": "mil76",
+"key": "Mil76",
+"text": "G. Miller. Riemann's hypothesis and tests for primality, Journal of Computer and System Sciences, 13:300-317, 1976. doi:10.1016/S0022-0000(76)80043-8"
+},
+"mil92": {
+"id": "mil92",
+"key": "Mil92",
+"text": "P. B. Miltersen. Circuit depth relative to a random oracle, Information Processing Letters 42(6):295-298, 1992. doi:10.1016/0020-0190(92)90225-K"
+},
+"mn02": {
+"id": "mn02",
+"key": "MN02",
+"text": "C. Moore and M. Nilsson. Parallel quantum computation and quantum codes, SIAM Journal on Computing 31(3):799-815, 2002. doi:10.1137/S0097539799355053 arXiv:quant-ph/9808027."
+},
+"mon80": {
+"id": "mon80",
+"key": "Mon80",
+"text": "B. Monien. On a subclass of pseudopolynomial problems, Mathematical Foundations of Computer Science (MFCS'80), Springer LNCS 88, pp. 414-425, 1980. doi:10.1007/BFb0022521"
+},
+"moo99": {
+"id": "moo99",
+"key": "Moo99",
+"text": "C. Moore. Quantum circuits: fanout, parity, and counting, ECCC TR99-032."
+},
+"mor01": {
+"id": "mor01",
+"key": "Mor01",
+"text": "T. Morioka. Classification of search problems and their definability in bounded arithmetic, master's thesis, University of Toronto, 2001. Permalink ECCC TR01-082."
+},
+"mp75": {
+"id": "mp75",
+"key": "MP75",
+"text": "D. E. Muller and F. P. Preparata. Bounds to complexities of networks for sorting and for switching, Journal of the ACM 22:195-201, 1975. doi:10.1145/321879.321882"
+},
+"mp91": {
+"id": "mp91",
+"key": "MP91",
+"text": "N. Megiddo and C. H. Papadimitriou. On total functions, existence theorems, and computational complexity, Theoretical Computer Science 81(2):317-324, 1991. doi:10.1016/0304-3975(91)90200-L"
+},
+"mr95": {
+"id": "mr95",
+"key": "MR95",
+"text": "R. Motwani and P. Raghavan. Randomized Algorithms, Cambridge University Press, 1995."
+},
+"ms02": {
+"id": "ms02",
+"key": "MS02",
+"text": "K. Mulmuley and M. Sohoni. Geometric complexity theory I: An approach to the P vs. NP and related problems, SIAM Journal on Computing 31(2):496-526, 2002. doi:10.1137/S009753970038715X"
+},
+"muc56": {
+"id": "muc56",
+"key": "Muc56",
+"text": "A. A. Muchnik. On the unsolvability of the problem of reducibility in the theory of algorithms, Doklady Akademii Nauk SSSR 108:194-197, 1956."
+},
+"mv99": {
+"id": "mv99",
+"key": "MV99",
+"text": "P. B. Miltersen and N. V. Vinodchandran. Derandomizing Arthur-Merlin games using hitting sets, comput. complexity 14:256–279, 2005. doi:10.1007/s00037-005-0197-7 Originally appeared in FOCS 1999"
+},
+"mvv87": {
+"id": "mvv87",
+"key": "MVV87",
+"text": "K. Mulmuley, U. V. Vazirani, and V. V. Vazirani. Matching is as easy as matrix inversion, Combinatorica 7:105–113, 1987. doi:10.1007/BF02579206 Originally appeared in STOC 1987 Author's website conference version"
+},
+"mvw99": {
+"id": "mvw99",
+"key": "MVW99",
+"text": "P. B. Miltersen, N. V. Vinodchandran, and O. Watanabe. Super-polynomial versus half-exponential circuit size in the exponential hierarchy, Proceedings of the 5th Annual Conference on Computing and Combinatorics (COCOON'99), pp. 210-220, Lecture Notes in Computer Science 1627, Springer-Verlag, 1999. doi:10.1007/3-540-48686-0_21"
+},
+"mw05": {
+"id": "mw05",
+"key": "MW05",
+"text": "C. Marriott and J. Watrous. Quantum Arthur-Merlin Games, Computational Complexity, 14(2):122-152, 2005. doi:10.1007/s00037-005-0194-x arXiv:cs/0506068."
+},
+"mw18": {
+"id": "mw18",
+"key": "MW18",
+"text": "S. Menda and J. Watrous. Oracle separations for quantum statistical zero-knowledge, arXiv:1801.08967."
+},
+"nc00": {
+"id": "nc00",
+"key": "NC00",
+"text": "M. Nielsen and I. Chuang. Quantum Computation and Quantum Information, Cambridge University Press, 2000. doi:10.1017/CBO9780511976667"
+},
+"nhk00": {
+"id": "nhk00",
+"key": "NHK00",
+"text": "M. Nakanishi, K. Hamaguchi, and T. Kashiwabara. Ordered quantum branching programs are more powerful than ordered probabilistic branching programs under a bounded-width restriction, Proceedings of COCOON'2000 (Computing and Combinatorics), Springer LNCS 1858, pp. 467-476, 2000. doi:10.1007/3-540-44968-X_46"
+},
+"nie02": {
+"id": "nie02",
+"key": "Nie02",
+"text": "G. Niemann and J. R. Woinowski. The Growing Context-Sensitive Languages Are the Acyclic Context-Sensitive Languages, Developments in Language Theory. LNCS 2295, pp. 197-205. doi:10.1007/3-540-46011-X_16"
+},
+"nis02": {
+"id": "nis02",
+"key": "Nis02",
+"text": "T. Nishino. Mathematical models of quantum computation, New Gen. Comput. 20 (2002), no 4, 317-337. doi:10.1007/BF03037370"
+},
+"nis92": {
+"id": "nis92",
+"key": "Nis92",
+"text": "N. Nisan. RL ⊆ SC, comput. complexity 4:1-11, 1994. doi:10.1007/BF01205052 Originally appeared in STOC 1992."
+},
+"nis93": {
+"id": "nis93",
+"key": "Nis93",
+"text": "N. Nisan. On read-once vs. multiple access to randomness in logspace Theoretical Computer Science 107:135–144, 1993. 10.1016/0304-3975(93)90258-U Originally appeared in Structure in Complexity Theory Conference, 1990."
+},
+"nr97": {
+"id": "nr97",
+"key": "NR97",
+"text": "M. Naor and O. Reingold. Number-theoretic constructions of efficient pseudorandom functions, Journal of the ACM, 51(2):231-262, 2004. doi:10.1145/972639.972643 Originally appeared in FOCS 1997."
+},
+"nr98": {
+"id": "nr98",
+"key": "NR98",
+"text": "R. Niedermeier and P. Rossmanith. Unambiguous computations and locally definable acceptance types, Theoretical Computer Science 194:137-161, 1998. doi:10.1016/S0304-3975(97)00005-4"
+},
+"nrr01": {
+"id": "nrr01",
+"key": "NRR01",
+"text": "M. Naor, O. Reingold, and A. Rosen. Pseudo-random functions and factoring, SIAM J. Comput., 31(5):1383-1404, 2012. doi:S0097539701389257 ECCC TR01-064."
+},
+"ns05": {
+"id": "ns05",
+"key": "NS05",
+"text": "A. Nickelsen and B. Schelm. Average-case computations - comparing AvgP, HP, and Nearly-P, Proceedings of IEEE Complexity'2005, pp. 235-242, 2005. doi:10.1109/CCC.2005.4"
+},
+"nsw92": {
+"id": "nsw92",
+"key": "NSW92",
+"text": "N. Nisan, E. Szemerédi, and A. Wigderson. Undirected connectivity in O(log1.5n) space, Proceedings of IEEE FOCS'92, pp. 24-29, 1992. doi:10.1109/SFCS.1992.267822"
+},
+"nt95": {
+"id": "nt95",
+"key": "NT95",
+"text": "N. Nisan and A. Ta-Shma. Symmetric logspace is closed under complement, Chicago J. Theoret. Comput. Sci., Article 1, 1995. doi:10.4086/cjtcs.1995.001 Originally appeared in STOC 1995, preprint ECCC TR94-003."
+},
+"nw94": {
+"id": "nw94",
+"key": "NW94",
+"text": "N. Nisan and A. Wigderson. Hardness versus randomness, Journal of Computer and System Sciences 49:149-167, 1994. doi:10.1016/S0022-0000(05)80043-1 Author's webpage version"
+},
+"ny03": {
+"id": "ny03",
+"key": "NY03",
+"text": "H. Nishimura and T. Yamakami. Polynomial time quantum computation with advice, Inform. Proc. Lett., 90(4):195-204, 2004. doi:10.1016/j.ipl.2004.02.005 arXiv:quant-ph/0305100, ECCC TR03-059, 2003."
+},
+"ny03b": {
+"id": "ny03b",
+"key": "NY03b",
+"text": "H. Nishimura and T. Yamakami. An algorithmic argument for query complexity lower bounds of advised quantum computation, MFCS, pp. 827–838, 2004. doi:10.1007/978-3-540-28629-5_65 arXiv:quant-ph/0312003"
+},
+"ogi94": {
+"id": "ogi94",
+"key": "Ogi94",
+"text": "M. Ogihara. On serializable languages, International Journal of Foundations of Computer Science 5(3-4):303-318, 1994. doi:10.1142/S0129054194000177"
+},
+"oh93": {
+"id": "oh93",
+"key": "OH93",
+"text": "M. Ogihara and L. Hemachandra. A complexity theory for feasible closure properties, Journal of Computer and System Sciences 46(3):295-325, 1993. doi:10.1016/0022-0000(93)90006-I"
+},
+"oka96": {
+"id": "oka96",
+"key": "Oka96",
+"text": "T. Okamoto. On relationships between statistical zero-knowledge proofs, Journal of Computer and System Sciences 60(1):47-108, 2000. doi:10.1006/jcss.1999.1664 Originally appeared in STOC 1996."
+},
+"oks94": {
+"id": "oks94",
+"key": "OKS+94",
+"text": "P. Orponen, K.-I. Ko, U. Schöning, and O. Watanabe. Instance complexity, Journal of the ACM 41:96-121, 1994. doi:10.1145/174644.174648"
+},
+"ost91": {
+"id": "ost91",
+"key": "Ost91",
+"text": "R. Ostrovsky. One-way functions, hard on average problems and statistical zero-knowledge proofs, Proceedings of IEEE Complexity'91, pp. 51-59, 1991. doi:10.1109/SCT.1991.160253 Author's website version"
+},
+"ow93": {
+"id": "ow93",
+"key": "OW93",
+"text": "R. Ostrovsky and A. Wigderson. One-way functions are essential for non-trivial zero-knowledge, Proceedings of the 2nd Israel Symposium on Theory of Computing and Systems (ISTCS-93), 1993. doi:10.1109/ISTCS.1993.253489 Author's website version"
+},
+"pap83": {
+"id": "pap83",
+"key": "Pap83",
+"text": "C. H. Papadimitriou. Games against nature, J. Comput. Syst. Sci. 31(2):288-301, 1985. doi:10.1016/0022-0000(85)90045-5 Originally appeared in Proceedings of IEEE FOCS'83, pp. 446-450, 1983."
+},
+"pap90": {
+"id": "pap90",
+"key": "Pap90",
+"text": "C. H. Papadimitriou. On graph-theoretic lemmata and complexity classes, Proceedings of IEEE FOCS'90, pp. 794-801, 1990. doi:10.1109/FSCS.1990.89602"
+},
+"pap94": {
+"id": "pap94",
+"key": "Pap94",
+"text": "C. H. Papadimitriou. Computational Complexity, Addison-Wesley, 1994."
+},
+"pap94b": {
+"id": "pap94b",
+"key": "Pap94b",
+"text": "C. H. Papadimitriou. On the complexity of the parity argument and other inefficient proofs of existence, Journal of Computer and System Sciences 48(3):498-532, 1994. doi:10.1016/S0022-0000(05)80063-7"
+},
+"pm15": {
+"id": "pm15",
+"key": "PM15",
+"text": "S. Piddock and A. Montanaro. The complexity of antiferromagnetic interactions and 2D lattices. arXiv:1506.04014, 2015."
+},
+"pos44": {
+"id": "pos44",
+"key": "Pos44",
+"text": "E. L. Post. Recursively enumerable sets of positive integers and their decision problems, Bulletin of the American Mathematical Society 50:284-316, 1944. doi:10.1090/S0002-9904-1944-08111-1"
+},
+"pp00": {
+"id": "pp00",
+"key": "PP00",
+"text": "S. Parker and M. B. Plenio. Efficient factorization with a single pure qubit and log N mixed qubits, Physical Review Letters 85:3049, 2000. doi:10.1103/PhysRevLett.85.3049 arXiv:quant-ph/0001066."
+},
+"pps83": {
+"id": "pps83",
+"key": "PPS+83",
+"text": "W. J. Paul, N. Pippenger, E. Szemerédi, and W. T. Trotter. On determinism versus nondeterminism and related problems, Proceedings of IEEE FOCS'83, pp. 429-438, 1983. doi:10.1109/SFCS.1983.39"
+},
+"pps14": {
+"id": "pps14",
+"key": "PPS14",
+"text": "P. Papakonstantinou, D. Scheder, and H. Song. Overlays and limited memory communication, Proceedings of IEEE CCC'14, pp. 298-308, 2014. doi:10.1109/CCC.2014.37"
+},
+"pra74": {
+"id": "pra74",
+"key": "Pra74",
+"text": "V. R. Pratt. The power of negative thinking in multiplying Boolean matrices, doi:10.1137/0204027 Originally appeared in STOC '74: Proceedings of the sixth annual ACM Symposium on Theory of Computing, 80-83, 1974."
+},
+"pra75": {
+"id": "pra75",
+"key": "Pra75",
+"text": "V. R. Pratt. Every prime has a succinct certificate, SIAM Journal on Computing, 4:214-220, 1975. doi:10.1137/0204018"
+},
+"ps86": {
+"id": "ps86",
+"key": "PS86",
+"text": "R. Paturi and J. Simon. Probabilistic communication complexity, Journal of Computer and System Sciences, 33(1):106-123, 1986. doi:10.1016/0022-0000(86)90046-2 Originally appeared in FOCS '84"
+},
+"pv04": {
+"id": "pv04",
+"key": "PV04",
+"text": "A. Pavan and N. V. Vinodchandran. Polylogarithmic Round Arthur-Merlin Games and Random-Self-Reducibility ECCC TR04-053."
+},
+"py84": {
+"id": "py84",
+"key": "PY84",
+"text": "C. H. Papadimitriou and M. Yannakakis. The complexity of facets (and some facets of complexity), Journal of Computer and System Sciences 28:244-259, 1984. doi:10.1016/0022-0000(84)90068-0"
+},
+"py88": {
+"id": "py88",
+"key": "PY88",
+"text": "C. H. Papadimitriou and M. Yannakakis. Optimization, approximation, and complexity classes, J. Comput. Syst. Sci. 43(3): 425-440 (1991) doi:10.1016/0022-0000(91)90023-X Originally appeared in Proceedings of ACM STOC'88, pp. 229-234, 1988."
+},
+"py96": {
+"id": "py96",
+"key": "PY96",
+"text": "C. H. Papadimitriou and M. Yannakakis. On limited nondeterminism and the complexity of the VC dimension, Journal of Computer and System Sciences 53(2):161-170, 1996. doi:10.1006/jcss.1996.0058"
+},
+"pz83": {
+"id": "pz83",
+"key": "PZ83",
+"text": "C. H. Papadimitriou and S. Zachos. Two remarks on the power of counting, Proceedings of the 6th GI Conference in Theoretical Computer Science, Lecture Notes in Computer Science Vol. 145, Springer-Verlag, pp. 269-276, 1983. doi:10.1007/BFb0009651"
+},
+"ra00": {
+"id": "ra00",
+"key": "RA00",
+"text": "K. Reinhardt and E. Allender. Making nondeterminism unambiguous, SIAM Journal on Computing 29:1118-1131, 2000. ECCC TR97-014, DIMACS TR 97-46. doi:10.1137/S0097539798339041 Originally appeared in FOCS 1997, pp. 244-253."
+},
+"rab60": {
+"id": "rab60",
+"key": "Rab60",
+"text": "M. O. Rabin. Degree of difficulty of computing a function and a partial ordering of recursive sets, Tech Report No. 2, Hebrew University, 1960."
+},
+"rac82": {
+"id": "rac82",
+"key": "Rac82",
+"text": "C. Rackoff. Relativized questions involving probabilistic algorithms, Journal of the ACM 29(1):261-268, 1982."
+},
+"raz05": {
+"id": "raz05",
+"key": "Raz05",
+"text": "R. Raz. Quantum information and the PCP theorem, Proc. IEEE FOCS, 2005. arXiv:quant-ph/0504075, ECCC TR05-038."
+},
+"raz85": {
+"id": "raz85",
+"key": "Raz85",
+"text": "A. A. Razborov. Lower bounds on the monotone complexity of some Boolean functions, Dokl. Akad. Nauk SSSR 281(4):798-801, 1985. English translation in Soviet Math. Dokl. 31:354-357, 1985."
+},
+"raz85b": {
+"id": "raz85b",
+"key": "Raz85b",
+"text": "A. A. Razborov. A lower bound on the monotone network complexity of the logical permanent, Mat. Zametky 37(6):887-900, 1985. English translation in Russian Mathematical Notes 37:485-493, 1985."
+},
+"raz87": {
+"id": "raz87",
+"key": "Raz87",
+"text": "A. A. Razborov. Lower bounds for the size of circuits of bounded depth with basis {&,}, Mathematicheskie Zametki 41(4):598-607, 1987. English translation in Math. Notes. USSR 41(4):333-338, 1987."
+},
+"raz92": {
+"id": "raz92",
+"key": "Raz92",
+"text": "A. A. Razborov. On the distributional complexity of disjointness, Theoretical Computer Science 106(2):385-390, 1992."
+},
+"raz94": {
+"id": "raz94",
+"key": "Raz94",
+"text": "A. A. Razborov. On provably disjoint NP-pairs, ECCC TR94-006, 1994."
+},
+"reg02": {
+"id": "reg02",
+"key": "Reg02",
+"text": "K. Regan. Understanding the Mulmuley-Sohoni approach to P vs. NP, Bulletin of the EATCS 78, October 2002. http://people.cs.uchicago.edu/~fortnow/beatcs/column78.pdf."
+},
+"rei04": {
+"id": "rei04",
+"key": "Rei04",
+"text": "O. Reingold. Undirected st-connectivity in log-space, ECCC TR04-094, 2004."
+},
+"rr95": {
+"id": "rr95",
+"key": "RR95",
+"text": "K. Regan and J. Royer. On Closure Properties of Bounded two-Sided Error Complexity Classes, Math. Systems Theory, 28 (1995) 229-243. ftp://ftp.cis.syr.edu/users/royer/coinflips.ps"
+},
+"rr97": {
+"id": "rr97",
+"key": "RR97",
+"text": "A. A. Razborov and S. Rudich. Natural proofs, Journal of Computer and System Sciences 55(1):24-35, 1997. ECCC TR94-010."
+},
+"rs98": {
+"id": "rs98",
+"key": "RS98",
+"text": "A. Russell and R. Sundaram. Symmetric alternation captures BPP, Computational Complexity 7(2):152-162, 1998."
+},
+"rs10": {
+"id": "rs10",
+"key": "RS10",
+"text": "A. Razborov and A. Sherstov. The sign-rank of AC0, SIAM Journal on Computing 39(5):1833-1855, 2010."
+},
+"rst15": {
+"id": "rst15",
+"key": "RST15",
+"text": "B. Rossman and Rocco Servedio and Li-Yang Tan. An average-case depth hierarchy theorem for Boolean circuits, Foundations of Computer Science (FOCS), 2015."
+},
+"rg20": {
+"id": "rg20",
+"key": "RG20",
+"text": "V. Rozhoň and M. Ghaffari. Polylogarithmic-time deterministic network decomposition and distributed derandomization, Symposium on Theory of Computing (STOC), 2020."
+},
+"rt92": {
+"id": "rt92",
+"key": "RT92",
+"text": "J. Reif and S. Tate. On Threshold Circuits and Polynomial Computation, SIAM J. Comput., 21(5) 896-908, 1992."
+},
+"rt18": {
+"id": "rt18",
+"key": "RT18",
+"text": "R. Raz and A. Tal. Oracle Separation of BQP and PH, ECCC TR18-107, 2018."
+},
+"rtv05": {
+"id": "rtv05",
+"key": "RTV05",
+"text": "O. Reingold and L. Trevisan and S. Vadhan. Pseudorandom walks in biregular graphs and the RL vs. L problem, ECCC TR05-022, 2004."
+},
+"rub88": {
+"id": "rub88",
+"key": "Rub88",
+"text": "R. Rubinstein. Structural Complexity Classes of Sparse Sets: Intractability, Data Compression, and Printability, PhD Thesis, Northeastern University (Boston, MA), 1988."
+},
+"rud97": {
+"id": "rud97",
+"key": "Rud97",
+"text": "S. Rudich. Super-bits, demi-bits, and NP/qpoly-natural proofs, RANDOM: International Workshop on Randomization and Approximation Techniques in Computer Science, Lecture Notes in Computer Science, Springer-Verlag, 1997."
+},
+"rus85": {
+"id": "rus85",
+"key": "Rus85",
+"text": "D. A. Russo. Structural Properties of Complexity Classes. PhD thesis, UC Santa Barbara, 1985."
+},
+"ruv12": {
+"id": "ruv12",
+"key": "RUV12",
+"text": "B. W. Reichardt, F. Unger, and U. Vazirani. A classical leash for a quantum system: Command of quantum systems via rigidity of CHSH games, Nature 496:456–460, 2013."
+},
+"ruz81": {
+"id": "ruz81",
+"key": "Ruz81",
+"text": "W. L. Ruzzo. On uniform circuit complexity, Journal of Computer and System Sciences 22(3):365-383, 1971."
+},
+"rv97": {
+"id": "rv97",
+"key": "RV97",
+"text": "K. Regan and H. Vollmer. \"Gap-languages and log-time complexity classes\", Theoretical Computer Science 188(1–2):101–116, 1997."
+},
+"rw01": {
+"id": "rw01",
+"key": "RW01",
+"text": "S. Reith and K. Wagner. On Boolean lowness and Boolean highness, Theoretical Computer Science 261(2):305-321, 2001."
+},
+"sav70": {
+"id": "sav70",
+"key": "Sav70",
+"text": "W. Savitch. Relationships between nondeterministic and deterministic tape complexities, Journal of Computer and System Sciences 4(2):177-192, 1970."
+},
+"sch02a": {
+"id": "sch02a",
+"key": "Sch02a",
+"text": "M. Schaefer and C. Umans. Completeness in the Polynomial-Time Hierarchy: A Compendium, Sigact News September, 2002."
+},
+"sch02b": {
+"id": "sch02b",
+"key": "Sch02b",
+"text": "M. Schaefer and C. Umans. Completeness in the Polynomial-Time Hierarchy: Part II, Sigact News December, 2002."
+},
+"sch03": {
+"id": "sch03",
+"key": "Sch03",
+"text": "P. Schnoebelen. Oracle circuits for branching-time model checking, Proceedings of ICALP 2003, pp. 790-801, 2003."
+},
+"sch78": {
+"id": "sch78",
+"key": "Sch78",
+"text": "C. P. Schnorr. Satisfiability Is Quasilinear Complete in NQL, Journal of the ACM 25(1):136-145, 1978."
+},
+"sch83": {
+"id": "sch83",
+"key": "Sch83",
+"text": "U. Schöning. A low and a high hierarchy within NP, Journal of Computer and System Sciences 27:14-28, 1983. DOI"
+},
+"sch86": {
+"id": "sch86",
+"key": "Sch86",
+"text": "U. Schöning. Complete Sets and Closeness to Complexity Classes, Mathematical Systems Theory 19:29-41, 1986. DOI:10.1007/BF01704904"
+},
+"sel79": {
+"id": "sel79",
+"key": "Sel79",
+"text": "A. Selman. P-selective sets, tally languages, and the behavior of polynomial time reducibilities in NP, Mathematical Systems Theory 13(1):55-65, 1979."
+},
+"ses05": {
+"id": "ses05",
+"key": "SES05",
+"text": "E. Allender, S. Datta, and S. Roy. The directed planar reachability problem, Proceedings of FSTTCS, #1373 in Computer Science"
+},
+"sf98": {
+"id": "sf98",
+"key": "SF98",
+"text": "H. T. Siegelmann and S. Fishman. Analog computation with dynamical systems, Physica 120D, p. 214, 1998."
+},
+"sfm78": {
+"id": "sfm78",
+"key": "SFM78",
+"text": "J. Seiferas, M. Fischer, and A. Meyer. Separating nondeterministic time complexity classes, Journal of the ACM 25:146-167, 1978."
+},
+"sha10": {
+"id": "sha10",
+"key": "Sha10",
+"text": "M. Schaefer. Complexity of some geometric and topological problems, Graph Drawing, LNCS 5849, Springer-Verlag, 334–344, 2010."
+},
+"sha90": {
+"id": "sha90",
+"key": "Sha90",
+"text": "A. Shamir. IP=PSPACE, Proceedings of IEEE FOCS'90, pp. 11-15, 1990."
+},
+"she59": {
+"id": "she59",
+"key": "She59",
+"text": "J. C. Shepherdson. The reduction of two-way automata to one-way automata, IBM Journal of Research and Development, 3:198-200, 1959."
+},
+"she08": {
+"id": "she08",
+"key": "She08",
+"text": "A. A. Sherstov. Separating AC0 from depth-2 majority circuits, Computational Complexity, 17(2):149-178, 2008. http://www.cs.utexas.edu/~sherstov/publications/pdf/cc08hsmat.pdf"
+},
+"shi03": {
+"id": "shi03",
+"key": "Shi03",
+"text": "Y. Shi. Quantum and classical tradeoffs, arXiv:quant-ph/0312213, ECCC TR04-023, 2003."
+},
+"sho97": {
+"id": "sho97",
+"key": "Sho97",
+"text": "P. Shor. Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer, SIAM Journal on Computing 26(5):1484-1509, 1997. arXiv:quant-ph/9508027."
+},
+"sho99": {
+"id": "sho99",
+"key": "Sho99",
+"text": "R. A. Shore. The recursively enumerable degrees, Handbook of Recursion Theory (E. Griffor, ed.), pp. 169-197, North-Holland, Amsterdam, 1999."
+},
+"sip82": {
+"id": "sip82",
+"key": "Sip82",
+"text": "M. Sipser. On relativization and the existence of complete sets, Proceedings of ICALP'82, Springer-Verlag Lecture Notes in Computer Science volume 140, pp. 523-531, 1982."
+},
+"sip92": {
+"id": "sip92",
+"key": "Sip92",
+"text": "M. Sipser. The history and status of the P versus NP question, Proceedings of ACM STOC'92, pp. 603-618, 1992."
+},
+"sm02": {
+"id": "sm02",
+"key": "SM02",
+"text": "L. J. Stockmeyer and A. R. Meyer. Cosmological lower bound on the circuit complexity of a small problem in logic, Journal of the ACM 49(6):753-784, 2002. http://theory.lcs.mit.edu/~meyer/stock-circuit-jacm.pdf."
+},
+"smo87": {
+"id": "smo87",
+"key": "Smo87",
+"text": "R. Smolensky. Algebraic methods in the theory of lower bounds for Boolean circuit complexity, Proceedings of ACM STOC'87, pp. 77-82, 1987."
+},
+"sp98": {
+"id": "sp98",
+"key": "SP98",
+"text": "U. Schöning and R. Pruim. Gems of Theoretical Computer Science, Springer-Verlag, 1998."
+},
+"spa02": {
+"id": "spa02",
+"key": "Spa02",
+"text": "R. Špalek. Quantum circuits with unbounded fan-out, arXiv:quant-ph/0208043, 2002."
+},
+"ss04": {
+"id": "ss04",
+"key": "SS04",
+"text": "A. Selman and S. Sengupta. Polylogarithmic-round interactive proofs for coNP collapse the exponential hierarchy, Proceedings of IEEE Complexity 2004, pp. 82-90, 2004. ECCC TR04-007."
+},
+"ss77": {
+"id": "ss77",
+"key": "SS77",
+"text": "R. Solovay and V. Strassen. A fast Monte-Carlo test for primality, SIAM Journal on Computing, 6:84-86, 1977."
+},
+"sto76": {
+"id": "sto76",
+"key": "Sto76",
+"text": "L. J. Stockmeyer. The polynomial hierarchy, Theoretical Computer Science 3:1-22, 1976."
+},
+"sto85": {
+"id": "sto85",
+"key": "Sto85",
+"text": "L. J. Stockmeyer. On approximation algorithms for #P, SIAM Journal on Computing 14:849-861, 1985."
+},
+"stt05": {
+"id": "stt05",
+"key": "STT05",
+"text": "H. Spakowski, M. Thakur, and R. Tripathi. Quantum and Classical Complexity Classes: Separations, Collapses, and Closure Properties, Inform. and Comput. 200 (2005), no. 1, 1--34. http://web.umr.edu/~thakurk/publications/quantum-j.pdf"
+},
+"su05": {
+"id": "su05",
+"key": "SU05",
+"text": "R. Shaltiel and C. Umans. Pseudorandomness for approximate counting and sampling, Proceedings of IEEE Complexity'2005, pp. 212-226, 2005. http://www.cs.haifa.ac.il/~ronen/online_papers/derand-ccc-final.ps."
+},
+"sub94": {
+"id": "sub94",
+"key": "Sub94",
+"text": "A. Subramanian. A New Approach to Stable Matching Problems, SIAM Journal on Computing 23(4), 671-701, 1994."
+},
+"sud78": {
+"id": "sud78",
+"key": "Sud78",
+"text": "I. Sudborough. On the tape complexity of deterministic context-free languages, Journal of the ACM 25(3):405-414, 1978."
+},
+"sv97": {
+"id": "sv97",
+"key": "SV97",
+"text": "A. Sahai and S. Vadhan. A complete promise problem for statistical zero-knowledge, Proceedings of IEEE FOCS'97. http://www.eecs.harvard.edu/~salil/papers/complete-abs.html."
+},
+"sz95": {
+"id": "sz95",
+"key": "SZ95",
+"text": "M. Saks and S. Zhou. RSPACE(s) is contained in DSPACE(s3/2), Proceedings of IEEE FOCS'95, pp. 344-353, 1995."
+},
+"sze87": {
+"id": "sze87",
+"key": "Sze87",
+"text": "R. Szelepcsényi. The method of forcing for nondeterministic automata, Bulletin of the EATCS 33:96-100, 1987."
+},
+"tak12": {
+"id": "tak12",
+"key": "Tak12",
+"text": "Y. Takahashi. and T. Seiichiro Collapse of the hierarchy of constant-depth exact quantum circuits Computational complexity, 25.4:849-881, 2016. doi:10.1109/CCC.2013.25"
+},
+"tan07": {
+"id": "tan07",
+"key": "Tan07",
+"text": "T. Tantau. Logspace Optimization Problems and Their Approximability Properties, Theory of Computing Systems, 41:327-350, 2007. doi:10.1007/s00224-007-2011-1 ECCC TR03-077"
+},
+"tar88": {
+"id": "tar88",
+"key": "Tar88",
+"text": "E. Tardos. The gap between monotone and non-monotone circuit complexity is exponential, Combinatorica, 8:141-142, 1988. doi:10.1007/BF02122563 Author's webpage version"
+},
+"tar89": {
+"id": "tar89",
+"key": "Tar89",
+"text": "G. Tardos. Query complexity, or why is it difficult to separate NPA intersect coNPA from PA by random oracles A, Combinatorica, 9:385-392, 1989. doi:10.1007/BF02125350"
+},
+"tha98": {
+"id": "tha98",
+"key": "Tha98",
+"text": "J. S. Thathachar. On Separating the Read-k-Times Branching Program Hierarchy, Proceedings of the 30th ACM Symposium on Theory of Computing, pp. 653-662, 1998. ECCC TR98-02, DOI:10.1145/276698.276881."
+},
+"tod89": {
+"id": "tod89",
+"key": "Tod89",
+"text": "S. Toda. On the computational power of PP and (+)P, Proceedings of IEEE FOCS'89, pp. 514-519, 1989. doi:10.1109/SFCS.1989.63527"
+},
+"tod91": {
+"id": "tod91",
+"key": "Tod91",
+"text": "S. Toda. Counting problems computationally equivalent to the determinant, manuscript, 1991."
+},
+"tor00": {
+"id": "tor00",
+"key": "Tor00",
+"text": "J. Torán. On the hardness of graph isomorphism, Proceedings of IEEE FOCS'2000, pp. 180-186, 2000. doi:10.1109/SFCS.2000.892080"
+},
+"tor88": {
+"id": "tor88",
+"key": "Tor88",
+"text": "J. Torán. Structural Properties of the Counting Hierarchies, Ph.D Thesis, 1988. http://hdl.handle.net/2117/189084"
+},
+"tor90": {
+"id": "tor90",
+"key": "Tor90",
+"text": "J. Torán. Counting the number of solutions, Proceedings of 15th Conference on Mathematical Foundations of Computer Science (MFCS), pp. 121-135, Springer-Verlag Lecture Notes in Computer Science 452, 1990. doi:10.1007/BFb0029600"
+},
+"tor91": {
+"id": "tor91",
+"key": "Tor91",
+"text": "J. Torán. Complexity classes defined by counting quantifiers, Journal of the ACM 38:753-774, 1991. doi:10.1145/116825.116858"
+},
+"tur36": {
+"id": "tur36",
+"key": "Tur36",
+"text": "A. M. Turing. On computable numbers, with an application to the Entscheidungsproblem, Proceedings of the London Mathematical Society 2(42):230-265, 1936; 2(43):544-546, 1937. doi:10.1112/plms/s2-42.1.230"
+},
+"tv02": {
+"id": "tv02",
+"key": "TV02",
+"text": "L. Trevisan and S. Vadhan. Pseudorandomness and average-case complexity via uniform reductions, computational complexity 16:331-364, 2007. doi:10.1007/s00037-007-0233-x Originally appeared in CCC 2002. Author's webpage version"
+},
+"uma98": {
+"id": "uma98",
+"key": "Uma98",
+"text": "C. Umans. The minimum equivalent DNF problem and shortest implicants, J. Comput. Syst. Sci. 63(4):597-611, 2001. doi:10.1006/jcss.2001.1775 Originally appeared in Proceedings of IEEE FOCS'98, pp. 556-563, 1998. doi:10.1109/SFCS.1998.743506"
+},
+"vad06": {
+"id": "vad06",
+"key": "Vad06",
+"text": "S. Vadhan. An Unconditional Study of Computational Zero Knowledge, SIAM J. Comput. 36(4):1160-1214, 2006. doi:10.1137/S0097539705447207 Originally appeared in FOCS 2004. Preprint ECCC TR06-056."
+},
+"val03": {
+"id": "val03",
+"key": "Val03",
+"text": "L. G. Valiant. Three problems in computer science, Journal of the ACM 50(1):96-99, 2003. doi:10.1145/602382.602410"
+},
+"val76": {
+"id": "val76",
+"key": "Val76",
+"text": "L. G. Valiant. Relative complexity of checking and evaluating, Information Processing Letters, 5:20-23, 1976. doi:10.1016/0020-0190(76)90097-1"
+},
+"val79": {
+"id": "val79",
+"key": "Val79",
+"text": "L. G. Valiant. The complexity of computing the permanent, Theoretical Computer Science, 8:189-201, 1979. doi:10.1016/0304-3975(79)90044-6"
+},
+"val79b": {
+"id": "val79b",
+"key": "Val79b",
+"text": "L. G. Valiant. Completeness classes in algebra, Proceedings of ACM STOC'79, pp. 249-261, 1979. doi:10.1145/800135.804419"
+},
+"var82": {
+"id": "var82",
+"key": "Var82",
+"text": "M. Vardi. Complexity of relational query languages, Proceedings of ACM STOC'82, pp. 137-146, 1982. doi:10.1145/800070.802186 Author's website version"
+},
+"ven91": {
+"id": "ven91",
+"key": "Ven91",
+"text": "H. Venkateswaran. Properties that characterize LOGCFL, Journal of Computer and System Sciences 43(2):380-404, 1991. doi:10.1016/0022-0000(91)90020-6 Originally appeared in STOC 1987"
+},
+"ver92": {
+"id": "ver92",
+"key": "Ver92",
+"text": "N. K. Vereshchagin. On the power of PP, Proceedings of IEEE Complexity'92, pp. 138-143, 1992. doi:10.1109/SCT.1992.215389"
+},
+"ver95": {
+"id": "ver95",
+"key": "Ver95",
+"text": "N. K. Vereshchagin. Oracle separation of complexity classes and lower bounds for perceptrons solving separation problems, Izvestiya Mathematics 59(6):1103-1122, 1995. doi:10.1070/IM1995v059n06ABEH000050"
+},
+"vid03": {
+"id": "vid03",
+"key": "Vid03",
+"text": "G. Vidal. Efficient classical simulation of slightly entangled quantum computations, Physical Review Letters 91:147902, 2003. arXiv:quant-ph/0301063. doi:10.1103/PhysRevLett.91.147902"
+},
+"vin91": {
+"id": "vin91",
+"key": "Vin91",
+"text": "V. Vinay. Counting auxiliary pushdown automata and semi-unbounded arithmetic circuits, Proc. of the Sixth Annual Structure in Complexity Theory Conference, pp. 270-284, 1991. doi:10.1109/SCT.1991.160269"
+},
+"vin04": {
+"id": "vin04",
+"key": "Vin04",
+"text": "N. V. Vinodchandran. Counting complexity of solvable group problems, SIAM Journal on Computing 33(4):852-869, 2004, doi:10.1137/S0097539703420651 Author's website version."
+},
+"vin04b": {
+"id": "vin04b",
+"key": "Vin04b",
+"text": "N. V. Vinodchandran. A note on the circuit complexity of PP, Theoretical Computer Science 347(1-2):415-418, 2005. doi:10.1016/j.tcs.2005.07.032 Preprint ECCC TR04-056, 2004."
+},
+"vol20": {
+"id": "vol20",
+"key": "Vol20",
+"text": "I. Volkovich. The untold story of SBP, Proceedings Proceedings of the 15th International Computer Science Symposium in Russia (CSR), pp. 393-405, 2020. doi:10.1007/978-3-030-50026-9_29"
+},
+"vsb83": {
+"id": "vsb83",
+"key": "VSBR83",
+"text": "L. G. Valiant, S. Skyum, S. Berkowitz, and C. Rackoff. Fast parallel computation of polynomials using few processors, SIAM Journal on Computing 12(4):641-644, 1983. doi:10.1137/0212043 Originally appeared in MFCS 1981"
+},
+"vv85": {
+"id": "vv85",
+"key": "VV85",
+"text": "U. V. Vazirani and V. V. Vazirani. Random polynomial time equals slightly-random polynomial time, Proceedings of IEEE FOCS'85, pp. 417-428, 1985. doi:10.1109/SFCS.1985.45"
+},
+"vv86": {
+"id": "vv86",
+"key": "VV86",
+"text": "L. G. Valiant and V. V. Vazirani. NP is as easy as detecting unique solutions, Theoretical Computer Science 47(3):85-93, 1986. doi:10.1016/0304-3975(86)90135-0 Originally appeared in STOC 1985."
+},
+"vya03": {
+"id": "vya03",
+"key": "Vya03",
+"text": "M. Vyalyi. QMA=PP implies that PP contains PH, ECCC TR03-021, 2003."
+},
+"wag86": {
+"id": "wag86",
+"key": "Wag86",
+"text": "K. W. Wagner. The complexity of combinatorial problems with succinct input representation, Acta Informatica 23:325-356, 1986. doi:10.1007/BF00289117"
+},
+"wag88": {
+"id": "wag88",
+"key": "Wag90",
+"text": "K. W. Wagner. Bounded query classes, SIAM J. Comput. 19(5): 833-846 (1990) doi:10.1137/0219058 Originally appeared in Proceedings of IEEE Complexity'88, pp. 260-277, 1988."
+},
+"wan94": {
+"id": "wan94",
+"key": "Wan94",
+"text": "E. Wanke. Bounded Tree-Width and LOGCFL. J. Algorithms 16(3):470-491. doi:10.1006/jagm.1994.1022"
+},
+"ww85": {
+"id": "ww85",
+"key": "WW85",
+"text": "G. Wechsung. On the Boolean closure of NP, Proceedings of the International Conference on Fundamentals of Computation Theory, LNCS volume 199, Springer-Verlag, pp. 485-493. doi:10.1007/BFb0028832"
+},
+"wat00": {
+"id": "wat00",
+"key": "Wat00",
+"text": "J. Watrous. Succinct quantum proofs for properties of finite groups, Proceedings of IEEE FOCS'2000, pp. 537-546, 2000. arXiv:cs.CC/0009002. doi:10.1109/SFCS.2000.892141"
+},
+"wat02": {
+"id": "wat02",
+"key": "Wat02",
+"text": "J. Watrous. Limits on the power of quantum statistical zero-knowledge, to appear in Proceedings of IEEE FOCS'2002. arXiv:quant-ph/0202111. doi:10.1109/SFCS.2002.1181970"
+},
+"wat09": {
+"id": "wat09",
+"key": "Wat09",
+"text": "J. Watrous. Quantum Computational Complexity, Encyclopedia of Complexity and Systems Science, Springer, pp. 7174-7201, 2009. arXiv:quant-ph/0804.3401. doi:10.1007/978-0-387-30440-3_428"
+},
+"wat87": {
+"id": "wat87",
+"key": "Wat87",
+"text": "O. Watanabe. Comparison of polynomial time completeness notions, Theoretical Computer Science 53:249-265, 1987. doi:10.1016/0304-3975(87)90132-0"
+},
+"wat99": {
+"id": "wat99",
+"key": "Wat99",
+"text": "J. Watrous. PSPACE has constant-round quantum interactive proof systems, Theoret. Comput. Sci 292(30:575-588, 2003. Originally appeared in Proceedings of IEEE FOCS'99, pp. 112-119, 1999. arXiv:cs.CC/9901015. doi:10.1016/S0304-3975(01)00375-9"
+},
+"wat99b": {
+"id": "wat99b",
+"key": "Wat99b",
+"text": "J. Watrous. Space-bounded quantum complexity, Journal of Computer and System Sciences 59(2):281-326, 1999. doi:10.1006/jcss.1999.1655 Author's website version."
+},
+"wat15": {
+"id": "wat15",
+"key": "Wat15",
+"text": "T. Watson. The complexity of deciding statistical properties of samplable distributions, Theory of Computing, 11:1-34, 2015. doi:10.4086/toc.2015.v011a001"
+},
+"weg87": {
+"id": "weg87",
+"key": "Weg87",
+"text": "I. Wegener. The Complexity of Boolean Functions, New York: Wiley 1987. Full book on ECCC"
+},
+"weg88": {
+"id": "weg88",
+"key": "Weg88",
+"text": "I. Wegener. On the Complexity of Branching Programs and Decision Trees for Clique Functions, Journal of the ACM 35(2):461-471, 1988. doi:10.1145/42282.46161."
+},
+"weh06": {
+"id": "weh06",
+"key": "Weh06",
+"text": "S. Wehner. Entanglement in interactive proof systems with binary answers, In Proceedings of the 23rd Annual Symposium on Theoretical Aspects of Computer Science, volume 3884 of Lecture Notes in Computer Science, pages 162–171. Springer, 2006 doi:10.1007/11672142_12"
+},
+"wig06": {
+"id": "wig06",
+"key": "Wig06",
+"text": "A. Wigderson P, NP, and mathematics--a computational complexity perspective, 2006 mimeo. http://www.math.ias.edu/~avi/PUBLICATIONS/MYPAPERS/W06/w06.pdf."
+},
+"wil85": {
+"id": "wil85",
+"key": "Wil85",
+"text": "C. Wilson. Relativized circuit complexity, Journal of Computer and System Sciences 31:169-181, 1985. doi:10.1016/0022-0000(85)90040-6"
+},
+"wil11": {
+"id": "wil11",
+"key": "Wil14",
+"text": "R. Williams. Non-uniform ACC circuit lower bounds, J. ACM 61(1):2:1-2:32, 2014. doi:10.1145/2559903 Originally appeared in Proceedings of IEEE Conference on Computational Complexity 2011. Author's website version."
+},
+"wu18": {
+"id": "wu18",
+"key": "Wu22",
+"text": "X. Wu. A stochastic calculus approach to the oracle separation of BQP and PH, Theory of Computing 18(17):1-11, 2022. doi:10.4086/toc.2022.v018a017"
+},
+"wkst19": {
+"id": "wkst19",
+"key": "WKST19",
+"text": "A. B. Watts, R. Kothari, L. Schaeffer, and A. Tal. Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits. STOC doi:10.1145/3313276.3316404, 2010."
+},
+"yap83": {
+"id": "Yap83",
+"key": "Yap83",
+"text": "C. Yap. Some consequences of non-uniform conditions on uniform classes, Theoretical Computer Science, 26, pp. 287-300, 1983. doi:10.1016/0304-3975(83)90020-8"
+},
+"yam99": {
+"id": "yam99",
+"key": "Yam99",
+"text": "T. Yamakami. Polynomial time samplable distributions, J. Complexity 15 (1999), no. 4, 557-574. doi:10.1006/jcom.1999.0523 ECCC TR95-039."
+},
+"yan81": {
+"id": "yan81",
+"key": "Yan81",
+"text": "M. Yannakakis. Algorithms for acyclic database schemas, Proceedings of VLDB (Very Large Databases), 1981."
+},
+"yan91": {
+"id": "yan91",
+"key": "Yan91",
+"text": "M. Yannakakis. Expressing combinatorial optimization problems by linear programs, Journal of Computer and System Sciences, 43(3):441-466, 1991. doi:10.1016/0022-0000(91)90024-Y Originally appeared in STOC 1988"
+},
+"yao85": {
+"id": "yao85",
+"key": "Yao85",
+"text": "A. C.-C. Yao. Separating the polynomial hierarchy by oracles, Proceedings of IEEE FOCS'85, pp. 1-10, 1985. doi:10.1109/SFCS.1985.49"
+},
+"yao89": {
+"id": "yao89",
+"key": "Yao89",
+"text": "A. C.-C. Yao. Circuits and local computation, Proceedings of ACM STOC'89, pp. 186-196, 1989. doi:10.1145/73007.73025"
+},
+"yao90": {
+"id": "yao90",
+"key": "Yao90",
+"text": "A. C.-C. Yao. On ACC and threshold circuits, Proceedings of IEEE FOCS'90, pp. 619-627, 1990. doi:10.1109/FSCS.1990.89583"
+},
+"yao90b": {
+"id": "yao90b",
+"key": "Yao90b",
+"text": "A. C.-C. Yao. Coherent functions and program checkers, Proceedings of ACM STOC'90, 1990. doi:10.1145/100216.100226"
+},
+"yao93": {
+"id": "yao93",
+"key": "Yao93",
+"text": "A. C.-C. Yao. Quantum circuit complexity, Proceedings of IEEE FOCS'93, pp. 352-361, 1993. doi:10.1109/SFCS.1993.366852"
+},
+"yes83": {
+"id": "yes83",
+"key": "Yes83",
+"text": "Y. Yesha. On certain polynomial-time truth-table reducibilities of complete sets to sparse sets, SIAM Journal on Computing, 12(3):411-425, 1983. DOI:10.1137/0212027"
+},
+"yir24": {
+"id": "yir24",
+"key": "Yir24",
+"text": "J. Yirka. Even quantum advice is unlikely to solve PP, arXiv:2403.09994 [cs.CC], 2024."
+},
+"zac88": {
+"id": "zac88",
+"key": "Zac88",
+"text": "S. Zachos. Probabilistic quantifiers and games, Journal of Computer and System Sciences 36(3):433-451, 1988. doi:10.1016/0022-0000(88)90037-2"
+},
+"zh86": {
+"id": "zh86",
+"key": "ZH86",
+"text": "S. Zachos and H. Heller. A decisive characterization of BPP. Information and Control, 69(1–3):125–135, 1986. doi:10.1016/S0019-9958(86)80044-4"
+},
+"zkt85": {
+"id": "zkt85",
+"key": "ZKT85",
+"text": "V. N. Zemlyachenko, N. M. Korneenko, and R. I. Tyshkevich. Graph isomorphism problem, Journal of Mathematical Sciences, 29(4):1426-1481, 1985. doi:10.1007%2FBF02104746."
+},
+"zuc91": {
+"id": "zuc91",
+"key": "Zuc91",
+"text": "D. Zuckerman. Simulating BPP using a general weak random source, Algorithmica 16 (1996), no. 4-5, 367--391 Author's webpage 1995 version. doi:10.1007/BF01940870 Originally appeared in FOCS 1991 [[Category:Computational Complexity]]"
+},
+"zw26": {
+"id": "zw26",
+"key": "ZW26",
+"text": "Q. Zhang and B. Wu. Physics and computation: An insight from non-Hermitian quantum computing, Physical Review A 113:042410, 2026. arXiv:quant-ph/2506.18012. PhysRevA 113.042410"
+},
+"zw26b": {
+"id": "zw26b",
+"key": "ZW26b",
+"text": "Q. Zhang and B. Wu. The power of the Lorentz quantum computer, Entropy 28(3):266, 2026. arXiv:quant-ph/2403.04170. DOI:Entropy 28(3):266, 2026."
+},
+"agr01": {
+"id": "agr01",
+"key": "Agr01",
+"text": "M. Agrawal. For completeness, sublogarithmic space is no space. Information Processing Letters (82), 2001-2002. iss. 6, 321-325"
+},
+"ajt83": {
+"id": "ajt83",
+"key": "AJT83",
+"text": "M. Ajtai. Σ-1-1-Formulae on finite structures. Annals of Pure and Applied Logic (24), 1983. 1-48"
+},
+"akr+03": {
+"id": "akr+03",
+"key": "AKR+03",
+"text": "E. Allender, M. Koucký, D. Ronneburger, et al. Derandomization and distinguishing complexity. Proceedings of the 18th Annual IEEE Conference on Computational Complexity. 209-220"
+},
+"aks94": {
+"id": "aks94",
+"key": "AKS94",
+"text": "V. Arvind, J. Köbler and R. Schuler. On helping and interactive proof systems. Algorithms and Computation: 5th International Symposium. 137-145"
+},
+"am04": {
+"id": "am04",
+"key": "AM04",
+"text": "R. Alur and P. Madhusudan. Visibly Pushdown Languages. Proceedings of ACM STOC'04, 2004.. 202-211"
+},
+"am09": {
+"id": "am09",
+"key": "AM09",
+"text": "R. Alur and P. Madhusudan. Adding Nesting Structure to Words.. Journal of the ACM 56(3). Article 16, May 2009"
+},
+"av04": {
+"id": "av04",
+"key": "AV04",
+"text": "V. Arvind and T. C. Vijayaraghavan. Abelian permutation group problems and logspace counting classes. Proceedings of the 19th IEEE Conference on Computational Complexity"
+},
+"bf03": {
+"id": "bf03",
+"key": "BF03",
+"text": "R. Beigel. Are Cook and Karp ever the same?. Proceedings of the 18th Annual IEEE Conference on Computational Complexity. 333-336"
+},
+"bh08": {
+"id": "bh08",
+"key": "BH08",
+"text": "H. Buhrman and J. Hitchcock. NP-Hard sets are exponentially eense unless NP is contained in coNP/poly. Electronic Colloquium on Computational Complexity. ECCC Report TR08-022, accepted on Mar 11, 2008"
+},
+"bt06": {
+"id": "bt06",
+"key": "BT06",
+"text": "A. Bogdanov and L. Trevisan. Average-Case Complexity. ECCC Report TR06-073. Revision 01, accepted on Fri Sep 29 22:13:11 2006"
+},
+"buss93": {
+"id": "buss93",
+"key": "Buss93",
+"text": "S. Buss. Algorithms for Boolean formula evaluation and for tree-contraction. Proof Theory, Complexity, and Arithmetic, P. Clote and J. Krajicek (eds). Oxford University Press, 1993, pp. 95-115"
+},
+"cf07": {
+"id": "cf07",
+"key": "CP07",
+"text": "Y. Chen and J. Flum. On parameterized path and chordless path problems. Proceedings of the IEEE Conference on Computational Complexity 2007. 250-263"
+},
+"cfl83": {
+"id": "cfl83",
+"key": "CFL83",
+"text": "A. Chandra, S. Fortune, R. Lipton. Unbounded fan-in circuits and associative functions. Proceedings of the fifteenth annual ACM symposium on Theory of computing. 52-60, 1983"
+},
+"cik+03": {
+"id": "cik+03",
+"key": "CIK+03",
+"text": "C. Calabro, R. Impagliazzo, V. Kabanets, et al. The complexity of Unique k-SAT: An isolation lemma for k-CNFs.. Proceedings of the IEEE Conference on Computational Complexity 2003. 135-141"
+},
+"cmtv98": {
+"id": "cmtv98",
+"key": "CMTV98",
+"text": "H. Caussinus, P. McKenzie, D. Thérien, and H. Vollmer. Nondeterministic NC1 computation. Journal of Computer and System Sciences. 200-212, 1998"
+},
+"cp07": {
+"id": "cp07",
+"key": "CP07",
+"text": "R. Chang and S. Purini. Bounded queries and the NP Machine Hypothesis.. Proceedings of the IEEE Conference on Computational Complexity 2007. 52-59"
+},
+"cr06": {
+"id": "cr06",
+"key": "CR06",
+"text": "V. Chakaravarthy and S. Roy. Oblivious symmetric alternation. Proceedings of the 23rd Symposium on Theoretical Aspects of Computer Science (STACS) 2006. 230-241"
+},
+"cw90": {
+"id": "cw90",
+"key": "CW90",
+"text": "D. Coppersmith and S. Winograd. Matrix multiplication via arithmetic progressions. Journal of Symbolic Computation. 9:251–280, 1990"
+},
+"go95": {
+"id": "go95",
+"key": "GO95",
+"text": "A. Gajentaan and M. Overmars. On a class of O(n^2) problems in computational geometry. Computational Geometry. Volume 5, Issue 3, October 1995, pages 165-185"
+},
+"ks05": {
+"id": "ks05",
+"key": "KS05",
+"text": "N. Kayal and N. Saxena. On the ring isomorphism and automorphism problems. Proceedings of the 20th Annual IEEE Conference on Computational Complexity. 2-12, 2005"
+},
+"per07": {
+"id": "per07",
+"key": "Per07",
+"text": "K. Pervyshev. On heuristic time hierarchies. Proceedings of the 22nd Annual IEEE Conference on Computational Complexity. 347-357, 2007"
+},
+"san07": {
+"id": "san07",
+"key": "San07",
+"text": "R. Santhanam. Circuit lower bounds for Merlin-Arthur classes. Electronic Colloquium on Computational Complexity. Report TR07-005"
+},
+"sch16": {
+"id": "sch16",
+"key": "Sch16",
+"text": "Sylvain Schmitz. Complexity Hierarchies Beyond Elementary. ACM Transactions on Computation Theory (TOCT). Volume 8, Issue 1, February 2016"
+},
+"sj08": {
+"id": "sj08",
+"key": "SJ08",
+"text": "Peter W. Shor and Stephen P. Jordan. Estimating Jones polynomials is a complete problem for one clean qubit. Quantum Information & Computation. Volume 8, Issue 8, September 2008, pages 681-714"
+},
+"sm03": {
+"id": "sm03",
+"key": "SM03",
+"text": "R. Santhanam and D. van Melkebeek. Holographic proofs and derandomization. Proceedings of the 18th Annual IEEE Conference on Computational Complexity. 269-283"
+},
+"\"szep94\"": {
+"id": "\"szep94\"",
+"key": "Szep94",
+"text": "A. Szepietowski. Turing Machines With Sublogarithmic Space. Lecture Notes in Computer Science. volume 843"
+}
+}

@@ -1,0 +1,87 @@
+<script>try { var t = localStorage.getItem("zoology-theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
+<title>Complexity Zoology Introduction</title>
+<meta name="description" content="Known inclusions and separations among complexity classes, updated from the Complexity Zoo.">
+<style>
+:root { --bg: #ffffff; --ink: #000000; --muted: #444444; --link: #0000ee; --visited: #551a8b; --name: #cc0000; --rule: #999999; --node: #ffffff; --new: #0000cc; --btn: #efefef; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #121212; --ink: #e6e6e6; --muted: #b8b8b8; --link: #8ab4f8; --visited: #c58af9; --name: #ff7b72; --rule: #555555; --node: #1c1c1c; --new: #7fa8ff; --btn: #2a2a2a; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #121212; --ink: #e6e6e6; --muted: #b8b8b8; --link: #8ab4f8; --visited: #c58af9; --name: #ff7b72; --rule: #555555; --node: #1c1c1c; --new: #7fa8ff; --btn: #2a2a2a; color-scheme: dark; }
+body { background: #ffffff; background: var(--bg); color: #000000; color: var(--ink); font-family: sans-serif; font-size: small; margin: 8px 0; padding: 0 16px; }
+h2, h3 { font-family: serif; }
+a { color: #0000ee; color: var(--link); }
+a:visited { color: #551a8b; color: var(--visited); }
+hr { border: 0; border-top: 1px solid #999999; border-top: 1px solid var(--rule); }
+.new { color: #0000cc; color: var(--new); }
+.sw { display: inline-block; width: 2.2em; height: 1em; border: 1px solid #000; vertical-align: middle; }
+.btn { font-size: small; padding: 2px 10px; cursor: pointer; color: #000000; color: var(--ink); background: #efefef; background: var(--btn); border: 1px solid #999999; border: 1px solid var(--rule); border-radius: 3px; }
+.theme { float: right; margin: 4px 0 0 12px; }
+</style>
+<button type="button" class="btn theme" id="theme-toggle" hidden>Dark mode</button>
+<h2>Complexity Zoology Introduction</h2>
+
+<ul>
+<li><a href="diagram.html">Active Inclusion Diagram</a></li>
+<li><a href="diagram.svg">Static Inclusion Diagram</a> (<a href="diagram.pdf" target="_blank" rel="noopener">PDF</a>)</li>
+<li><a href="relations.html">Complexity Class Relations</a></li>
+</ul>
+
+<p>These pages update Greg Kuperberg's <a href="https://www.math.ucdavis.edu/~greg/zoology/">Complexity Zoology</a>, last modified in
+August 2006, with the results recorded since then in the <a href="https://complexityzoo.net/Complexity_Zoo">Complexity Zoo</a>,
+the living survey of complexity classes created by Scott Aaronson. The Zoo was read on 22 November 2026.
+Every inclusion and separation used here names the Zoo entry, paper or definition it comes from.</p>
+
+<h3>Changes since 2006</h3>
+<ul>
+<li>2009: QIP = PSPACE  <a href="https://complexityzoo.net/Complexity_Zoo_References#jjuw09" title="R. Jain, Z. Ji, S. Upadhyay, and J. Watrous. QIP = PSPACE, J. ACM 58(6):1-27, 2011. doi:10.1145/2049697.2049704 arXiv:0907.4737.">[JJUW09]</a></li>
+<li>2009: SBQP = A₀PP  <a href="https://complexityzoo.net/Complexity_Zoo_References#kup09" title="G. Kuperberg. How hard is it to approximate the Jones polynomial?, 2009. arXiv:quant-ph/0908.0512v1.">[Kup09]</a></li>
+<li>2010: BQP ⊄ BPP<sub>path</sub> relative to an oracle  <a href="https://complexityzoo.net/Complexity_Zoo_References#aar10" title="S. Aaronson. BQP and the Polynomial Hierarchy, Proceedings of ACM STOC 2010. arXiv:0910.4698, ECCC TR09-104.">[Aar10]</a></li>
+<li>2011: NEXP has no polynomial-size ACC⁰ circuits  <a href="https://complexityzoo.net/Complexity_Zoo_References#wil11" title="R. Williams. Non-uniform ACC circuit lower bounds, J. ACM 61(1):2:1-2:32, 2014. doi:10.1145/2559903 Originally appeared in Proceedings of IEEE Conference on Computational Complexity 2011. Author's website version.">[Wil14]</a></li>
+<li>2012: NEXP ⊆ MIP*  <a href="https://complexityzoo.net/Complexity_Zoo_References#iv12" title="T. Ito and T. Vidick. A multi-prover interactive proof for NEXP sound against entangled provers, to appear in Proceedings of IEEE FOCS 2012 doi:10.1109/FOCS.2012.11 arXiv:1207.0550.">[IV12]</a></li>
+<li>2012: QMIP = MIP*  <a href="https://complexityzoo.net/Complexity_Zoo_References#ruv12" title="B. W. Reichardt, F. Unger, and U. Vazirani. A classical leash for a quantum system: Command of quantum systems via rigidity of CHSH games, Nature 496:456–460, 2013.">[RUV12]</a></li>
+<li>2013: QMA(k) = QMA(2)  <a href="https://complexityzoo.net/Complexity_Zoo_References#hm13" title="A. W. Harrow and A. Montanaro. Testing product states, quantum Merlin-Arthur games and tensor optimisation, Journal of the ACM vol. 60 no. 1, 2013 arXiv:1001.0017.">[HM13]</a></li>
+<li>2015: PH is infinite relative to a random oracle  <a href="https://complexityzoo.net/Complexity_Zoo_References#rst15" title="B. Rossman and Rocco Servedio and Li-Yang Tan. An average-case depth hierarchy theorem for Boolean circuits, Foundations of Computer Science (FOCS), 2015.">[RST15]</a></li>
+<li>2016: TOWER and Ack above ELEMENTARY  <a href="https://complexityzoo.net/Complexity_Zoo_References#sch16" title="Sylvain Schmitz. Complexity Hierarchies Beyond Elementary. ACM Transactions on Computation Theory (TOCT). Volume 8, Issue 1, February 2016">[Sch16]</a></li>
+<li>2017: NISZK ⊄ PP relative to an oracle  <a href="https://complexityzoo.net/Complexity_Zoo_References#bchtv17" title="A. Bouland, L. Chen, D. Holden, J. Thaler, and P. N. Vasudevan. On the Power of Statistical Zero Knowledge, Foundations of Computer Science, pp. 708-719, 2017. arXiv:[https://arxiv.org/pdf/1609.02888].">[BCHTV17]</a></li>
+<li>2018: BQP ⊄ PH relative to an oracle  <a href="https://complexityzoo.net/Complexity_Zoo_References#rt18" title="R. Raz and A. Tal. Oracle Separation of BQP and PH, ECCC TR18-107, 2018.">[RT18]</a></li>
+<li>2018: UP ⊄ QSZK relative to a random oracle  <a href="https://complexityzoo.net/Complexity_Zoo_References#mw18" title="S. Menda and J. Watrous. Oracle separations for quantum statistical zero-knowledge, arXiv:1801.08967.">[MW18]</a></li>
+<li>2020: MIP* = RE  <a href="https://complexityzoo.net/Complexity_Zoo_References#jnvwy20" title="Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen. MIP* = RE, arXiv:2001.04383, 2020.">[JNVWY20]</a></li>
+<li>2024: BPP ⊆ O₂P  <a href="https://complexityzoo.net/Complexity_Zoo_References#glv24" title="K. Gajulapalli, Z. Li, I. Volkovich Oblivious Classes Revisited: Lower Bounds and Hierarchies, ECCC [https://eccc.weizmann.ac.il/report/2024/049/]">[GLV24]</a>  <a href="https://complexityzoo.net/Complexity_Zoo_References#li23" title="Z. Li. Symmetric Exponential Time Requires Near-Maximum Circuit Size: Simplified, Truly Uniform, Electronic Colloquium on Computational Complexity (ECCC), 2023 ECCC Version">[Li23]</a></li>
+<li>2026: BNQP = BLQP = P<sup>#P</sup>  <a href="https://complexityzoo.net/Complexity_Zoo_References#zw26" title="Q. Zhang and B. Wu. Physics and computation: An insight from non-Hermitian quantum computing, Physical Review A 113:042410, 2026. arXiv:quant-ph/2506.18012. PhysRevA 113.042410">[ZW26]</a>  <a href="https://complexityzoo.net/Complexity_Zoo_References#zw26b" title="Q. Zhang and B. Wu. The power of the Lorentz quantum computer, Entropy 28(3):266, 2026. arXiv:quant-ph/2403.04170. DOI:Entropy 28(3):266, 2026.">[ZW26b]</a></li>
+</ul>
+
+<h3>Technical notes</h3>
+
+<p>This update covers 85 classes, a subset of the Zoo's. Classes that are not decision classes, that
+are parameterized, or that are defined by an oracle (P<sup>PP</sup>, P<sup>#P</sup>, P<sup>NP</sup>, P<sup>NP[log]</sup>, P<sup>||NP</sup>, Θ<sub>2</sub>P, ZPP<sup>NP</sup>) are left out; the levels of the
+polynomial and arithmetic hierarchies are kept.</p>
+
+<p>Unlike in 2006, an inclusion here need not hold relative to every oracle: IP = PSPACE and MIP* = RE are
+included even though they do not relativize. An oracle separation is carried over to other classes only
+through inclusions that do relativize.</p>
+
+<p>As in 2006, circuit classes are taken as uniform. "Open" means that nothing in this data settles the
+question; it is not a claim that the problem is open in the literature.</p>
+
+<hr />
+<p>Last modified: 22 November 2026<br />
+Updated from Greg Kuperberg's <a href="https://www.math.ucdavis.edu/~greg/zoology/">Complexity Zoology</a> (2006) with the current <a href="https://complexityzoo.net/Complexity_Zoo">Complexity Zoo</a>.</p>
+<script>
+(function () {
+  var b = document.getElementById("theme-toggle"), root = document.documentElement;
+  // browsers without CSS variables cannot switch colors: keep the button hidden there
+  if (!b || !(window.CSS && CSS.supports && CSS.supports("color", "var(--x)"))) return;
+  var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  function dark() { var t = root.getAttribute("data-theme"); return t ? t === "dark" : !!(mq && mq.matches); }
+  function label() { b.textContent = dark() ? "Light mode" : "Dark mode"; }
+  b.addEventListener("click", function () {
+    var t = dark() ? "light" : "dark";
+    root.setAttribute("data-theme", t);
+    try { localStorage.setItem("zoology-theme", t); } catch (e) {}
+    label();
+  });
+  if (mq && mq.addEventListener) mq.addEventListener("change", label); else if (mq && mq.addListener) mq.addListener(label);
+  b.hidden = false;
+  label();
+})();
+</script>
