@@ -113,7 +113,7 @@
         return E(cx, cy, rx, k * rx);
       });
       const thick = dirs.map((u, i) => exitDist(es[i], o, u) - Math.max(...es.filter((_, j) => j !== i).map((e) => exitDist(e, o, u))));
-      if (Math.min(...thick) < 14) continue;
+      if (Math.min(...thick) < 28) continue; // each one bulges out visibly beyond the others
       const labs = dirs.map((u, i) => {
         const z = zs[i];
         let t = exitDist(es[i], o, u) + 5 + Math.abs(u[0]) * z.w / 2 + Math.abs(u[1]) * z.h / 2;
