@@ -149,18 +149,11 @@ function facts(c) {
     rows.push(["Separations", (ns.lo.length ? ns.lo.map(link).join(", ") + " &#8840; " : "") + `<b>${html(c)}</b>` +
       (ns.hi.length ? " &#8840; " + ns.hi.map(link).join(", ") : "") + cite(rs)]);
   }
-  const os = sharp(c, (a, b) => !M.nsub(a, b) && !M.inc(a, b) && !!M.osep(a, b));
-  if (os.lo.length || os.hi.length) {
-    const rs = [...new Set([...os.lo.map((x) => M.osep(x, c)), ...os.hi.map((y) => M.osep(c, y))].flatMap((s) => data.facts[s.fact].refs))];
-    const sx = (s) => s + "<sup>X</sup>";
-    rows.push(["Relative to an oracle", "&#8707;X: " + (os.lo.length ? os.lo.map((x) => sx(link(x))).join(", ") + " &#8840; " : "") +
-      sx(`<b>${html(c)}</b>`) + (os.hi.length ? " &#8840; " + os.hi.map((y) => sx(link(y))).join(", ") : "") + cite(rs)]);
-  }
   const ms = new Set([c, ...al.map((k) => k.id)]);
   const probs = data.problems.map((p) => ({ p, es: p.in.filter((e) => ms.has(e.cls)) })).filter((x) => x.es.length);
   if (probs.length) {
     rows.push(["Examples", probs.map(({ p, es }) =>
-      `<span class="ex"><i>${esc(p.name)}</i>, ${es.map((e) => `${KIND[e.kind]} ${html(e.cls)}`).join("; ")}. ${esc(p.ask)}${cite([...new Set(es.flatMap((e) => e.refs))])}</span>`).join("")]);
+      `<span class="ex"><i>${esc(p.name)}</i>, ${es.map((e) => `${KIND[e.kind]} ${html(e.cls)}`).join("; ")}. ${esc(p.ask)}${cite([...new Set(es.flatMap((e) => e.refs))])}</span>`).join(" ")]);
   }
   if (C[c].zoo && data.zooTitles[C[c].zoo]) {
     const o = owner(C[c].zoo);
@@ -169,19 +162,24 @@ function facts(c) {
   const ups = above(c).map((e) => html(e.to)), downs = below(c).map((e) => html(e.from));
   const sentence = (ups.length ? `${html(c)} is contained in ${list(ups)}.` : `No class on this page contains ${html(c)}.`) + " " +
     (downs.length ? `${list(downs)} ${downs.length > 1 ? "are" : "is"} contained in ${html(c)}.` : `No class on this page lies inside ${html(c)}.`);
-  return `<section class="cls" id="${anchor(c)}">
-<h3>${html(c)} <span class="sub">${esc(subtitle(c))}</span></h3>
-<p style="margin: 6px 0 0">${sentence}</p>
+  // A card that pops up over the page when its class is clicked: it is the target of #id, and fixed to the
+  // viewport, so opening it does not scroll the page. #closed (no such element) closes it.
+  return `<section class="card" id="${anchor(c)}" role="dialog" aria-labelledby="h-${anchor(c)}">
+<a class="scrim" href="#closed" tabindex="-1" aria-hidden="true"></a>
+<div class="panel" tabindex="-1">
+<a class="close" href="#closed" aria-label="Close">&#215;</a>
+<h3 id="h-${anchor(c)}">${html(c)} <span class="sub">${esc(subtitle(c))}</span></h3>
+<p class="lede">${sentence}</p>
 <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
-<p class="back"><a href="#n-${anchor(c)}">${html(c)} in the diagram</a></p>
+</div>
 </section>`;
 }
 
 // ---------- page ----------
 // Layout: one plain column. Title, how to read, the diagram, an index of classes, then every class's entry.
 // Look: lecture notes. One serif for everything, black on white, blue for links.
-const LIGHT = { bg: "#ffffff", ink: "#16171a", muted: "#5c5f66", rule: "#d6d8dc", edge: "#7d8087", link: "#1d3f9e", tint: "#e8edfa" };
-const DARK = { bg: "#151618", ink: "#e6e6e3", muted: "#a2a5ab", rule: "#33363b", edge: "#8a8d93", link: "#9db7ff", tint: "#24304f" };
+const LIGHT = { bg: "#ffffff", ink: "#16171a", muted: "#5c5f66", rule: "#d6d8dc", edge: "#7d8087", link: "#1d3f9e", tint: "#e8edfa", scrim: "rgba(22, 23, 26, 0.3)" };
+const DARK = { bg: "#151618", ink: "#e6e6e3", muted: "#a2a5ab", rule: "#33363b", edge: "#8a8d93", link: "#9db7ff", tint: "#24304f", scrim: "rgba(0, 0, 0, 0.6)" };
 const tokens = (o) => Object.entries(o).map(([k, v]) => `--${k}: ${v};`).join(" ");
 const V = (prop, t) => `${prop}: ${LIGHT[t]}; ${prop}: var(--${t});`; // plain value first, for browsers without CSS variables
 const SERIF = '"STIX Two Text", "Times New Roman", Times, serif';
@@ -211,15 +209,24 @@ hr { border: 0; border-top: 1px solid ${LIGHT.rule}; border-top-color: var(--rul
 .edge path { ${V("stroke", "edge")} stroke-width: 1; fill: none; }
 .edge polygon { ${V("fill", "edge")} ${V("stroke", "edge")} }
 .index { line-height: 1.8; }
-.cls h3 { font-size: 20px; font-weight: 600; margin: 28px 0 0; }
-.cls h3 .sub { font-weight: 400; font-style: italic; ${V("color", "muted")} }
-.cls:target h3 { ${V("color", "link")} }
-.cls dl { margin: 8px 0 0; }
-.cls dt { font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.03em; ${V("color", "muted")} margin-top: 6px; }
-.cls dd { margin: 0 0 0 1.5em; }
-.cls .ex { display: block; }
+.card { display: none; }
+.card:target { display: block; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 10; }
+.scrim { position: absolute; top: 0; right: 0; bottom: 0; left: 0; ${V("background", "scrim")} }
+.panel { position: absolute; top: 6vh; top: max(6vh, env(safe-area-inset-top, 0px)); left: 16px; left: max(16px, env(safe-area-inset-left, 0px));
+  right: 16px; right: max(16px, env(safe-area-inset-right, 0px)); margin: 0 auto; max-width: 36rem; max-height: 86vh; overflow: auto;
+  -webkit-overflow-scrolling: touch; overscroll-behavior: contain; box-sizing: border-box; padding: 18px 22px 20px; font-size: 16px;
+  ${V("background", "bg")} border: 1px solid ${LIGHT.rule}; border-color: var(--rule); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28); }
+.panel:focus { outline: none; }
+.close { position: absolute; top: 4px; right: 8px; padding: 4px 8px; font-size: 26px; line-height: 1; text-decoration: none; ${V("color", "muted")} }
+.close:hover { ${V("color", "ink")} }
+.card h3 { font-size: 20px; font-weight: 600; margin: 0 28px 0 0; }
+.card h3 .sub { font-weight: 400; font-style: italic; ${V("color", "muted")} }
+.card .lede { margin: 6px 0 0; }
+.card dl { margin: 8px 0 0; }
+.card dt { font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.03em; ${V("color", "muted")} margin-top: 6px; }
+.card dd { margin: 0 0 0 1.5em; }
+.card .ex { display: block; }
 .ref { font-size: 14px; ${V("color", "muted")} white-space: nowrap; }
-.back { font-size: 15px; margin: 8px 0 0; }
 footer { font-style: italic; ${V("color", "muted")} font-size: 15px; }
 `;
 const script = `<script>
@@ -239,6 +246,21 @@ const script = `<script>
   b.hidden = false;
   label();
 })();
+(function () {
+  // the open card (the target of the hash): focus it, and close it with Escape
+  var open = null;
+  function sync() {
+    var id = location.hash.slice(1), el = id ? document.getElementById(id) : null;
+    open = el && el.className === "card" ? el : null;
+    if (open) { var p = open.querySelector(".panel"); if (p) p.focus(); }
+  }
+  if (!window.addEventListener) return;
+  window.addEventListener("hashchange", sync);
+  document.addEventListener("keydown", function (e) {
+    if (open && (e.key === "Escape" || e.keyCode === 27)) location.hash = "closed";
+  });
+  sync();
+})();
 </script>`;
 const hiddenNames = data.classes.filter((c) => c.hidden).map((c) => mark(c.label)).join(", ");
 const page = `<title>Complexity Zoology Introduction</title>
@@ -255,7 +277,7 @@ const page = `<title>Complexity Zoology Introduction</title>
 <a href="${KUP}">Complexity Zoology</a> (2006) and the <a href="${ZOO}Complexity_Zoo">Complexity Zoo</a> as of ${MODIFIED}.
 <button type="button" class="theme" id="theme-toggle" hidden>dark mode</button></p>
 <p>An arrow from A to B means A &#8838; B. Only tight inclusions are drawn: no class on this page lies strictly
-between A and B, so every other inclusion follows by going up the arrows. Click a class for its entry below.</p>
+between A and B, so every other inclusion follows by going up the arrows. Click a class to see its inclusions.</p>
 
 <div class="diagram" id="diagram">
 ${svg}
@@ -275,7 +297,7 @@ ${ids.map(facts).join("\n")}
 oracle (${hiddenNames}) are left out; the levels of the polynomial and arithmetic hierarchies are kept.
 Circuit classes are uniform, as in 2006.</p>
 <p>An inclusion here need not hold relative to every oracle; those that fail relative to some oracle, such as
-IP = PSPACE, are marked &#8224;. Where it says &#8707;X, the oracle may differ for each class on the right.</p>
+IP = PSPACE, are marked &#8224;.</p>
 
 <hr>
 <footer>Last modified ${MODIFIED}.</footer>
